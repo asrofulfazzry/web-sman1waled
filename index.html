@@ -744,6 +744,8 @@
 
     function renderGrid(filter = 'semua') {
       const items = filter === 'semua' ? ekskulData : ekskulData.filter(e => e.kat === filter);
+      const grid = document.getElementById('ekskulGrid');
+      const empty = document.getElementById('ekskulEmpty');
       grid.innerHTML = items.map(e => `
         <article class="group rounded-3xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300">
           <div class="relative overflow-hidden aspect-[4/3]">
@@ -762,9 +764,12 @@
           </div>
         </article>
       `).join('');
+      // Hide empty state when items are rendered
+      if (empty) empty.classList.add('hidden');
       // re-render lucide icons inside newly injected html
       if (typeof lucide !== 'undefined') lucide.createIcons();
     }
+
 
     // ---------- Filter buttons ----------
     const filterBar = document.getElementById('filterBar');
@@ -956,6 +961,9 @@
         requestAnimationFrame(step);
       });
     }
+    // Trigger counter animation on page load (hero section is always visible)
+    setTimeout(animateCounters, 100);
+    // Also observe for scroll-triggered animation
     const statSection = document.querySelector('[data-counter]')?.closest('section') || document.body;
     const statObserver = new IntersectionObserver((entries, obs) => {
       entries.forEach(e => { if (e.isIntersecting) { animateCounters(); obs.disconnect(); } });
