@@ -642,7 +642,7 @@
         Kuota terbatas — amankan posisi putra-putri Anda sekarang.
       </p>
       <div class="mt-8 flex flex-wrap justify-center gap-4">
-        <a href="#daftar" id="daftarBtnCta1" class="inline-flex items-center gap-2 rounded-full bg-gold px-8 py-4 text-base font-bold text-navy shadow-xl shadow-gold/30 hover:bg-gold-light hover:-translate-y-0.5 transition">
+        <a href="#daftar" id="daftarBtnCta1" class="inline-flex items-center gap-2 rounded-full bg-gold px-8 py-4 text-base font-bold text-navy shadow-xl shadow-gold/30 hover:bg-gold-light hover:-translate-y-0.5 transition whitespace-nowrap">
           <i data-lucide="user-plus" class="h-5 w-5"></i>
           Daftar PPDB
         </a>
@@ -1039,45 +1039,9 @@
         </button>
       </div>
     </div>
-  </div>
-  
-    <div id="edOverlay" class="absolute inset-0 bg-navy/70 backdrop-blur-sm"></div>
-    <div class="relative z-10 w-full max-w-lg rounded-3xl bg-white dark:bg-slate-900 p-6 sm:p-8 shadow-2xl overflow-hidden">
-      <button id="edClose" data-close-modal="ekskul" class="absolute right-4 top-4 z-50 p-2 rounded-full bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-500 hover:text-navy dark:text-slate-400 dark:hover:text-white transition cursor-pointer" aria-label="Tutup">
-        <i data-lucide="x" class="h-5 w-5"></i>
-      </button>
-      <img id="edImg" class="w-full h-44 object-cover rounded-2xl" alt="" />
-      <div class="mt-5">
-        <h3 id="edName" class="text-2xl font-extrabold text-navy dark:text-white"></h3>
-        <p id="edDesc" class="mt-1.5 text-sm text-slate-500 dark:text-slate-400"></p>
-      </div>
-      <div class="mt-5 space-y-3">
-        <div class="flex items-start gap-3">
-          <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gold/15 text-gold"><i data-lucide="calendar-clock" class="h-5 w-5"></i></span>
-          <div>
-            <p class="text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider">Jadwal Latihan Rutin</p>
-            <p id="edJadwal" class="text-sm font-semibold text-navy dark:text-slate-200 mt-0.5"></p>
-          </div>
-        </div>
-        <div class="flex items-start gap-3">
-          <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gold/15 text-gold"><i data-lucide="user-check" class="h-5 w-5"></i></span>
-          <div>
-            <p class="text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider">Pembina</p>
-            <p id="edPembina" class="text-sm font-semibold text-navy dark:text-slate-200 mt-0.5"></p>
-          </div>
-        </div>
-        <div>
-          <p class="text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider mb-2">Prestasi Terbaru</p>
-          <ul id="edPrestasi" class="space-y-2"></ul>
-        </div>
-      </div>
-      <button id="edTutupBtn" data-close-modal="ekskul" class="mt-6 w-full rounded-full border border-slate-200 dark:border-slate-700 px-6 py-3 text-sm font-semibold text-navy dark:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition cursor-pointer">
-        Tutup
-      </button>
     </div>
-  </div>
 
-  <!-- Booking Tur Modal -->
+    <!-- FAQ Accordion JS -->
   <div id="tourModal" class="hidden fixed inset-0 z-[100] items-center justify-center p-4">
     <div id="tourOverlay" class="absolute inset-0 bg-navy/70 backdrop-blur-sm"></div>
     <div class="relative z-10 w-full max-w-md rounded-3xl bg-white dark:bg-slate-900 p-6 sm:p-8 shadow-2xl">
