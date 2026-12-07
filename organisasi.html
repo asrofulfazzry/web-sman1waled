@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OSIS & MPK — SMA Negeri 1 Waled</title>
+  <meta name="description" content="Profil lengkap OSIS dan MPK SMA Negeri 1 Waled: visi, misi, program kerja, dan struktur kepengurusan." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: { extend: {
+        fontFamily: { sans: ['"Plus Jakarta Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'] },
+        colors: {
+          navy: { DEFAULT: '#0B2A5B', 800: '#123C7B', 700: '#1A4C8C' },
+          gold: { DEFAULT: '#E8B33A', light: '#F3C85B', dark: '#B8892B' },
+        },
+      }},
+    };
+  </script>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <style>
+    html, body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    .lucide { display: inline-block; vertical-align: middle; }
+    .tab-btn { background:#fff; color:#0F172A; border:2px solid #e2e8f0; }
+    .tab-btn:hover { border-color:#F59E0B; color:#F59E0B; }
+    .tab-btn.active { background:#0B2A5B; color:#E8B33A; border-color:#0B2A5B; }
+    .dark .tab-btn { background:#1E293B; color:#CBD5E1; border-color:#334155; }
+    .dark .tab-btn:hover { border-color:#E8B33A; color:#E8B33A; }
+    .dark .tab-btn.active { background:#0B2A5B; color:#E8B33A; border-color:#0B2A5B; }
+  
+    /* Dark-mode: keep text-navy* utilities readable on dark backgrounds */
+    .dark .text-navy { color: #f8fafc; }
+    .dark .text-navy\/80 { color: #e2e8f0; }
+    .dark .text-navy\/70 { color: #cbd5e1; }
+    .dark .text-navy\/60 { color: #cbd5e1; }
+    .dark .text-navy\/55 { color: #94a3b8; }
+    .dark .text-navy\/50 { color: #94a3b8; }
+</style>
+</head>
+<body class="bg-white dark:bg-slate-950 text-navy dark:text-slate-100 antialiased">
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="sticky top-0 z-50 bg-navy/95  border-b border-white/10">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <a href="./index.html#beranda" class="flex items-center gap-2.5">
+          <img src="./assets/logo_sman1waled.png" alt="Logo SMA Negeri 1 Waled" class="h-11 w-11 rounded-full bg-white p-0.5 object-contain ring-2 ring-gold/60" />
+          <span class="leading-tight">
+            <span class="block text-base md:text-lg font-extrabold text-white tracking-tight">SMA Negeri 1 <span class="text-gold">Waled</span></span>
+            <span class="block text-[10px] md:text-[11px] font-medium tracking-widest text-slate-400 uppercase">Kabupaten Cirebon</span>
+          </span>
+        </a>
+        <div class="hidden lg:flex items-center gap-4">
+          <a href="./index.html#beranda" class="text-sm font-medium text-slate-300 hover:text-gold transition whitespace-nowrap">Beranda</a>
+          <a href="./guru.html" class="text-sm font-medium text-slate-300 hover:text-gold transition whitespace-nowrap">Guru &amp; Staf</a>
+          <a href="./organisasi.html" class="text-sm font-bold text-gold transition whitespace-nowrap">OSIS &amp; MPK</a>
+          <a href="./berita.html" class="text-sm font-medium text-slate-300 hover:text-gold transition whitespace-nowrap">Berita &amp; Prestasi</a>
+          <a href="./index.html#ekskul" class="text-sm font-medium text-slate-300 hover:text-gold transition whitespace-nowrap">Ekstrakurikuler</a>
+          <a href="./index.html#kontak" class="text-sm font-medium text-slate-300 hover:text-gold transition whitespace-nowrap">Kontak</a>
+          <button id="themeToggle" class="text-slate-300 hover:text-gold transition p-1.5 rounded-lg hover:bg-white/10" aria-label="Ganti tema">
+            <i data-lucide="moon" class="h-5 w-5 theme-icon-light"></i>
+            <i data-lucide="sun" class="h-5 w-5 theme-icon-dark hidden"></i>
+          </button>
+        </div>
+        <div class="flex lg:hidden items-center gap-4">
+          <button id="themeToggleMobile" class="text-slate-300 hover:text-gold transition p-1.5 rounded-lg hover:bg-white/10" aria-label="Ganti tema">
+            <i data-lucide="moon" class="h-5 w-5 theme-icon-light"></i>
+            <i data-lucide="sun" class="h-5 w-5 theme-icon-dark hidden"></i>
+          </button>
+          <button id="menuBtn" class="text-white p-1.5 rounded-lg hover:bg-white/10 transition" aria-label="Buka menu">
+            <i data-lucide="menu" class="h-6 w-6"></i>
+          </button>
+        </div>
+      </div>
+      <div id="mobileMenu" class="hidden lg:hidden pb-4">
+        <div class="flex flex-col gap-2">
+          <a href="./index.html#beranda" class="px-3 py-2 text-sm font-medium text-slate-300 hover:text-gold rounded-lg hover:bg-white/10">Beranda</a>
+          <a href="./guru.html" class="px-3 py-2 text-sm font-medium text-slate-300 hover:text-gold rounded-lg hover:bg-white/10">Guru &amp; Staf</a>
+          <a href="./organisasi.html" class="px-3 py-2 text-sm font-bold text-gold rounded-lg">OSIS &amp; MPK</a>
+          <a href="./berita.html" class="px-3 py-2 text-sm font-medium text-slate-300 hover:text-gold rounded-lg hover:bg-white/10">Berita &amp; Prestasi</a>
+          <a href="./index.html#ekskul" class="px-3 py-2 text-sm font-medium text-slate-300 hover:text-gold rounded-lg hover:bg-white/10">Ekstrakurikuler</a>
+          <a href="./index.html#kontak" class="px-3 py-2 text-sm font-medium text-slate-300 hover:text-gold rounded-lg hover:bg-white/10">Kontak</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="relative bg-navy text-white overflow-hidden">
+    <div class="absolute inset-0">
+      <img src="./assets/pexels_15261241.jpg" alt="Gedung sekolah" class="h-full w-full object-cover opacity-20" />
+      <div class="absolute inset-0 bg-gradient-to-br from-navy via-navy/90 to-navy/70"></div>
+    </div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+      <div class="max-w-2xl">
+        <span class="inline-flex items-center gap-2 rounded-full bg-gold/15 border border-gold/30 px-4 py-1.5 text-xs font-semibold text-gold mb-5">
+          <i data-lucide="users" class="h-4 w-4"></i>
+          Organisasi Siswa
+        </span>
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight">
+          OSIS &amp; <span class="text-gold">MPK</span> SMA Negeri 1 Waled
+        </h1>
+        <p class="mt-4 text-lg text-slate-300 leading-relaxed">
+          Wadah aspirasi dan pengembangan diri siswa. Dari program kerja hingga struktur kepengurusan lengkap.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TABS ===================== -->
+  <section class="py-10 md:py-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Tab buttons -->
+      <div id="orgTabs" class="flex flex-wrap gap-3 mb-10">
+        <button class="tab-btn active rounded-full px-6 py-3 text-sm font-bold transition" data-tab="osis">
+          <span class="inline-flex items-center gap-2"><i data-lucide="users" class="h-4 w-4"></i> OSIS</span>
+        </button>
+        <button class="tab-btn rounded-full px-6 py-3 text-sm font-bold transition" data-tab="mtk">
+          <span class="inline-flex items-center gap-2"><i data-lucide="vote" class="h-4 w-4"></i> MPK</span>
+        </button>
+      </div>
+
+      <!-- Panel: OSIS -->
+      <div id="panel-osis" class="org-panel">
+        <!-- Deskripsi -->
+        <div class="rounded-3xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 p-7 md:p-10">
+          <h2 class="text-2xl font-extrabold text-navy dark:text-white">Profil OSIS</h2>
+          <div id="osisDesc" class="mt-4 space-y-3 text-sm text-slate-600 dark:text-slate-400 leading-relaxed"></div>
+        </div>
+
+        <!-- Visi Misi -->
+        <div class="mt-8 grid md:grid-cols-2 gap-6">
+          <div class="rounded-3xl border-2 border-gold bg-gold/10 p-7">
+            <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-gold text-navy"><i data-lucide="eye" class="h-6 w-6"></i></span>
+            <h3 class="mt-4 text-lg font-extrabold text-navy dark:text-white">Visi</h3>
+            <p id="osisVisi" class="mt-2 text-sm text-navy/80 dark:text-slate-300 leading-relaxed"></p>
+          </div>
+          <div class="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-7">
+            <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-navy text-gold"><i data-lucide="list-checks" class="h-6 w-6"></i></span>
+            <h3 class="mt-4 text-lg font-extrabold text-navy dark:text-white">Misi</h3>
+            <ul id="osisMisi" class="mt-2 space-y-1.5 text-sm text-slate-600 dark:text-slate-400 leading-relaxed list-disc list-inside"></ul>
+          </div>
+        </div>
+
+        <!-- Program Kerja -->
+        <div class="mt-8">
+          <h3 class="text-xl font-extrabold text-navy dark:text-white mb-5">Program Kerja Unggulan</h3>
+          <div id="osisPrograms" class="grid sm:grid-cols-2 gap-4"></div>
+        </div>
+
+        <!-- Struktur -->
+        <div class="mt-8">
+          <h3 class="text-xl font-extrabold text-navy dark:text-white mb-5">Struktur Kepengurusan</h3>
+          <div id="osisStruktur" class="space-y-6"></div>
+        </div>
+      </div>
+
+      <!-- Panel: MPK -->
+      <div id="panel-mtk" class="org-panel hidden">
+        <!-- Deskripsi -->
+        <div class="rounded-3xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 p-7 md:p-10">
+          <h2 class="text-2xl font-extrabold text-navy dark:text-white">Profil MPK</h2>
+          <div id="mtkDesc" class="mt-4 space-y-3 text-sm text-slate-600 dark:text-slate-400 leading-relaxed"></div>
+        </div>
+
+        <!-- Visi Misi -->
+        <div class="mt-8 grid md:grid-cols-2 gap-6">
+          <div class="rounded-3xl border-2 border-gold bg-gold/10 p-7">
+            <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-gold text-navy"><i data-lucide="eye" class="h-6 w-6"></i></span>
+            <h3 class="mt-4 text-lg font-extrabold text-navy dark:text-white">Visi</h3>
+            <p id="mtkVisi" class="mt-2 text-sm text-navy/80 dark:text-slate-300 leading-relaxed"></p>
+          </div>
+          <div class="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-7">
+            <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-navy text-gold"><i data-lucide="list-checks" class="h-6 w-6"></i></span>
+            <h3 class="mt-4 text-lg font-extrabold text-navy dark:text-white">Misi</h3>
+            <ul id="mtkMisi" class="mt-2 space-y-1.5 text-sm text-slate-600 dark:text-slate-400 leading-relaxed list-disc list-inside"></ul>
+          </div>
+        </div>
+
+        <!-- Program Kerja -->
+        <div class="mt-8">
+          <h3 class="text-xl font-extrabold text-navy dark:text-white mb-5">Program Kerja Unggulan</h3>
+          <div id="mtkPrograms" class="grid sm:grid-cols-2 gap-4"></div>
+        </div>
+
+        <!-- Struktur -->
+        <div class="mt-8">
+          <h3 class="text-xl font-extrabold text-navy dark:text-white mb-5">Struktur Kepengurusan</h3>
+          <div id="mtkStruktur" class="space-y-6"></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="bg-navy text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid md:grid-cols-4 gap-10">
+        <div>
+          <div class="flex items-center gap-2.5">
+            <img src="./assets/logo_sman1waled.png" alt="Logo SMAN 1 Waled" class="h-12 w-12 rounded-full bg-white p-1 object-contain" />
+            <span class="block text-sm font-extrabold text-gold tracking-widest uppercase">SMA Negeri 1 Waled</span>
+          </div>
+          <p class="mt-4 text-sm text-slate-400 leading-relaxed">
+            "Zamrud di Ujung Perbatasan Jawa Barat &amp; Jawa Tengah". Berdiri sejak 2003, terakreditasi A, motto SIAP: Santun, Inovatif, Agamis, Prestasi.
+          </p>
+        </div>
+        <div>
+          <h4 class="font-bold text-white">Navigasi</h4>
+          <ul class="mt-4 space-y-2 text-sm text-slate-400">
+            <li><a href="./index.html#beranda" class="hover:text-gold transition">Beranda</a></li>
+            <li><a href="./guru.html" class="hover:text-gold transition">Guru &amp; Staf</a></li>
+            <li><a href="./organisasi.html" class="hover:text-gold transition">OSIS &amp; MPK</a></li>
+            <li><a href="./layanan.html" class="hover:text-gold transition">Layanan</a></li>
+            <li><a href="./berita.html" class="hover:text-gold transition">Berita &amp; Prestasi</a></li>
+            <li><a href="./index.html#ekskul" class="hover:text-gold transition">Ekstrakurikuler</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold text-white">Hubungi Kami</h4>
+          <ul class="mt-4 space-y-3 text-sm text-slate-400">
+            <li class="flex items-start gap-2"><i data-lucide="map-pin" class="h-4 w-4 mt-0.5 text-gold"></i> Jl. Raya Dewi Sartika No. 03, Waled Kota, Kec. Waled, Kab. Cirebon, Jawa Barat 45187</li>
+            <li class="flex items-center gap-2"><i data-lucide="phone" class="h-4 w-4 text-gold"></i> (0231) 8303284</li>
+            <li class="flex items-center gap-2"><i data-lucide="mail" class="h-4 w-4 text-gold"></i> sman1waled@yahoo.co.id</li>
+            <li class="flex items-center gap-2"><i data-lucide="clock" class="h-4 w-4 text-gold"></i> Senin–Jumat, 07.00–15.00 WIB</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold text-white">Ikuti Kami</h4>
+          <div class="mt-4 flex gap-3">
+            <a href="https://www.instagram.com/officialsman1waled/" target="_blank" class="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 hover:bg-gold hover:text-navy transition"><i data-lucide="instagram" class="h-5 w-5"></i></a>
+            <a href="https://www.youtube.com/channel/UC-6r5CqHth3pQt5_NLL5dRg" target="_blank" class="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 hover:bg-gold hover:text-navy transition"><i data-lucide="youtube" class="h-5 w-5"></i></a>
+            <a href="https://smanegeri1waled.sch.id/" target="_blank" class="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 hover:bg-gold hover:text-navy transition"><i data-lucide="globe" class="h-5 w-5"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-slate-500">
+        <p>© 2026 SMA Negeri 1 Waled. Hak cipta dilindungi.</p>
+        <div class="flex gap-5">
+          <a href="#" class="hover:text-gold transition">Kebijakan Privasi</a>
+          <a href="https://smanegeri1waled.sch.id/" class="hover:text-gold transition">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== DATA & JS ===================== -->
+  <script src="./data-organisasi.js"></script>
+  <script>
+    // ---------- Render organization panel ----------
+    function avatarInitials(name) {
+      const words = name.replace(/^(Bpk|Ibu|Bu|Pak)\.\s*/i, '').split(' ');
+      return words.slice(0, 2).map(w => w[0]).join('').toUpperCase();
+    }
+    function personCard(person, large) {
+      const bg = large ? 'bg-gold text-navy h-16 w-16' : 'bg-navy text-gold h-12 w-12';
+      return `
+        <div class="flex items-center gap-4 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4">
+          <span class="flex ${bg} shrink-0 items-center justify-center rounded-full text-lg font-extrabold">${avatarInitials(person.nama)}</span>
+          <div>
+            <p class="text-sm font-bold text-navy dark:text-white">${person.nama}</p>
+            <p class="text-xs text-slate-500 dark:text-slate-400">${person.role}</p>
+          </div>
+        </div>`;
+    }
+
+    function renderOrg(key, panelPrefix) {
+      const org = dataOrganisasi[key];
+      const p = panelPrefix;
+      // Description
+      document.getElementById(p + 'Desc').innerHTML = org.deskripsi.map(d => `<p>${d}</p>`).join('');
+      // Visi & Misi
+      document.getElementById(p + 'Visi').textContent = org.visi;
+      document.getElementById(p + 'Misi').innerHTML = org.misi.map(m => `<li>${m}</li>`).join('');
+      // Programs
+      document.getElementById(p + 'Programs').innerHTML = org.programKerja.map(pr => `
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5">
+          <h4 class="font-bold text-navy dark:text-white">${pr.nama}</h4>
+          <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">${pr.deskripsi}</p>
+        </div>`).join('');
+      // Struktur
+      const st = org.struktur;
+      document.getElementById(p + 'Struktur').innerHTML = `
+        <div class="grid gap-4">
+          <!-- Pembina -->
+          <div class="flex justify-center">
+            ${personCard(st.pembina, true)}
+          </div>
+          <!-- Ketua & Wakil -->
+          <div class="grid grid-cols-2 gap-4">
+            ${personCard(st.ketua, false)}
+            ${personCard(st.wakil, false)}
+          </div>
+          <!-- Sekretaris & Bendahara -->
+          <div class="grid grid-cols-2 gap-4">
+            ${personCard(st.sekretaris, false)}
+            ${personCard(st.bendahara, false)}
+          </div>
+          <!-- Bidang / Komisi -->
+          <div>
+            <p class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-3">Bidang / Komisi</p>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
+              ${st.bidang.map(b => `
+                <div class="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 p-3">
+                  <p class="text-xs font-bold text-navy dark:text-white">${b.nama}</p>
+                  <p class="mt-1 text-xs text-slate-500 dark:text-slate-400">${b.koordinator}</p>
+                </div>`).join('')}
+            </div>
+          </div>
+        </div>`;
+      if (typeof lucide !== 'undefined') lucide.createIcons();
+    }
+
+    // ---------- Tab switching ----------
+    const tabs = document.getElementById('orgTabs');
+    tabs.addEventListener('click', (ev) => {
+      const btn = ev.target.closest('.tab-btn');
+      if (!btn) return;
+      const tab = btn.dataset.tab;
+      tabs.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('.org-panel').forEach(p => p.classList.add('hidden'));
+      document.getElementById('panel-' + tab).classList.remove('hidden');
+    });
+
+    // ---------- Mobile menu ----------
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (menuBtn) menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    if (mobileMenu) mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+
+    // ---------- Dark mode ----------
+    const root = document.documentElement;
+    const iconLight = document.querySelectorAll('.theme-icon-light');
+    const iconDark = document.querySelectorAll('.theme-icon-dark');
+    function applyTheme(theme) {
+      root.classList.toggle('dark', theme === 'dark');
+      iconLight.forEach(i => i.classList.toggle('hidden', theme === 'dark'));
+      iconDark.forEach(i => i.classList.toggle('hidden', theme !== 'dark'));
+    }
+    applyTheme(localStorage.getItem('theme') || 'light');
+    function toggleTheme() {
+      const next = root.classList.contains('dark') ? 'light' : 'dark';
+      localStorage.setItem('theme', next);
+      applyTheme(next);
+    }
+    document.getElementById('themeToggle')?.addEventListener('click', toggleTheme);
+    document.getElementById('themeToggleMobile')?.addEventListener('click', toggleTheme);
+
+    // ---------- Init ----------
+    renderOrg('osis', 'osis');
+    renderOrg('mtk', 'mtk');
+  </script>
+</body>
+</html>

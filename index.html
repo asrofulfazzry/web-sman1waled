@@ -1,0 +1,1158 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SMA Negeri 1 Waled — SIAP: Santun, Inovatif, Agamis, Prestasi</title>
+  <meta name="description" content="SMA Negeri 1 Waled, Kabupaten Cirebon. Sekolah negeri terakreditasi A di perbatasan Jawa Barat–Jawa Tengah dengan Kurikulum Merdeka dan beragam ekstrakurikuler." />
+
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS (CDN) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              DEFAULT: '#0B2A5B',
+              800: '#123C7B',
+              700: '#1A4C8C',
+            },
+            gold: {
+              DEFAULT: '#E8B33A',
+              light: '#F3C85B',
+              dark: '#B8892B',
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
+  <style>
+    html { font-family: 'Plus Jakarta Sans', sans-serif; }
+    body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    .lucide { display: inline-block; vertical-align: middle; }
+  
+    /* Dark-mode: keep text-navy* utilities readable on dark backgrounds */
+    .dark .text-navy { color: #f8fafc; }
+    .dark .text-navy\/80 { color: #e2e8f0; }
+    .dark .text-navy\/70 { color: #cbd5e1; }
+    .dark .text-navy\/60 { color: #cbd5e1; }
+    .dark .text-navy\/55 { color: #94a3b8; }
+    .dark .text-navy\/50 { color: #94a3b8; }
+</style>
+</head>
+
+<body class="bg-white dark:bg-slate-950 text-navy dark:text-slate-100 antialiased">
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="sticky top-0 z-50 bg-navy/95 border-b border-white/10">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <!-- Logo -->
+        <a href="#beranda" class="flex items-center gap-2.5">
+          <img src="./assets/logo_sman1waled.png"
+               alt="Logo SMA Negeri 1 Waled"
+               class="h-11 w-11 rounded-full bg-white p-0.5 object-contain ring-2 ring-gold/60" />
+          <span class="leading-tight">
+            <span class="block text-base md:text-lg font-extrabold text-white tracking-tight">SMA Negeri 1 <span class="text-gold">Waled</span></span>
+            <span class="block text-[10px] md:text-[11px] font-medium tracking-widest text-slate-400 uppercase">Kabupaten Cirebon</span>
+          </span>
+        </a>
+
+        <!-- Desktop menu -->
+        <div class="hidden lg:flex items-center gap-4">
+          <a href="#beranda" class="text-sm font-medium text-slate-300 hover:text-gold transition whitespace-nowrap">Beranda</a>
+          <a href="./guru.html" class="text-sm font-medium text-slate-300 hover:text-gold transition whitespace-nowrap">Guru &amp; Staf</a>
+          <a href="./berita.html" class="text-sm font-medium text-slate-300 hover:text-gold transition whitespace-nowrap">Berita &amp; Prestasi</a>
+          <a href="./organisasi.html" class="text-sm font-medium text-slate-300 hover:text-gold transition whitespace-nowrap">OSIS &amp; MPK</a>
+          <a href="./layanan.html" class="text-sm font-medium text-slate-300 hover:text-gold transition whitespace-nowrap">Layanan</a>
+          <div class="relative group">
+            <button class="inline-flex items-center gap-1.5 text-sm font-medium text-slate-300 hover:text-gold transition whitespace-nowrap" aria-haspopup="true" aria-expanded="false">
+              Portal Digital <i data-lucide="chevron-down" class="h-4 w-4"></i>
+            </button>
+            <div class="absolute left-0 top-full pt-2 hidden group-hover:block group-focus-within:block">
+              <div class="min-w-[180px] rounded-xl bg-navy/95 border border-white/10 shadow-xl py-1">
+                <!-- Ganti dengan URL sistem sekolah agar mudah diisi admin -->
+                <a href="#" class="flex items-center gap-2 px-4 py-2.5 text-sm text-slate-300 hover:bg-white/10 hover:text-gold transition"><i data-lucide="library" class="h-4 w-4 text-gold"></i> E-Library</a>
+                <a href="#" class="flex items-center gap-2 px-4 py-2.5 text-sm text-slate-300 hover:bg-white/10 hover:text-gold transition"><i data-lucide="clipboard-check" class="h-4 w-4 text-gold"></i> E-Absen</a>
+                <a href="#" class="flex items-center gap-2 px-4 py-2.5 text-sm text-slate-300 hover:bg-white/10 hover:text-gold transition"><i data-lucide="file-text" class="h-4 w-4 text-gold"></i> E-Rapor</a>
+                <a href="#daftar" class="flex items-center gap-2 px-4 py-2.5 text-sm text-slate-300 hover:bg-white/10 hover:text-gold transition"><i data-lucide="user-plus" class="h-4 w-4 text-gold"></i> Portal PPDB</a>
+              </div>
+            </div>
+          </div>
+          <a href="#kurikulum" class="text-sm font-medium text-slate-300 hover:text-gold transition whitespace-nowrap">Kurikulum</a>
+          <a href="#ekskul" class="text-sm font-medium text-slate-300 hover:text-gold transition whitespace-nowrap">Ekstrakurikuler</a>
+          <a href="#kontak" class="text-sm font-medium text-slate-300 hover:text-gold transition whitespace-nowrap">Kontak</a>
+          <button id="themeToggle" class="text-slate-300 hover:text-gold transition p-1.5 rounded-lg hover:bg-white/10" aria-label="Ganti tema">
+            <i data-lucide="moon" class="h-5 w-5 theme-icon-light"></i>
+            <i data-lucide="sun" class="h-5 w-5 theme-icon-dark hidden"></i>
+          </button>
+          <a href="#daftar" id="daftarBtnDesktop" class="inline-flex items-center gap-2 rounded-full bg-gold px-5 py-2.5 text-sm font-bold text-navy shadow-lg shadow-gold/30 hover:bg-gold-light transition">
+            <i data-lucide="user-plus" class="h-4 w-4"></i>
+            Daftar PPDB
+          </a>
+        </div>
+
+        <!-- Mobile toggle -->
+        <button id="menuBtn" class="lg:hidden text-white p-2 rounded-lg hover:bg-white/10 transition" aria-label="Buka menu">
+          <i data-lucide="menu" class="h-6 w-6"></i>
+        </button>
+      </div>
+
+      <!-- Mobile menu -->
+      <div id="mobileMenu" class="hidden lg:hidden pb-4">
+        <div class="flex flex-col gap-2">
+          <a href="#beranda" class="px-3 py-2 text-sm font-medium text-slate-300 hover:text-gold rounded-lg hover:bg-white/10">Beranda</a>
+          <a href="./guru.html" class="px-3 py-2 text-sm font-medium text-slate-300 hover:text-gold rounded-lg hover:bg-white/10">Guru &amp; Staf</a>
+          <a href="./berita.html" class="px-3 py-2 text-sm font-medium text-slate-300 hover:text-gold rounded-lg hover:bg-white/10">Berita &amp; Prestasi</a>
+          <a href="./organisasi.html" class="px-3 py-2 text-sm font-medium text-slate-300 hover:text-gold rounded-lg hover:bg-white/10">OSIS &amp; MPK</a>
+          <a href="./layanan.html" class="px-3 py-2 text-sm font-medium text-slate-300 hover:text-gold rounded-lg hover:bg-white/10">Layanan</a>
+          <div class="relative">
+            <button class="flex w-full items-center justify-between px-3 py-2 text-sm font-medium text-slate-300 hover:text-gold rounded-lg hover:bg-white/10" data-toggle-mobile-portal>
+              Portal Digital <i data-lucide="chevron-down" class="h-4 w-4"></i>
+            </button>
+            <div class="hidden pl-4 space-y-1" data-mobile-portal-items>
+              <!-- Ganti dengan URL sistem sekolah agar mudah diisi admin -->
+              <a href="#" class="px-3 py-2 text-xs text-slate-400 hover:text-gold rounded-lg hover:bg-white/10">E-Library</a>
+              <a href="#" class="px-3 py-2 text-xs text-slate-400 hover:text-gold rounded-lg hover:bg-white/10">E-Absen</a>
+              <a href="#" class="px-3 py-2 text-xs text-slate-400 hover:text-gold rounded-lg hover:bg-white/10">E-Rapor</a>
+              <a href="#daftar" class="px-3 py-2 text-xs text-slate-400 hover:text-gold rounded-lg hover:bg-white/10">Portal PPDB</a>
+            </div>
+          </div>
+          <a href="#kurikulum" class="px-3 py-2 text-sm font-medium text-slate-300 hover:text-gold rounded-lg hover:bg-white/10">Kurikulum</a>
+          <a href="#ekskul" class="px-3 py-2 text-sm font-medium text-slate-300 hover:text-gold rounded-lg hover:bg-white/10">Ekstrakurikuler</a>
+          <a href="#fasilitas" class="px-3 py-2 text-sm font-medium text-slate-300 hover:text-gold rounded-lg hover:bg-white/10">Fasilitas</a>
+          <a href="#kontak" class="px-3 py-2 text-sm font-medium text-slate-300 hover:text-gold rounded-lg hover:bg-white/10">Kontak</a>
+          <button id="themeToggleMobile" class="flex items-center gap-2 px-3 py-2 text-sm font-medium text-slate-300 hover:text-gold rounded-lg hover:bg-white/10">
+            <i data-lucide="moon" class="h-4 w-4 theme-icon-light"></i>
+            <i data-lucide="sun" class="h-4 w-4 theme-icon-dark hidden"></i>
+            Ganti Tema
+          </button>
+          <a href="#daftar" id="daftarBtnMobile" class="mt-2 inline-flex items-center justify-center gap-2 rounded-full bg-gold px-5 py-3 text-sm font-bold text-navy shadow-lg shadow-gold/30">
+            <i data-lucide="user-plus" class="h-4 w-4"></i> Daftar PPDB
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="beranda" class="relative bg-navy text-white overflow-hidden">
+    <!-- background image -->
+    <div class="absolute inset-0">
+      <img
+        src="./assets/pexels_15261241.jpg"
+        alt="Gedung sekolah"
+        class="h-full w-full object-cover opacity-30"
+      />
+    </div>
+
+    <div class="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-28">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <!-- Left: copy -->
+        <div>
+          <span class="inline-flex items-center gap-2 rounded-full bg-gold/15 border border-gold/30 px-4 py-1.5 text-xs font-semibold text-gold mb-6">
+            <i data-lucide="sparkles" class="h-4 w-4"></i>
+            Terakreditasi A • “Zamrud di Ujung Perbatasan Jawa Barat &amp; Jawa Tengah”
+          </span>
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight">
+            SMAN 1 <span class="text-gold">Waled</span> — Sekolah Negeri Berkarakter &amp; Berprestasi
+          </h1>
+          <p class="mt-6 text-lg text-slate-300 max-w-xl leading-relaxed">
+            Berdiri sejak 2003 di Waled Kota, Kabupaten Cirebon. Kurikulum Merdeka, motto <strong class="text-gold">SIAP</strong> —
+            Santun dalam bahasa, Inovatif dalam karya, Agamis dalam krida, Prestasi dalam cipta.
+          </p>
+          <div class="mt-8 flex flex-wrap gap-4">
+            <a href="#daftar" id="daftarBtnHero" class="inline-flex items-center gap-2 rounded-full bg-gold px-7 py-3.5 text-base font-bold text-navy shadow-xl shadow-gold/30 hover:bg-gold-light hover:-translate-y-0.5 transition">
+              <i data-lucide="rocket" class="h-5 w-5"></i>
+              Daftar Sekarang
+            </a>
+            <a href="#kurikulum" class="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/5 px-7 py-3.5 text-base font-semibold text-white hover:bg-white/10 transition">
+              <i data-lucide="arrow-down" class="h-5 w-5"></i>
+              Pelajari Lebih Lanjut
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: image -->
+        <div class="hidden lg:block">
+          <div class="relative">
+            <img
+              src="./assets/pexels_17074481.jpg"
+              alt="Siswa SMA"
+              class="rounded-3xl shadow-2xl ring-1 ring-white/10"
+            />
+            <div class="absolute -bottom-6 -left-6 bg-white rounded-2xl shadow-xl px-5 py-4 flex items-center gap-3">
+              <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-gold/15 text-gold">
+                <i data-lucide="trophy" class="h-6 w-6"></i>
+              </span>
+              <div>
+                <p class="text-2xl font-extrabold text-navy">26</p>
+                <p class="text-xs font-medium text-navy/60">Rombongan Belajar</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===================== STAT KARTU ===================== -->
+      <div class="mt-16 grid sm:grid-cols-3 gap-5">
+        <div class="rounded-2xl bg-white/5 border border-white/10 p-6 text-center hover:bg-white/10 transition group">
+          <span class="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-gold/15 text-gold group-hover:scale-110 transition">
+            <i data-lucide="award" class="h-7 w-7"></i>
+          </span>
+          <p class="mt-4 text-4xl font-extrabold text-white"><span data-counter-static>A</span></p>
+          <p class="mt-1 text-sm font-medium text-slate-400">Akreditasi</p>
+        </div>
+        <div class="rounded-2xl bg-white/5 border border-white/10 p-6 text-center hover:bg-white/10 transition group">
+          <span class="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-gold/15 text-gold group-hover:scale-110 transition">
+            <i data-lucide="trending-up" class="h-7 w-7"></i>
+          </span>
+          <p class="mt-4 text-4xl font-extrabold text-white"><span data-counter="1" data-target="2003" data-suffix="">0</span></p>
+          <p class="mt-1 text-sm font-medium text-slate-400">Berdiri Sejak</p>
+        </div>
+        <div class="rounded-2xl bg-white/5 border border-white/10 p-6 text-center hover:bg-white/10 transition group">
+          <span class="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-gold/15 text-gold group-hover:scale-110 transition">
+            <i data-lucide="users" class="h-7 w-7"></i>
+          </span>
+          <p class="mt-4 text-4xl font-extrabold text-white"><span data-counter="1" data-target="10" data-suffix="">0</span></p>
+          <p class="mt-1 text-sm font-medium text-slate-400">Ekstrakurikuler &amp; Organisasi</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== KURIKULUM & FASILITAS ===================== -->
+  <section id="kurikulum" class="py-20 md:py-28 bg-slate-50 dark:bg-slate-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto">
+        <span class="text-gold font-bold text-sm uppercase tracking-wider">Kurikulum &amp; Fasilitas</span>
+        <h2 class="mt-3 text-3xl md:text-4xl font-extrabold text-navy">Belajar Menyeluruh, Berkembang Utuh</h2>
+        <p class="mt-4 text-navy/60 leading-relaxed">
+          SMA Negeri 1 Waled menerapkan Kurikulum Merdeka dengan penguatan literasi, numerasi, dan profil Pelajar Pancasila.
+          Didukung ruang kelas, laboratorium, perpustakaan (E-Library), dan sistem absensi digital sekolah.
+        </p>
+      </div>
+
+      <div class="mt-14 grid md:grid-cols-2 gap-8 items-center">
+        <!-- Image -->
+        <div class="relative">
+          <img
+            src="./assets/pexels_29210065.jpg"
+            alt="Lab sekolah"
+            class="rounded-3xl shadow-xl w-full object-cover aspect-[4/3]"
+          />
+          <div class="absolute -top-5 -right-5 bg-gold text-navy rounded-2xl px-5 py-3 shadow-xl flex items-center gap-2">
+            <i data-lucide="flask-conical" class="h-5 w-5"></i>
+            <span class="font-bold text-sm">Lab Lengkap</span>
+          </div>
+        </div>
+
+        <!-- Feature list -->
+        <div class="space-y-6">
+          <div class="flex gap-4">
+            <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-navy text-gold">
+              <i data-lucide="book-open" class="h-6 w-6"></i>
+            </span>
+            <div>
+              <h3 class="text-lg font-bold text-navy">Kurikulum Merdeka + Program Penguatan</h3>
+              <p class="mt-1 text-navy/60 text-sm leading-relaxed">Pembelajaran intrakurikuler &amp; ekstrakurikuler yang terpadu, terorganisir, terarah, dan berkesinambungan.</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-navy text-gold">
+              <i data-lucide="cpu" class="h-6 w-6"></i>
+            </span>
+            <div>
+              <h3 class="text-lg font-bold text-navy">Laboratorium &amp; E-Library</h3>
+              <p class="mt-1 text-navy/60 text-sm leading-relaxed">Lab fisika, kimia, dan biologi plus perpustakaan digital untuk literasi &amp; penulisan karya ilmiah remaja.</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-navy text-gold">
+              <i data-lucide="monitor" class="h-6 w-6"></i>
+            </span>
+            <div>
+              <h3 class="text-lg font-bold text-navy">E-Absen &amp; Sistem Informasi</h3>
+              <p class="mt-1 text-navy/60 text-sm leading-relaxed">Absensi guru dan siswa daring, rapor digital, serta topologi jaringan Ethernet sekolah 300 Mbps.</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-navy text-gold">
+              <i data-lucide="heart-handshake" class="h-6 w-6"></i>
+            </span>
+            <div>
+              <h3 class="text-lg font-bold text-navy">Pembinaan Karakter &amp; Keagamaan</h3>
+              <p class="mt-1 text-navy/60 text-sm leading-relaxed">Pembiasaan sosial dan agamis, OSIS/MPK, Rohis, serta bimbingan konseling menuju generasi berakhlaqul karimah.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== VISI MISI ===================== -->
+  <section class="py-20 md:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto">
+        <span class="text-gold font-bold text-sm uppercase tracking-wider">Sambutan &amp; Visi Misi</span>
+        <h2 class="mt-3 text-3xl md:text-4xl font-extrabold text-navy">Menuju Generasi Berakhlakul Karimah</h2>
+      </div>
+      <div class="mt-12 grid md:grid-cols-3 gap-6">
+        <div class="rounded-3xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 p-7">
+          <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-navy text-gold"><i data-lucide="eye" class="h-6 w-6"></i></span>
+          <h3 class="mt-5 text-lg font-extrabold text-navy">Visi</h3>
+          <p class="mt-2 text-sm text-navy/60 leading-relaxed">Terwujudnya peserta didik yang beriman dan bertaqwa, berprestasi, peduli terhadap lingkungan serta menguasai ilmu pengetahuan dan teknologi.</p>
+        </div>
+        <div class="rounded-3xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 p-7">
+          <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-navy text-gold"><i data-lucide="list-checks" class="h-6 w-6"></i></span>
+          <h3 class="mt-5 text-lg font-extrabold text-navy">Misi</h3>
+          <ul class="mt-2 space-y-1.5 text-sm text-navy/60 leading-relaxed list-disc list-inside">
+            <li>Menciptakan sekolah berkualitas dan siswa berprestasi.</li>
+            <li>Pembinaan akademik &amp; non-akademik terpadu.</li>
+            <li>Prestasi di bidang olahraga, seni, dan budaya.</li>
+            <li>Pribadi berbudi luhur melalui pembiasaan sosial &amp; agamis.</li>
+          </ul>
+        </div>
+        <div class="rounded-3xl border-2 border-gold bg-gold/10 p-7">
+          <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-gold text-navy"><i data-lucide="flag" class="h-6 w-6"></i></span>
+          <h3 class="mt-5 text-lg font-extrabold text-navy">Motto: SIAP</h3>
+          <p class="mt-2 text-sm text-navy/80 leading-relaxed"><strong>S</strong>antun dalam bahasa, <strong>I</strong>novatif dalam karya, <strong>A</strong>gamis dalam krida, dan <strong>P</strong>restasi dalam cipta.</p>
+          <p class="mt-4 text-xs text-navy/50">— Didi Winardi, S.Pd<br>Kepala SMA Negeri 1 Waled</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EKSTRAKURIKULER ===================== -->
+  <section id="ekskul" class="py-20 md:py-28 bg-slate-50 dark:bg-slate-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto">
+        <span class="text-gold font-bold text-sm uppercase tracking-wider">Ekstrakurikuler</span>
+        <h2 class="mt-3 text-3xl md:text-4xl font-extrabold text-navy">10 Program Pengembangan Diri</h2>
+        <p class="mt-4 text-navy/60 leading-relaxed">Dari organisasi siswa hingga sains, olahraga, dan seni — pilih kategori untuk menjelajahi kegiatan di SMAN 1 Waled.</p>
+      </div>
+
+      <!-- Filter -->
+      <div class="mt-10 flex flex-wrap justify-center gap-3" id="filterBar">
+        <button data-filter="semua" class="filter-btn active rounded-full px-5 py-2.5 text-sm font-bold transition" >Semua</button>
+        <button data-filter="organisasi" class="filter-btn rounded-full px-5 py-2.5 text-sm font-bold transition">
+          <span class="inline-flex items-center gap-2"><i data-lucide="users" class="h-4 w-4"></i> Organisasi &amp; Kerohanian</span>
+        </button>
+        <button data-filter="akademik" class="filter-btn rounded-full px-5 py-2.5 text-sm font-bold transition">
+          <span class="inline-flex items-center gap-2"><i data-lucide="book-open" class="h-4 w-4"></i> Akademik &amp; Seni</span>
+        </button>
+        <button data-filter="olahraga" class="filter-btn rounded-full px-5 py-2.5 text-sm font-bold transition">
+                  <span class="inline-flex items-center gap-2"><i data-lucide="trophy" class="h-4 w-4"></i> Olahraga &amp; Alam</span>
+                </button>
+              </div>
+
+              <!-- Grid -->
+              <div id="ekskulGrid" class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8"></div>
+
+              <!-- Empty state -->
+              <div id="ekskulEmpty" class="hidden text-center py-16">
+                <i data-lucide="search-x" class="h-12 w-12 mx-auto text-slate-300 dark:text-slate-600"></i>
+                <p class="mt-4 text-sm font-bold text-slate-500">Tidak ada program dalam kategori ini.</p>
+              </div>
+
+          </div>
+          </section>
+
+  <!-- ===================== FASILITAS GALLERY ===================== -->
+  <section id="fasilitas" class="py-20 md:py-28 bg-navy text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto">
+        <span class="text-gold font-bold text-sm uppercase tracking-wider">Fasilitas</span>
+        <h2 class="mt-3 text-3xl md:text-4xl font-extrabold">Lingkungan Belajar yang Inspirasif</h2>
+        <p class="mt-4 text-slate-400 leading-relaxed">Dari ruang kelas hingga lapangan, setiap sudut dirancang untuk kenyamanan dan produktivitas.</p>
+      </div>
+
+      <div class="mt-12 grid grid-cols-2 md:grid-cols-4 gap-4">
+        <img src="./assets/pexels_16173473.jpg" alt="Gedung" class="rounded-2xl h-40 md:h-56 w-full object-cover hover:scale-105 transition duration-500" />
+        <img src="./assets/pexels_8532824.jpg" alt="Lab" class="rounded-2xl h-40 md:h-56 w-full object-cover hover:scale-105 transition duration-500" />
+        <img src="./assets/pexels_32125755.jpg" alt="Lapangan" class="rounded-2xl h-40 md:h-56 w-full object-cover hover:scale-105 transition duration-500" />
+        <img src="./assets/pexels_18507209.jpg" alt="Perpustakaan" class="rounded-2xl h-40 md:h-56 w-full object-cover hover:scale-105 transition duration-500" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA DAFTAR ===================== -->
+  
+  <!-- ===================== JEJAK ALUMNI & SEBARAN PTN ===================== -->
+  <!-- Edit data alumni di bawah ini sesuai data terbaru SMA Negeri 1 Waled -->
+  <section class="bg-white dark:bg-slate-900 py-16 md:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto">
+        <span class="inline-flex items-center gap-2 rounded-full bg-gold/15 text-gold px-4 py-1.5 text-xs font-bold uppercase tracking-widest mb-4">
+          <i data-lucide="graduation-cap" class="h-4 w-4"></i> Jejak Alumni
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-navy dark:text-white">Sebaran <span class="text-gold">PTN</span></h2>
+        <p class="mt-3 text-sm text-slate-500 dark:text-slate-400">Lulusan SMAN 1 Waled tersebar di berbagai PTN bergengsi di seluruh Indonesia.</p>
+      </div>
+
+      <!-- Statistik ringkas -->
+      <div class="mt-12 grid grid-cols-2 md:grid-cols-4 gap-5">
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-800 p-5 text-center">
+          <p class="text-3xl font-extrabold text-navy dark:text-gold">42</p>
+          <p class="mt-1 text-xs text-slate-500 dark:text-slate-400">SNBP 2025</p>
+        </div>
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-800 p-5 text-center">
+          <p class="text-3xl font-extrabold text-navy dark:text-gold">28</p>
+          <p class="mt-1 text-xs text-slate-500 dark:text-slate-400">SNBT 2025</p>
+        </div>
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-800 p-5 text-center">
+          <p class="text-3xl font-extrabold text-navy dark:text-gold">70</p>
+          <p class="mt-1 text-xs text-slate-500 dark:text-slate-400">Total PTN</p>
+        </div>
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-800 p-5 text-center">
+          <p class="text-3xl font-extrabold text-navy dark:text-gold">12</p>
+          <p class="mt-1 text-xs text-slate-500 dark:text-slate-400">PTN Tujuan</p>
+        </div>
+      </div>
+
+      <!-- Grid alumni -->
+      <div class="mt-10 grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+        <!-- Edit nama, tahun, jalur, dan PTN di bawah ini -->
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5">
+          <div class="flex items-center gap-3">
+            <span class="flex h-10 w-10 items-center justify-center rounded-full bg-navy text-gold font-extrabold text-sm">AH</span>
+            <div>
+              <p class="text-sm font-bold text-navy dark:text-white">Ahmad Fauzi</p>
+              <p class="text-xs text-slate-400">Lulus 2024</p>
+            </div>
+          </div>
+          <div class="mt-3 flex items-center gap-2">
+            <span class="rounded-full bg-gold/15 text-gold px-2.5 py-0.5 text-xs font-bold">SNBP</span>
+            <p class="text-xs font-bold text-navy dark:text-slate-300">ITB — Teknik Informatika</p>
+          </div>
+        </div>
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5">
+          <div class="flex items-center gap-3">
+            <span class="flex h-10 w-10 items-center justify-center rounded-full bg-navy text-gold font-extrabold text-sm">NS</span>
+            <div>
+              <p class="text-sm font-bold text-navy dark:text-white">Nadia Salsabila</p>
+              <p class="text-xs text-slate-400">Lulus 2024</p>
+            </div>
+          </div>
+          <div class="mt-3 flex items-center gap-2">
+            <span class="rounded-full bg-gold/15 text-gold px-2.5 py-0.5 text-xs font-bold">SNBP</span>
+            <p class="text-xs font-bold text-navy dark:text-slate-300">UI — Kedokteran</p>
+          </div>
+        </div>
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5">
+          <div class="flex items-center gap-3">
+            <span class="flex h-10 w-10 items-center justify-center rounded-full bg-navy text-gold font-extrabold text-sm">RP</span>
+            <div>
+              <p class="text-sm font-bold text-navy dark:text-white">Rizky Pratama</p>
+              <p class="text-xs text-slate-400">Lulus 2024</p>
+            </div>
+          </div>
+          <div class="mt-3 flex items-center gap-2">
+            <span class="rounded-full bg-gold/15 text-gold px-2.5 py-0.5 text-xs font-bold">SNBT</span>
+            <p class="text-xs font-bold text-navy dark:text-slate-300">UGM — Akuntansi</p>
+          </div>
+        </div>
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5">
+          <div class="flex items-center gap-3">
+            <span class="flex h-10 w-10 items-center justify-center rounded-full bg-navy text-gold font-extrabold text-sm">FM</span>
+            <div>
+              <p class="text-sm font-bold text-navy dark:text-white">Fitri Mahdani</p>
+              <p class="text-xs text-slate-400">Lulus 2023</p>
+            </div>
+          </div>
+          <div class="mt-3 flex items-center gap-2">
+            <span class="rounded-full bg-gold/15 text-gold px-2.5 py-0.5 text-xs font-bold">SNBP</span>
+            <p class="text-xs font-bold text-navy dark:text-slate-300">Unpad — Hukum</p>
+          </div>
+        </div>
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5">
+          <div class="flex items-center gap-3">
+            <span class="flex h-10 w-10 items-center justify-center rounded-full bg-navy text-gold font-extrabold text-sm">DW</span>
+            <div>
+              <p class="text-sm font-bold text-navy dark:text-white">Dewi Lestari</p>
+              <p class="text-xs text-slate-400">Lulus 2023</p>
+            </div>
+          </div>
+          <div class="mt-3 flex items-center gap-2">
+            <span class="rounded-full bg-gold/15 text-gold px-2.5 py-0.5 text-xs font-bold">SNBT</span>
+            <p class="text-xs font-bold text-navy dark:text-slate-300">IPB — Bioteknologi</p>
+          </div>
+        </div>
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5">
+          <div class="flex items-center gap-3">
+            <span class="flex h-10 w-10 items-center justify-center rounded-full bg-navy text-gold font-extrabold text-sm">HA</span>
+            <div>
+              <p class="text-sm font-bold text-navy dark:text-white">Hafiz Alfarizi</p>
+              <p class="text-xs text-slate-400">Lulus 2023</p>
+            </div>
+          </div>
+          <div class="mt-3 flex items-center gap-2">
+            <span class="rounded-full bg-gold/15 text-gold px-2.5 py-0.5 text-xs font-bold">SNBP</span>
+            <p class="text-xs font-bold text-navy dark:text-slate-300">UNY — Pendidikan Matematika</p>
+          </div>
+        </div>
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5">
+          <div class="flex items-center gap-3">
+            <span class="flex h-10 w-10 items-center justify-center rounded-full bg-navy text-gold font-extrabold text-sm">SK</span>
+            <div>
+              <p class="text-sm font-bold text-navy dark:text-white">Siti Khorida</p>
+              <p class="text-xs text-slate-400">Lulus 2024</p>
+            </div>
+          </div>
+          <div class="mt-3 flex items-center gap-2">
+            <span class="rounded-full bg-gold/15 text-gold px-2.5 py-0.5 text-xs font-bold">SNBT</span>
+            <p class="text-xs font-bold text-navy dark:text-slate-300">UGM — Farmasi</p>
+          </div>
+        </div>
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5">
+          <div class="flex items-center gap-3">
+            <span class="flex h-10 w-10 items-center justify-center rounded-full bg-navy text-gold font-extrabold text-sm">MR</span>
+            <div>
+              <p class="text-sm font-bold text-navy dark:text-white">Muhammad Rizki</p>
+              <p class="text-xs text-slate-400">Lulus 2024</p>
+            </div>
+          </div>
+          <div class="mt-3 flex items-center gap-2">
+            <span class="rounded-full bg-gold/15 text-gold px-2.5 py-0.5 text-xs font-bold">SNBP</span>
+            <p class="text-xs font-bold text-navy dark:text-slate-300">UI — Teknik Industri</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===================== FAQ PPDB & PETA LOKASI ===================== -->
+  <!-- Edit konten FAQ sesuai kebijakan PPDB terbaru SMA Negeri 1 Waled -->
+  <section class="bg-slate-50 dark:bg-slate-900 py-16 md:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="inline-flex items-center gap-2 rounded-full bg-gold/15 text-gold px-4 py-1.5 text-xs font-bold uppercase tracking-widest mb-4">
+          <i data-lucide="help-circle" class="h-4 w-4"></i> Informasi
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-navy dark:text-white">FAQ &amp; <span class="text-gold">Peta</span> Lokasi</h2>
+        <p class="mt-3 text-sm text-slate-500 dark:text-slate-400">Semua yang perlu Anda tahu tentang PPDB 2026 dan lokasi sekolah.</p>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-10">
+        <!-- FAQ Accordion -->
+        <div>
+          <h3 class="text-lg font-extrabold text-navy dark:text-white mb-5">Frequently Asked Questions</h3>
+          <div class="space-y-3" id="faqAccordion">
+            <!-- Jalur Zonasi -->
+            <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 overflow-hidden">
+              <button class="faq-btn w-full flex items-center justify-between p-5 text-left" data-faq="zonasi">
+                <span class="text-sm font-bold text-navy dark:text-white">Apa itu Jalur Zonasi?</span>
+                <i data-lucide="chevron-down" class="h-5 w-5 text-gold faq-icon transition-transform"></i>
+              </button>
+              <div class="faq-content hidden px-5 pb-5 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                <p><strong class="text-navy dark:text-white">Jalur Zonasi</strong> memberikan kuota 50% dari total daya tampung. Calon siswa yang berdomisili di zona terdekat SMA Negeri 1 Waled (Kec. Waled dan sekitarnya) diprioritaskan. Persyaratan: akta kelahiran, KTP keluarga, KK, dan rapor semester 1-4. Pendaftaran dilakukan secara daring melalui portal PPDB resmi.</p>
+              </div>
+            </div>
+            <!-- Jalur Afirmasi -->
+            <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 overflow-hidden">
+              <button class="faq-btn w-full flex items-center justify-between p-5 text-left" data-faq="afirmasi">
+                <span class="text-sm font-bold text-navy dark:text-white">Apa itu Jalur Afirmasi?</span>
+                <i data-lucide="chevron-down" class="h-5 w-5 text-gold faq-icon transition-transform"></i>
+              </button>
+              <div class="faq-content hidden px-5 pb-5 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                <p><strong class="text-navy dark:text-white">Jalur Afirmasi</strong> diperuntukkan bagi siswa dari keluarga kurang mampu secara ekonomi. Kuota 5% dari total daya tampung. Persyaratan: sertifikat/akta penerima PKH, KIP, atau bukti pendukung lain dari Dinas Sosial. Siswa tidak perlu bersaing berdasarkan nilai.</p>
+              </div>
+            </div>
+            <!-- Jalur Prestasi -->
+            <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 overflow-hidden">
+              <button class="faq-btn w-full flex items-center justify-between p-5 text-left" data-faq="prestasi">
+                <span class="text-sm font-bold text-navy dark:text-white">Apa itu Jalur Prestasi?</span>
+                <i data-lucide="chevron-down" class="h-5 w-5 text-gold faq-icon transition-transform"></i>
+              </button>
+              <div class="faq-content hidden px-5 pb-5 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                <p><strong class="text-navy dark:text-white">Jalur Prestasi</strong> memberikan kuota 20% bagi siswa berprestasi di bidang akademik dan non-akademik (olahraga, seni, sains). Kuota 25% untuk jalur non-zonasi (lulusan SMP/MTs di luar zona). Persyaratan: rapor dengan nilai rata-rata minimal 85, atau sertifikat prestasi tingkat kabupaten/nasional ke atas.</p>
+              </div>
+            </div>
+            <!-- Jalur Perpindahan Tugas Orang Tua -->
+            <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 overflow-hidden">
+              <button class="faq-btn w-full flex items-center justify-between p-5 text-left" data-faq="perpindahan">
+                <span class="text-sm font-bold text-navy dark:text-white">Jalur Perpindahan Tugas Orang Tua</span>
+                <i data-lucide="chevron-down" class="h-5 w-5 text-gold faq-icon transition-transform"></i>
+              </button>
+              <div class="faq-content hidden px-5 pb-5 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                <p><strong class="text-navy dark:text-white">Jalur Perpindahan Tugas Orang Tua/Wali</strong> memberikan kuota 5% bagi calon siswa yang orang tuanya pindah tugas kerja ke wilayah Kec. Waled. Persyaratan: surat perintah mutasi/pindah tugas dari instansi/perorangan, KK baru, dan surat penugasan orang tua. Pendaftaran dilakukan di luar jadwal reguler.</p>
+              </div>
+            </div>
+            <!-- Alur Pendaftaran -->
+            <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 overflow-hidden">
+              <button class="faq-btn w-full flex items-center justify-between p-5 text-left" data-faq="alur">
+                <span class="text-sm font-bold text-navy dark:text-white">Bagaimana alur pendaftaran PPDB?</span>
+                <i data-lucide="chevron-down" class="h-5 w-5 text-gold faq-icon transition-transform"></i>
+              </button>
+              <div class="faq-content hidden px-5 pb-5 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                <p><strong class="text-navy dark:text-white">Alur Pendaftaran:</strong> (1) Registrasi akun di portal PPDB resmi. (2) Unggah berkas persyaratan (akta, KK, rapor, dan lain-lain). (3) Pilih jalur dan sekolah tujuan. (4) Verifikasi data oleh panitia. (5) Menunggu pengumuman hasil. (6) Daftar ulang di sekolah untuk siswa yang diterima. Jadwal lengkap dapat dilihat di <a href="#daftar" class="text-gold underline">Portal PPDB</a>.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Google Maps -->
+        <div class="flex flex-col">
+          <h3 class="text-lg font-extrabold text-navy dark:text-white mb-5">Lokasi Sekolah</h3>
+          <div class="flex-1 rounded-3xl overflow-hidden border border-slate-200 dark:border-slate-800 min-h-[300px]">
+            <!-- Edit koordinat/alamat sesuai SMA Negeri 1 Waled, Kab. Cirebon -->
+            <iframe
+              src="https://www.google.com/maps?q=SMA+Negeri+1+Waled,+Kabupaten+Cirebon,+Jawa+Barat&output=embed"
+              width="100%" height="400" style="border:0; border-radius:1rem;"
+              allowfullscreen loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Peta SMA Negeri 1 Waled"
+            ></iframe>
+          </div>
+          <div class="mt-4 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4">
+            <div class="flex items-start gap-3">
+              <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gold/15 text-gold"><i data-lucide="map-pin" class="h-5 w-5"></i></span>
+              <div>
+                <p class="text-sm font-bold text-navy dark:text-white">Jl. Raya Dewi Sartika No. 03</p>
+                <p class="text-xs text-slate-500 dark:text-slate-400">Waled Kota, Kec. Waled, Kab. Cirebon, Jawa Barat 45187</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<section id="daftar" class="py-20 bg-slate-50 dark:bg-slate-900">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center">
+      <h2 class="text-3xl md:text-4xl font-extrabold text-navy">Siap Bergabung di <span class="text-gold">SMA Negeri 1 Waled</span>?</h2>
+      <p class="mt-4 text-navy/60 max-w-xl mx-auto leading-relaxed">
+        Pendaftaran Peserta Didik Baru tahun ajaran 2027/2028 telah dibuka.
+        Kuota terbatas — amankan posisi putra-putri Anda sekarang.
+      </p>
+      <div class="mt-8 flex flex-wrap justify-center gap-4">
+        <a href="#daftar" id="daftarBtnCta1" class="inline-flex items-center gap-2 rounded-full bg-gold px-8 py-4 text-base font-bold text-navy shadow-xl shadow-gold/30 hover:bg-gold-light hover:-translate-y-0.5 transition">
+          <i data-lucide="user-plus" class="h-5 w-5"></i>
+          Daftar PPDB
+        </a>
+        <a href="#daftar" id="tourBtn" class="inline-flex items-center gap-2 rounded-full border border-navy/15 bg-white px-8 py-4 text-base font-semibold text-navy hover:bg-navy hover:text-white transition">
+          <i data-lucide="calendar" class="h-5 w-5"></i>
+          Jadwalkan Kunjungan
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer id="kontak" class="bg-navy text-white pt-16 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-4 gap-10 pb-10 border-b border-white/10">
+        <!-- Brand -->
+        <div class="md:col-span-1">
+          <div class="flex items-center gap-2">
+            <img src="./assets/logo_sman1waled.png"
+                 alt="Logo SMA Negeri 1 Waled" class="h-10 w-10 rounded-full bg-white p-0.5 object-contain" />
+            <span class="text-lg font-extrabold">SMA Negeri 1 Waled</span>
+          </div>
+          <p class="mt-4 text-sm text-slate-400 leading-relaxed">
+            “Zamrud di Ujung Perbatasan Jawa Barat &amp; Jawa Tengah”. Berdiri sejak 2003, terakreditasi A, motto SIAP: Santun, Inovatif, Agamis, Prestasi.
+          </p>
+        </div>
+
+        <!-- Link -->
+        <div>
+          <h4 class="font-bold text-white">Navigasi</h4>
+          <ul class="mt-4 space-y-2 text-sm text-slate-400">
+            <li><a href="#beranda" class="hover:text-gold transition">Beranda</a></li>
+            <li><a href="./guru.html" class="hover:text-gold transition">Guru &amp; Staf</a></li>
+            <li><a href="./berita.html" class="hover:text-gold transition">Berita &amp; Prestasi</a></li>
+            <li><a href="./organisasi.html" class="hover:text-gold transition">OSIS &amp; MPK</a></li>
+            <li><a href="./layanan.html" class="hover:text-gold transition">Layanan</a></li>
+            <li><a href="#kurikulum" class="hover:text-gold transition">Kurikulum</a></li>
+            <li><a href="#ekskul" class="hover:text-gold transition">Ekstrakurikuler</a></li>
+            <li><a href="#daftar" class="hover:text-gold transition">Daftar PPDB</a></li>
+          </ul>
+        </div>
+
+        <!-- Kontak -->
+        <div>
+          <h4 class="font-bold text-white">Hubungi Kami</h4>
+          <ul class="mt-4 space-y-3 text-sm text-slate-400">
+            <li class="flex items-start gap-2"><i data-lucide="map-pin" class="h-4 w-4 mt-0.5 text-gold"></i> Jl. Raya Dewi Sartika No. 03, Waled Kota, Kec. Waled, Kab. Cirebon, Jawa Barat 45187</li>
+            <li class="flex items-center gap-2"><i data-lucide="phone" class="h-4 w-4 text-gold"></i> (0231) 8303284</li>
+            <li class="flex items-center gap-2"><i data-lucide="mail" class="h-4 w-4 text-gold"></i> sman1waled@yahoo.co.id</li>
+            <li class="flex items-center gap-2"><i data-lucide="clock" class="h-4 w-4 text-gold"></i> Senin–Jumat, 07.00–15.00 WIB</li>
+          </ul>
+        </div>
+
+        <!-- Sosial media -->
+        <div>
+          <h4 class="font-bold text-white">Ikuti Kami</h4>
+          <div class="mt-4 flex gap-3">
+            <a href="https://www.instagram.com/officialsman1waled/" target="_blank" class="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 hover:bg-gold hover:text-navy transition"><i data-lucide="instagram" class="h-5 w-5"></i></a>
+            <a href="https://www.youtube.com/channel/UC-6r5CqHth3pQt5_NLL5dRg" target="_blank" class="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 hover:bg-gold hover:text-navy transition"><i data-lucide="youtube" class="h-5 w-5"></i></a>
+            <a href="https://smanegeri1waled.sch.id/" target="_blank" class="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 hover:bg-gold hover:text-navy transition"><i data-lucide="globe" class="h-5 w-5"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-slate-500">
+        <p>© 2026 SMA Negeri 1 Waled. Hak cipta dilindungi.</p>
+        <div class="flex gap-5">
+          <a href="#" class="hover:text-gold transition">Kebijakan Privasi</a>
+          <a href="https://smanegeri1waled.sch.id/" class="hover:text-gold transition">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== DATA & JS ===================== -->
+  <script>
+    // ---------- Ekstrakurikuler data ----------
+    const ekskulData = [
+      { id: 1,  kat: 'organisasi', nama: 'Pramuka', slug: 'pramuka',                   img: './assets/pexels_15186786.jpg',  desc: 'Pendidikan kepramukaan: kemah, baris-berbaris, dan pembinaan kepemimpinan siswa.', jadwal: 'Jumat, 15.00–17.00 WIB', pembina: 'Pak Edis / Bu Ani', prestasi: ['Juara 1 Lomba PMR Penggalang tingkat Cabang 2025','Peserta Jambore Daerah Jawa Barat 2025'],katLabel: 'Organisasi & Kepemimpinan' },
+      { id: 2,  kat: 'organisasi', nama: 'Paskibra', slug: 'paskibra',                  img: './assets/pexels_8934463.jpg',  desc: 'Pasukan Pengibar Bendera (Paskibra): latihan baris-berbaris, formasi upacara, dan pengibaran bendera.', jadwal: 'Selasa & Kamis, 16.00–18.00 WIB', pembina: 'Pak Karno / Bu Meri', prestasi: ['Juara 1 Paskibra tingkat Kabupaten Cirebon 2025','Perwakilan upacara HUT RI tingkat kecamatan'],katLabel: 'Organisasi & Kepemimpinan' },
+      { id: 3,  kat: 'organisasi', nama: 'PMR (Palang Merah Remaja)', slug: 'pmr', img: './assets/pexels_209878.jpg',   desc: 'Palang Merah Remaja: pertolongan pertama, donor darah, dan edukasi kesehatan sekolah.', jadwal: 'Rabu, 15.00–17.00 WIB', pembina: 'Bu Dian / Pak Iqbal', prestasi: ['Juara 1 Kompetensi PMR tingkat Provinsi 2025','Tim donor darah sukarela 2024'],katLabel: 'Organisasi & Kemanusiaan' },
+      { id: 4,  kat: 'olahraga',   nama: 'Siwapala', slug: 'siwapala',                 img: './assets/pexels_3659089.jpg',  desc: 'Siswa Waled Pencinta Alam: pendakian, outbound, dan pelestarian lingkungan.', jadwal: 'Sabtu, 07.00–12.00 WIB', pembina: 'Pak Yana / Bu Tonah', prestasi: ['Pendakian Gunung Ciremai 2025','Juara 2 Outbound Competition tingkat Jawa Barat'],katLabel: 'Alam & Bela Diri' },
+      { id: 5,  kat: 'akademik',   nama: 'Marching Band', slug: 'marching-band',            img: './assets/pexels_461912.jpg',   desc: 'Drumband sekolah: formasi musik, ketukan, dan penampilan resmi acara sekolah.', jadwal: 'Senin & Rabu, 16.00–18.00 WIB', pembina: 'Pak Angga / Bu Yessi', prestasi: ['Juara 1 Festival Drumband SMA se-Kota 2025','Penampilan resmi upacara peringatan HUT sekolah'],katLabel: 'Seni & Kreativitas' },
+      { id: 6,  kat: 'olahraga',   nama: 'Olahraga', slug: 'olahraga',                 img: './assets/pexels_408841.jpg',   desc: 'Pembinaan cabang olahraga: sepak bola, basket, voli, atletik, dan futsal.', jadwal: 'Senin, Rabu, Jumat, 16.00–18.00 WIB', pembina: 'Pak Nova / Bu Lilik', prestasi: ['Juara 1 Liga Sekolah Kabupaten Cirebon 2025','Tim basket terbaik regional 2024'],katLabel: 'Olahraga & Bela Diri' },
+      { id: 7,  kat: 'akademik',   nama: 'BinaCerdika', slug: 'binacerdika',              img: './assets/pexels_251189.jpg', desc: 'Kelompok Ilmiah & Akademik: olimpiade sains, debat, dan literasi baca.', jadwal: 'Selasa & Kamis, 15.00–17.00 WIB', pembina: 'Bu Nurul / Pak Lukman', prestasi: ['Juara 2 Olimpiade Matematika tingkat Provinsi 2025','3 siswa lolos final OSN 2025'],katLabel: 'Akademik & Literasi' },
+      { id: 8,  kat: 'akademik',   nama: 'Jurnalistik', slug: 'jurnalistik',             img: './assets/pexels_5033998.jpg',  desc: 'Klub jurnalistik: produksi berita, desain media sosial, dan dokumentasi kegiatan sekolah.', jadwal: 'Jumat, 15.00–17.00 WIB', pembina: 'Bu Wiwi / Pak Uud', prestasi: ['Juara 1 Lomba Jurnalistik Siswa 2025','Dokumentasi resmi agenda sekolah 2024–2026'],katLabel: 'Akademik & Literasi' },
+      { id: 9,  kat: 'organisasi', nama: 'IRMA (Ikatan Remaja Masjid)', slug: 'irma', img: './assets/pexels_1019820.jpg', desc: 'Ikatan Remaja Masjid: kajian rutin, tilawah, dan pengajian pemuda.', jadwal: 'Ahad, 14.00–16.00 WIB', pembina: 'Pak Padli / Bu Rita', prestasi: ['Juara 1 MTQ tingkat Kabupaten Cirebon 2025','Program pengajian rutin mingguan'],katLabel: 'Kerohanian' },
+      { id: 10, kat: 'olahraga',   nama: 'Pencak Silat', slug: 'pencak-silat',             img: './assets/pexels_3675976.jpg',  desc: 'Pembinaan bela diri pencak silat: teknik dasar, koreografi, dan kompetisi.', jadwal: 'Rabu & Jumat, 16.00–18.00 WIB', pembina: 'Pak Komari / Bu Sri', prestasi: ['Juara 2 Kejuaraan Pencak Silat tingkat Jawa Barat 2025','Medali emas Kejurda 2024'],katLabel: 'Olahraga & Bela Diri' },
+    ];
+
+    // ---------- Render grid ----------
+    const grid = document.getElementById('ekskulGrid');
+    const iconFor = {
+      organisasi: 'users',
+      akademik: 'book-open',
+      olahraga: 'trophy',
+    };
+    const katLabel = { organisasi: 'Organisasi & Kerohanian', akademik: 'Akademik & Seni', olahraga: 'Olahraga & Alam' };
+
+    function renderGrid(filter = 'semua') {
+      const items = filter === 'semua' ? ekskulData : ekskulData.filter(e => e.kat === filter);
+      grid.innerHTML = items.map(e => `
+        <article class="group rounded-3xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300">
+          <div class="relative overflow-hidden aspect-[4/3]">
+            <img src="${e.img}" alt="${e.nama}" loading="lazy" class="h-full w-full object-cover group-hover:scale-110 transition duration-500" />
+            <span class="absolute top-4 left-4 inline-flex items-center gap-1.5 rounded-full bg-navy/90 px-3 py-1.5 text-xs font-bold text-gold">
+              <i data-lucide="${iconFor[e.kat]}" class="h-3.5 w-3.5"></i>
+              ${katLabel[e.kat]}
+            </span>
+          </div>
+          <div class="p-5">
+            <h3 class="text-lg font-bold text-navy">${e.nama}</h3>
+            <p class="mt-1.5 text-sm text-navy/55 leading-relaxed">${e.desc}</p>
+            <a href="./ekskul-detail.html?id=${e.slug}" class="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-gold-dark hover:gap-2.5 transition-all">
+              Pelajari <i data-lucide="arrow-right" class="h-4 w-4"></i>
+            </a>
+          </div>
+        </article>
+      `).join('');
+      // re-render lucide icons inside newly injected html
+      if (typeof lucide !== 'undefined') lucide.createIcons();
+    }
+
+    // ---------- Filter buttons ----------
+    const filterBar = document.getElementById('filterBar');
+    filterBar.addEventListener('click', (ev) => {
+      const btn = ev.target.closest('.filter-btn');
+      if (!btn) return;
+      const filter = btn.dataset.filter;
+
+      // toggle active styling
+      filterBar.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      renderGrid(filter);
+    });
+
+    // apply default styles via CSS-in-JS (keeps single source)
+    const style = document.createElement('style');
+    style.textContent = `
+      .filter-btn { background:#fff; color:#0F172A; border:2px solid #e2e8f0; }
+      .filter-btn:hover { border-color:#F59E0B; color:#F59E0B; }
+      .filter-btn.active { background:#0F172A; color:#F59E0B; border-color:#0F172A; }
+    `;
+    document.head.appendChild(style);
+
+    // ---------- Modal close functions (global scope, hoisted) ----------
+    function closeEkskulModal() {
+      const m = document.getElementById('ekskulDetailModal');
+      if (!m || m.classList.contains('hidden')) return;
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+    function closeTourModal() {
+      const m = document.getElementById('tourModal');
+      if (!m || m.classList.contains('hidden')) return;
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+    function closePPDBModal() {
+      const m = document.getElementById('ppdbModal');
+      if (!m || m.classList.contains('hidden')) return;
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    // ---------- Global event delegation for ALL close buttons (survives lucide re-render) ----------
+    document.addEventListener('click', function(e) {
+      // Close buttons with data-close-modal attribute
+      const closeBtn = e.target.closest('[data-close-modal]');
+      if (closeBtn) {
+        const which = closeBtn.dataset.closeModal;
+        if (which === 'ekskul') closeEkskulModal();
+        else if (which === 'tour') closeTourModal();
+        else if (which === 'ppdb') closePPDBModal();
+        return;
+      }
+      // Overlay / backdrop clicks
+      if (e.target.id === 'edOverlay') { closeEkskulModal(); return; }
+      if (e.target.id === 'tourOverlay') { closeTourModal(); return; }
+      if (e.target.id === 'ppdbOverlay') { closePPDBModal(); return; }
+      // Open ekskul detail modal
+      const ekBtn = e.target.closest('[data-ekskul-btn]');
+      if (!ekBtn) return;
+      e.preventDefault();
+      const item = ekskulData.find(x => x.id === +ekBtn.dataset.ekskulBtn);
+      if (!item) return;
+      const m = document.getElementById('ekskulDetailModal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+      document.getElementById('edImg').src = item.img;
+      document.getElementById('edName').textContent = item.nama;
+      document.getElementById('edDesc').textContent = item.desc;
+      document.getElementById('edJadwal').textContent = item.jadwal;
+      document.getElementById('edPembina').textContent = item.pembina;
+      document.getElementById('edPrestasi').innerHTML = item.prestasi.map(p => `<li class="flex items-start gap-2 text-sm text-navy/70 dark:text-slate-300"><i data-lucide="trophy" class="h-4 w-4 mt-0.5 text-gold shrink-0"></i>${p}</li>`).join('');
+      if (typeof lucide !== 'undefined') lucide.createIcons();
+    });
+
+    // ---------- Mobile menu ----------
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (menuBtn) menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    if (mobileMenu) mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+
+    // ---------- Initial render + init icons ----------
+    renderGrid('semua');
+    if (typeof lucide !== 'undefined') lucide.createIcons();
+
+    // ---------- Dark mode toggle ----------
+    const root = document.documentElement;
+    const iconLight = document.querySelectorAll('.theme-icon-light');
+    const iconDark = document.querySelectorAll('.theme-icon-dark');
+    function applyTheme(theme) {
+      root.classList.toggle('dark', theme === 'dark');
+      iconLight.forEach(i => i.classList.toggle('hidden', theme === 'dark'));
+      iconDark.forEach(i => i.classList.toggle('hidden', theme !== 'dark'));
+    }
+    const savedTheme = localStorage.getItem('theme') || 'light';
+    applyTheme(savedTheme);
+    function toggleTheme() {
+      const next = root.classList.contains('dark') ? 'light' : 'dark';
+      localStorage.setItem('theme', next);
+      applyTheme(next);
+    }
+    const themeToggleEl = document.getElementById('themeToggle');
+    if (themeToggleEl) themeToggleEl.addEventListener('click', toggleTheme);
+    const tmb = document.getElementById('themeToggleMobile');
+    if (tmb) tmb.addEventListener('click', toggleTheme);
+
+    // ---------- Booking tur modal (DOMContentLoaded: elements exist) ----------
+    function openTourModal() {
+      const m = document.getElementById('tourModal');
+      const f = document.getElementById('tourForm');
+      const c = document.getElementById('tourConfirm');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+      f.classList.remove('hidden');
+      c.classList.add('hidden');
+      f.reset();
+    }
+    // Tour form submit — delegated (survives re-render)
+    document.addEventListener('submit', function(e) {
+      if (e.target.id !== 'tourForm') return;
+      e.preventDefault();
+      const f = e.target;
+      document.getElementById('tourCOrtu').textContent = f.tourOrtu.value.trim();
+      document.getElementById('tourCSiswa').textContent = f.tourSiswa.value.trim();
+      const d = f.tourTanggal.value;
+      document.getElementById('tourCTanggal').textContent = d ? new Date(d).toLocaleDateString('id-ID', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }) : '-';
+      // Ganti dengan nomor WA Panitia PPDB SMAN 1 Waled
+            const waUrl = 'https://wa.me/6281234567890?text=' + encodeURIComponent('Halo, saya tertarik mengunjungi SMA Negeri 1 Waled. Tanggal kunjungan: ' + (f.tourTanggal.value || '-') + ', orang tua: ' + (f.tourOrtu.value || '-') + ', siswa: ' + (f.tourSiswa.value || '-'));
+            document.getElementById('tourCWa').textContent = '0812 3456 7890 (WhatsApp)';
+      document.getElementById('tourCWa').href = waUrl;
+      f.classList.add('hidden');
+      document.getElementById('tourConfirm').classList.remove('hidden');
+      if (typeof lucide !== 'undefined') lucide.createIcons();
+    });
+
+    // ---------- PPDB modal (DOMContentLoaded) ----------
+    function openPPDBModal() {
+      const m = document.getElementById('ppdbModal');
+      const f = document.getElementById('ppdbForm');
+      const c = document.getElementById('ppdbConfirm');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+      f.classList.remove('hidden');
+      c.classList.add('hidden');
+      f.reset();
+    }
+    // PPDB form submit — delegated
+    document.addEventListener('submit', function(e) {
+      if (e.target.id !== 'ppdbForm') return;
+      e.preventDefault();
+      const f = e.target;
+      const regno = 'PPDB-' + Math.random().toString(36).slice(2, 8).toUpperCase() + '-' + Date.now().toString().slice(-4);
+      document.getElementById('regNo').textContent = regno;
+      document.getElementById('regNama').textContent = f.nama.value.trim() || '-';
+      document.getElementById('regAsal').textContent = f.asal.value || '-';
+      document.getElementById('regJalur').textContent = f.jalur.value;
+      // Ganti dengan nomor WA Panitia PPDB SMAN 1 Waled
+            const waUrl = 'https://wa.me/6281234567890?text=' + encodeURIComponent('Halo, saya ingin mendaftar PPDB SMA Negeri 1 Waled. Nama: ' + (f.nama.value || '-') + ', Asal: ' + (f.asal.value || '-') + ', Jalur: ' + f.jalur.value + '. No registrasi: ' + regno);
+      f.classList.add('hidden');
+      document.getElementById('ppdbConfirm').classList.remove('hidden');
+      if (typeof lucide !== 'undefined') lucide.createIcons();
+    });
+
+    // ---------- Counter animation on scroll ----------
+    function animateCounters() {
+      document.querySelectorAll('[data-counter]').forEach(el => {
+        if (el.dataset.done) return;
+        const target = +el.dataset.target;
+        const suffix = el.dataset.suffix || '';
+        const dur = 1500;
+        const t0 = performance.now();
+        function step(now) {
+          const p = Math.min(1, (now - t0) / dur);
+          const eased = 1 - Math.pow(1 - p, 3);
+          el.textContent = Math.floor(eased * target) + suffix;
+          if (p < 1) requestAnimationFrame(step);
+          else { el.textContent = target + suffix; el.dataset.done = '1'; }
+        }
+        requestAnimationFrame(step);
+      });
+    }
+    const statSection = document.querySelector('[data-counter]')?.closest('section') || document.body;
+    const statObserver = new IntersectionObserver((entries, obs) => {
+      entries.forEach(e => { if (e.isIntersecting) { animateCounters(); obs.disconnect(); } });
+    }, { threshold: 0.4 });
+    statObserver.observe(statSection);
+
+    // ---------- DOMContentLoaded: wire up all element-specific listeners ----------
+    document.addEventListener('DOMContentLoaded', function() {
+      // Open PPDB modal buttons
+      document.querySelectorAll('[id^="daftarBtn"], .daftar-link').forEach(b => {
+        b.addEventListener('click', (e) => { e.preventDefault(); openPPDBModal(); });
+      });
+      // Open tour modal button
+      const tourBtn = document.getElementById('tourBtn');
+      if (tourBtn) tourBtn.addEventListener('click', (e) => { e.preventDefault(); openTourModal(); });
+      if (typeof lucide !== 'undefined') lucide.createIcons();
+    });
+
+    // ---------- Unified Escape key handler ----------
+    document.addEventListener('keydown', (e) => {
+      if (e.key !== 'Escape') return;
+      const ekskulM = document.getElementById('ekskulDetailModal');
+      const tourM = document.getElementById('tourModal');
+      const ppdbM = document.getElementById('ppdbModal');
+      if (ekskulM && !ekskulM.classList.contains('hidden')) closeEkskulModal();
+      else if (tourM && !tourM.classList.contains('hidden')) closeTourModal();
+      else if (ppdbM && !ppdbM.classList.contains('hidden')) closePPDBModal();
+    });
+  </script>
+
+  <!-- PPDB Modal -->
+  <div id="ppdbModal" class="hidden fixed inset-0 z-[100] items-center justify-center p-4">
+    <div id="ppdbOverlay" class="absolute inset-0 bg-navy/70 backdrop-blur-sm"></div>
+    <div class="relative z-10 w-full max-w-md rounded-3xl bg-white dark:bg-slate-900 p-6 sm:p-8 shadow-2xl">
+      <button id="ppdbClose" data-close-modal="ppdb" class="absolute right-4 top-4 z-50 p-2 rounded-full bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-500 hover:text-navy dark:text-slate-400 dark:hover:text-white transition cursor-pointer" aria-label="Tutup">
+        <i data-lucide="x" class="h-5 w-5"></i>
+      </button>
+
+      <!-- Form -->
+      <form id="ppdbForm" class="space-y-5">
+        <div>
+          <h3 class="text-xl font-extrabold text-navy dark:text-white">Daftar PPDB 2026/2027</h3>
+          <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">Isi data singkat putra-putri Anda. Tim kami akan menghubunginya.</p>
+        </div>
+        <div>
+          <label class="block text-sm font-semibold text-navy dark:text-slate-200" for="nama">Nama Lengkap</label>
+          <input id="nama" name="nama" required class="mt-1.5 w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-4 py-3 text-sm text-navy dark:text-white focus:border-gold focus:ring-2 focus:ring-gold/30 outline-none" placeholder="cth: Andi Wijaya" />
+        </div>
+        <div>
+          <label class="block text-sm font-semibold text-navy dark:text-slate-200" for="asal">Asal SMP</label>
+          <input id="asal" name="asal" required class="mt-1.5 w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-4 py-3 text-sm text-navy dark:text-white focus:border-gold focus:ring-2 focus:ring-gold/30 outline-none" placeholder="cth: SMP Negeri 1" />
+        </div>
+        <div>
+          <label class="block text-sm font-semibold text-navy dark:text-slate-200" for="jalur">Jalur</label>
+          <select id="jalur" name="jalur" required class="mt-1.5 w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-4 py-3 text-sm text-navy dark:text-white focus:border-gold focus:ring-2 focus:ring-gold/30 outline-none">
+            <option value="">Pilih jalur…</option>
+            <option value="Prestasi">Jalur Prestasi</option>
+            <option value="Reguler">Jalur Reguler</option>
+          </select>
+        </div>
+        <button type="submit" class="w-full rounded-full bg-gold px-6 py-3.5 text-sm font-bold text-navy shadow-lg shadow-gold/30 hover:bg-gold-light transition">
+          Kirim Pendaftaran
+        </button>
+      </form>
+
+      <!-- Confirmation -->
+      <div id="ppdbConfirm" class="hidden text-center py-4">
+        <div class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-emerald-100 text-emerald-600">
+          <i data-lucide="check" class="h-9 w-9"></i>
+        </div>
+        <h3 class="mt-5 text-xl font-extrabold text-navy dark:text-white">Pendaftaran Diterima!</h3>
+        <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">Simpan nomor registrasi berikut sebagai bukti.</p>
+        <div class="mt-5 rounded-2xl bg-slate-100 dark:bg-slate-800 p-5 text-left space-y-2">
+          <div class="flex justify-between text-sm"><span class="text-slate-500 dark:text-slate-400">No. Registrasi</span><span id="regNo" class="font-mono font-bold text-gold-dark dark:text-gold"></span></div>
+          <div class="flex justify-between text-sm"><span class="text-slate-500 dark:text-slate-400">Nama</span><span id="regNama" class="font-semibold text-navy dark:text-white"></span></div>
+          <div class="flex justify-between text-sm"><span class="text-slate-500 dark:text-slate-400">Asal</span><span id="regAsal" class="font-semibold text-navy dark:text-white"></span></div>
+          <div class="flex justify-between text-sm"><span class="text-slate-500 dark:text-slate-400">Jalur</span><span id="regJalur" class="font-semibold text-navy dark:text-white"></span></div>
+        </div>
+        <button id="ppdbClose2" data-close-modal="ppdb" class="mt-6 w-full rounded-full border border-slate-200 dark:border-slate-700 px-6 py-3 text-sm font-semibold text-navy dark:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition cursor-pointer">
+          Tutup
+        </button>
+      </div>
+    </div>
+  </div>
+  
+    <div id="edOverlay" class="absolute inset-0 bg-navy/70 backdrop-blur-sm"></div>
+    <div class="relative z-10 w-full max-w-lg rounded-3xl bg-white dark:bg-slate-900 p-6 sm:p-8 shadow-2xl overflow-hidden">
+      <button id="edClose" data-close-modal="ekskul" class="absolute right-4 top-4 z-50 p-2 rounded-full bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-500 hover:text-navy dark:text-slate-400 dark:hover:text-white transition cursor-pointer" aria-label="Tutup">
+        <i data-lucide="x" class="h-5 w-5"></i>
+      </button>
+      <img id="edImg" class="w-full h-44 object-cover rounded-2xl" alt="" />
+      <div class="mt-5">
+        <h3 id="edName" class="text-2xl font-extrabold text-navy dark:text-white"></h3>
+        <p id="edDesc" class="mt-1.5 text-sm text-slate-500 dark:text-slate-400"></p>
+      </div>
+      <div class="mt-5 space-y-3">
+        <div class="flex items-start gap-3">
+          <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gold/15 text-gold"><i data-lucide="calendar-clock" class="h-5 w-5"></i></span>
+          <div>
+            <p class="text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider">Jadwal Latihan Rutin</p>
+            <p id="edJadwal" class="text-sm font-semibold text-navy dark:text-slate-200 mt-0.5"></p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3">
+          <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gold/15 text-gold"><i data-lucide="user-check" class="h-5 w-5"></i></span>
+          <div>
+            <p class="text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider">Pembina</p>
+            <p id="edPembina" class="text-sm font-semibold text-navy dark:text-slate-200 mt-0.5"></p>
+          </div>
+        </div>
+        <div>
+          <p class="text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider mb-2">Prestasi Terbaru</p>
+          <ul id="edPrestasi" class="space-y-2"></ul>
+        </div>
+      </div>
+      <button id="edTutupBtn" data-close-modal="ekskul" class="mt-6 w-full rounded-full border border-slate-200 dark:border-slate-700 px-6 py-3 text-sm font-semibold text-navy dark:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition cursor-pointer">
+        Tutup
+      </button>
+    </div>
+  </div>
+
+  <!-- Booking Tur Modal -->
+  <div id="tourModal" class="hidden fixed inset-0 z-[100] items-center justify-center p-4">
+    <div id="tourOverlay" class="absolute inset-0 bg-navy/70 backdrop-blur-sm"></div>
+    <div class="relative z-10 w-full max-w-md rounded-3xl bg-white dark:bg-slate-900 p-6 sm:p-8 shadow-2xl">
+      <button id="tourClose" data-close-modal="tour" class="absolute right-4 top-4 z-50 p-2 rounded-full bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-500 hover:text-navy dark:text-slate-400 dark:hover:text-white transition cursor-pointer" aria-label="Tutup">
+        <i data-lucide="x" class="h-5 w-5"></i>
+      </button>
+
+      <!-- Form -->
+      <form id="tourForm" class="space-y-4">
+        <div>
+          <h3 class="text-xl font-extrabold text-navy dark:text-white">Jadwalkan Kunjungan Sekolah</h3>
+          <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">Isi data singkat, tim kami akan mengonfirmasi tur sekolah Anda.</p>
+        </div>
+        <div>
+          <label class="block text-sm font-semibold text-navy dark:text-slate-200" for="tourOrtu">Nama Orang Tua / Wali</label>
+          <input id="tourOrtu" name="tourOrtu" required class="mt-1.5 w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-4 py-3 text-sm text-navy dark:text-white focus:border-gold focus:ring-2 focus:ring-gold/30 outline-none" placeholder="cth: Budi Santoso" />
+        </div>
+        <div>
+          <label class="block text-sm font-semibold text-navy dark:text-slate-200" for="tourSiswa">Nama Siswa</label>
+          <input id="tourSiswa" name="tourSiswa" required class="mt-1.5 w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-4 py-3 text-sm text-navy dark:text-white focus:border-gold focus:ring-2 focus:ring-gold/30 outline-none" placeholder="cth: Andi Wijaya" />
+        </div>
+        <div>
+          <label class="block text-sm font-semibold text-navy dark:text-slate-200" for="tourTanggal">Tanggal Kunjungan</label>
+          <input id="tourTanggal" name="tourTanggal" type="date" required min="2026-01-01" class="mt-1.5 w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-4 py-3 text-sm text-navy dark:text-white focus:border-gold focus:ring-2 focus:ring-gold/30 outline-none" />
+        </div>
+        <div>
+          <label class="block text-sm font-semibold text-navy dark:text-slate-200" for="tourWa">Nomor WhatsApp</label>
+          <input id="tourWa" name="tourWa" type="tel" required placeholder="cth: 081234567890" class="mt-1.5 w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-4 py-3 text-sm text-navy dark:text-white focus:border-gold focus:ring-2 focus:ring-gold/30 outline-none" />
+        </div>
+        <button type="submit" class="w-full rounded-full bg-gold px-6 py-3.5 text-sm font-bold text-navy shadow-lg shadow-gold/30 hover:bg-gold-light transition">
+          Kirim Permintaan Kunjungan
+        </button>
+      </form>
+
+      <!-- Confirmation -->
+      <div id="tourConfirm" class="hidden text-center py-4">
+        <div class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-emerald-100 text-emerald-600">
+          <i data-lucide="check" class="h-9 w-9"></i>
+        </div>
+        <h3 class="mt-5 text-xl font-extrabold text-navy dark:text-white">Jadwal Kunjungan Dikonfirmasi!</h3>
+        <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">Kami telah mencatat permintaan berikut. Tim sekolah akan menghubungi Anda via WhatsApp.</p>
+        <div class="mt-5 rounded-2xl bg-slate-100 dark:bg-slate-800 p-5 text-left space-y-2">
+          <div class="flex justify-between text-sm"><span class="text-slate-500 dark:text-slate-400">Orang Tua / Wali</span><span id="tourCOrtu" class="font-semibold text-navy dark:text-white"></span></div>
+          <div class="flex justify-between text-sm"><span class="text-slate-500 dark:text-slate-400">Nama Siswa</span><span id="tourCSiswa" class="font-semibold text-navy dark:text-white"></span></div>
+          <div class="flex justify-between text-sm"><span class="text-slate-500 dark:text-slate-400">Tanggal Kunjungan</span><span id="tourCTanggal" class="font-semibold text-navy dark:text-white"></span></div>
+          <div class="flex justify-between text-sm"><span class="text-slate-500 dark:text-slate-400">WhatsApp</span><span id="tourCWa" class="font-semibold text-navy dark:text-white"></span></div>
+        </div>
+        <button id="tourClose2" data-close-modal="tour" class="mt-6 w-full rounded-full border border-slate-200 dark:border-slate-700 px-6 py-3 text-sm font-semibold text-navy dark:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition cursor-pointer">
+          Tutup
+        </button>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- FAQ Accordion JS -->
+  <script>
+    // FAQ Accordion: klik untuk buka/tutup
+    document.querySelectorAll('.faq-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const content = btn.nextElementSibling;
+        const icon = btn.querySelector('.faq-icon');
+        const isOpen = !content.classList.contains('hidden');
+        
+        // Close all others
+        document.querySelectorAll('.faq-content').forEach(c => c.classList.add('hidden'));
+        document.querySelectorAll('.faq-icon').forEach(i => i.style.transform = '');
+        
+        if (!isOpen) {
+          content.classList.remove('hidden');
+          icon.style.transform = 'rotate(180deg)';
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>

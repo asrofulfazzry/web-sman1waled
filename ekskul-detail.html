@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ekskul Detail — SMA Negeri 1 Waled</title>
+  <meta name="description" content="Profil lengkap ekstrakurikuler SMA Negeri 1 Waled: jadwal, struktur, program kerja, dan prestasi." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: { extend: {
+        fontFamily: { sans: ['"Plus Jakarta Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'] },
+        colors: {
+          navy: { DEFAULT: '#0B2A5B', 800: '#123C7B', 700: '#1A4C8C' },
+          gold: { DEFAULT: '#E8B33A', light: '#F3C85B', dark: '#B8892B' },
+        },
+      }},
+    };
+  </script>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <style>
+    html, body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    .lucide { display: inline-block; vertical-align: middle; }
+  
+    /* Dark-mode: keep text-navy* utilities readable on dark backgrounds */
+    .dark .text-navy { color: #f8fafc; }
+    .dark .text-navy\/80 { color: #e2e8f0; }
+    .dark .text-navy\/70 { color: #cbd5e1; }
+    .dark .text-navy\/60 { color: #cbd5e1; }
+    .dark .text-navy\/55 { color: #94a3b8; }
+    .dark .text-navy\/50 { color: #94a3b8; }
+</style>
+</head>
+<body class="bg-white dark:bg-slate-950 text-navy dark:text-slate-100 antialiased">
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="sticky top-0 z-50 bg-navy/95  border-b border-white/10">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <a href="./index.html#beranda" class="flex items-center gap-2.5">
+          <img src="./assets/logo_sman1waled.png" alt="Logo SMA Negeri 1 Waled" class="h-11 w-11 rounded-full bg-white p-0.5 object-contain ring-2 ring-gold/60" />
+          <span class="leading-tight">
+            <span class="block text-base md:text-lg font-extrabold text-white tracking-tight">SMA Negeri 1 <span class="text-gold">Waled</span></span>
+            <span class="block text-[10px] md:text-[11px] font-medium tracking-widest text-slate-400 uppercase">Kabupaten Cirebon</span>
+          </span>
+        </a>
+        <div class="hidden lg:flex items-center gap-4">
+          <a href="./index.html#beranda" class="text-sm font-medium text-slate-300 hover:text-gold transition whitespace-nowrap">Beranda</a>
+          <a href="./guru.html" class="text-sm font-medium text-slate-300 hover:text-gold transition whitespace-nowrap">Guru &amp; Staf</a>
+          <a href="./organisasi.html" class="text-sm font-medium text-slate-300 hover:text-gold transition whitespace-nowrap">OSIS &amp; MPK</a>
+          <a href="./layanan.html" class="text-sm font-medium text-slate-300 hover:text-gold transition whitespace-nowrap">Layanan</a>
+          <a href="./berita.html" class="text-sm font-medium text-slate-300 hover:text-gold transition whitespace-nowrap">Berita &amp; Prestasi</a>
+          <a href="./index.html#ekskul" class="text-sm font-bold text-gold transition whitespace-nowrap">Ekstrakurikuler</a>
+          <a href="./index.html#kontak" class="text-sm font-medium text-slate-300 hover:text-gold transition whitespace-nowrap">Kontak</a>
+          <button id="themeToggle" class="text-slate-300 hover:text-gold transition p-1.5 rounded-lg hover:bg-white/10" aria-label="Ganti tema">
+            <i data-lucide="moon" class="h-5 w-5 theme-icon-light"></i>
+            <i data-lucide="sun" class="h-5 w-5 theme-icon-dark hidden"></i>
+          </button>
+        </div>
+        <div class="flex lg:hidden items-center gap-4">
+          <button id="themeToggleMobile" class="text-slate-300 hover:text-gold transition p-1.5 rounded-lg hover:bg-white/10" aria-label="Ganti tema">
+            <i data-lucide="moon" class="h-5 w-5 theme-icon-light"></i>
+            <i data-lucide="sun" class="h-5 w-5 theme-icon-dark hidden"></i>
+          </button>
+          <button id="menuBtn" class="text-white p-1.5 rounded-lg hover:bg-white/10 transition" aria-label="Buka menu">
+            <i data-lucide="menu" class="h-6 w-6"></i>
+          </button>
+        </div>
+      </div>
+      <div id="mobileMenu" class="hidden lg:hidden pb-4">
+        <div class="flex flex-col gap-2">
+          <a href="./index.html#beranda" class="px-3 py-2 text-sm font-medium text-slate-300 hover:text-gold rounded-lg hover:bg-white/10">Beranda</a>
+          <a href="./guru.html" class="px-3 py-2 text-sm font-medium text-slate-300 hover:text-gold rounded-lg hover:bg-white/10">Guru &amp; Staf</a>
+          <a href="./organisasi.html" class="px-3 py-2 text-sm font-medium text-slate-300 hover:text-gold rounded-lg hover:bg-white/10">OSIS &amp; MPK</a>
+          <a href="./layanan.html" class="px-3 py-2 text-sm font-medium text-slate-300 hover:text-gold rounded-lg hover:bg-white/10">Layanan</a>
+          <a href="./berita.html" class="px-3 py-2 text-sm font-medium text-slate-300 hover:text-gold rounded-lg hover:bg-white/10">Berita &amp; Prestasi</a>
+          <a href="./index.html#ekskul" class="px-3 py-2 text-sm font-bold text-gold rounded-lg">Ekstrakurikuler</a>
+          <a href="./index.html#kontak" class="px-3 py-2 text-sm font-medium text-slate-300 hover:text-gold rounded-lg hover:bg-white/10">Kontak</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===================== BREADCRUMB ===================== -->
+  <div class="bg-slate-50 dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
+      <nav class="text-xs text-slate-500 dark:text-slate-400">
+        <a href="./index.html#beranda" class="hover:text-gold transition">Beranda</a>
+        <span class="mx-1.5">/</span>
+        <a href="./index.html#ekskul" class="hover:text-gold transition">Ekstrakurikuler</a>
+        <span class="mx-1.5">/</span>
+        <span id="breadcrumbName" class="font-bold text-navy dark:text-gold"></span>
+      </nav>
+    </div>
+  </div>
+
+  <!-- ===================== MAIN CONTENT ===================== -->
+  <main id="ekskulContent" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-16">
+    <!-- Hero banner -->
+    <div class="relative overflow-hidden rounded-3xl">
+      <img id="heroImg" src="./assets/pexels_15186786.jpg" alt="" class="w-full h-64 md:h-96 object-cover" />
+      <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/50 to-transparent"></div>
+      <div class="absolute bottom-0 left-0 p-6 md:p-10">
+        <span id="heroKat" class="inline-flex rounded-full bg-gold/90 px-3 py-1 text-xs font-bold text-navy"></span>
+        <h1 id="heroName" class="mt-3 text-3xl md:text-5xl font-extrabold text-white"></h1>
+      </div>
+    </div>
+
+    <!-- Info cards: Jadwal & Lokasi -->
+    <div class="mt-8 grid md:grid-cols-2 gap-5">
+      <div class="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6">
+        <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-navy text-gold"><i data-lucide="calendar-clock" class="h-6 w-6"></i></span>
+        <h3 class="mt-4 text-sm font-bold text-slate-400 uppercase tracking-wider">Jadwal Latihan</h3>
+        <p id="infoJadwal" class="mt-1 text-lg font-bold text-navy dark:text-white"></p>
+      </div>
+      <div class="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6">
+        <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-navy text-gold"><i data-lucide="map-pin" class="h-6 w-6"></i></span>
+        <h3 class="mt-4 text-sm font-bold text-slate-400 uppercase tracking-wider">Lokasi Latihan</h3>
+        <p id="infoLokasi" class="mt-1 text-lg font-bold text-navy dark:text-white"></p>
+      </div>
+    </div>
+
+    <!-- Deskripsi Panjang -->
+    <div class="mt-10">
+      <h2 class="text-2xl font-extrabold text-navy dark:text-white">Tentang Program</h2>
+      <div id="descPanjang" class="mt-4 space-y-4 text-sm text-slate-600 dark:text-slate-400 leading-relaxed"></div>
+    </div>
+
+    <!-- Struktur Pengurus -->
+    <div class="mt-10">
+      <h2 class="text-2xl font-extrabold text-navy dark:text-white">Struktur Pengurus</h2>
+      <div id="strukturGrid" class="mt-6 grid grid-cols-2 md:grid-cols-5 gap-4"></div>
+    </div>
+
+    <!-- Program Kerja -->
+    <div class="mt-10">
+      <h2 class="text-2xl font-extrabold text-navy dark:text-white">Program Kerja</h2>
+      <div id="programGrid" class="mt-6 grid sm:grid-cols-2 gap-4"></div>
+    </div>
+
+    <!-- Prestasi -->
+    <div class="mt-10">
+      <h2 class="text-2xl font-extrabold text-navy dark:text-white">Prestasi</h2>
+      <ul id="prestasiList" class="mt-6 space-y-3"></ul>
+    </div>
+
+    <!-- Navigasi cepat ke ekskul lainnya -->
+    <div class="mt-14">
+      <h2 class="text-xl font-extrabold text-navy dark:text-white mb-5">Jelajahi Ekstrakurikuler Lainnya</h2>
+      <div id="navGrid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3"></div>
+    </div>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="bg-navy text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid md:grid-cols-4 gap-10">
+        <div>
+          <div class="flex items-center gap-2.5">
+            <img src="./assets/logo_sman1waled.png" alt="Logo SMAN 1 Waled" class="h-12 w-12 rounded-full bg-white p-1 object-contain" />
+            <span class="block text-sm font-extrabold text-gold tracking-widest uppercase">SMA Negeri 1 Waled</span>
+          </div>
+          <p class="mt-4 text-sm text-slate-400 leading-relaxed">
+            "Zamrud di Ujung Perbatasan Jawa Barat &amp; Jawa Tengah". Berdiri sejak 2003, terakreditasi A, motto SIAP.
+          </p>
+        </div>
+        <div>
+          <h4 class="font-bold text-white">Navigasi</h4>
+          <ul class="mt-4 space-y-2 text-sm text-slate-400">
+            <li><a href="./index.html#beranda" class="hover:text-gold transition">Beranda</a></li>
+            <li><a href="./guru.html" class="hover:text-gold transition">Guru &amp; Staf</a></li>
+            <li><a href="./organisasi.html" class="hover:text-gold transition">OSIS &amp; MPK</a></li>
+            <li><a href="./layanan.html" class="hover:text-gold transition">Layanan</a></li>
+            <li><a href="./berita.html" class="hover:text-gold transition">Berita &amp; Prestasi</a></li>
+            <li><a href="./index.html#ekskul" class="hover:text-gold transition">Ekstrakurikuler</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold text-white">Hubungi Kami</h4>
+          <ul class="mt-4 space-y-3 text-sm text-slate-400">
+            <li class="flex items-start gap-2"><i data-lucide="map-pin" class="h-4 w-4 mt-0.5 text-gold"></i> Jl. Raya Dewi Sartika No. 03, Waled Kota, Kec. Waled, Kab. Cirebon, Jawa Barat 45187</li>
+            <li class="flex items-center gap-2"><i data-lucide="phone" class="h-4 w-4 text-gold"></i> (0231) 8303284</li>
+            <li class="flex items-center gap-2"><i data-lucide="mail" class="h-4 w-4 text-gold"></i> sman1waled@yahoo.co.id</li>
+            <li class="flex items-center gap-2"><i data-lucide="clock" class="h-4 w-4 text-gold"></i> Senin–Jumat, 07.00–15.00 WIB</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold text-white">Ikuti Kami</h4>
+          <div class="mt-4 flex gap-3">
+            <a href="https://www.instagram.com/officialsman1waled/" target="_blank" class="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 hover:bg-gold hover:text-navy transition"><i data-lucide="instagram" class="h-5 w-5"></i></a>
+            <a href="https://www.youtube.com/channel/UC-6r5CqHth3pQt5_NLL5dRg" target="_blank" class="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 hover:bg-gold hover:text-navy transition"><i data-lucide="youtube" class="h-5 w-5"></i></a>
+            <a href="https://smanegeri1waled.sch.id/" target="_blank" class="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 hover:bg-gold hover:text-navy transition"><i data-lucide="globe" class="h-5 w-5"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-slate-500">
+        <p>© 2026 SMA Negeri 1 Waled. Hak cipta dilindungi.</p>
+        <div class="flex gap-5">
+          <a href="#" class="hover:text-gold transition">Kebijakan Privasi</a>
+          <a href="https://smanegeri1waled.sch.id/" class="hover:text-gold transition">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== DATA & JS ===================== -->
+  <script src="./data-organisasi.js"></script>
+  <script>
+    // ---------- Helper: get item from dataEkskul ----------
+    function avatarInitials(name) {
+      const words = name.replace(/^(Bpk|Ibu|Bu|Pak)\.\s*/i, '').split(' ');
+      return words.slice(0, 2).map(w => w[0]).join('').toUpperCase();
+    }
+    function personCard(person, size) {
+      const bg = size === 'lg' ? 'bg-gold text-navy h-16 w-16 text-xl' : 'bg-navy text-gold h-12 w-12 text-sm';
+      return `
+        <div class="flex flex-col items-center gap-2 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4">
+          <span class="flex ${bg} items-center justify-center rounded-full font-extrabold">${avatarInitials(person.nama)}</span>
+          <div class="text-center">
+            <p class="text-sm font-bold text-navy dark:text-white">${person.nama}</p>
+            <p class="text-xs text-slate-500 dark:text-slate-400">${person.role}</p>
+          </div>
+        </div>`;
+    }
+
+    // ---------- Load ekskul from URL param ----------
+    function loadEkskul() {
+      const params = new URLSearchParams(window.location.search);
+      const slug = params.get('id') || 'pramuka';
+      const item = dataEkskul.find(e => e.slug === slug) || dataEkskul[0];
+      renderEkskul(item, slug);
+      return item;
+    }
+
+    function renderEkskul(item, currentSlug) {
+      // Breadcrumb
+      document.getElementById('breadcrumbName').textContent = item.nama;
+      // Hero
+      document.getElementById('heroImg').src = item.img;
+      document.getElementById('heroName').textContent = item.nama;
+      document.getElementById('heroKat').textContent = item.kategori;
+      // Info
+      document.getElementById('infoJadwal').textContent = item.jadwal;
+      document.getElementById('infoLokasi').textContent = item.lokasi;
+      // Deskripsi
+      document.getElementById('descPanjang').innerHTML = item.deskripsiPanjang.map(p => `<p>${p}</p>`).join('');
+      // Struktur
+      document.getElementById('strukturGrid').innerHTML = `
+        <div class="col-span-2 md:col-span-5 flex justify-center mb-4">
+          ${personCard(item.struktur.pembina, 'lg')}
+        </div>
+        ${personCard(item.struktur.ketua)}
+        ${personCard(item.struktur.wakil)}
+        ${personCard(item.struktur.sekretaris)}
+        ${personCard(item.struktur.bendahara)}
+      `;
+      // Program
+      document.getElementById('programGrid').innerHTML = item.programKerja.map(pr => `
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5">
+          <h4 class="font-bold text-navy dark:text-white">${pr.nama}</h4>
+          <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">${pr.deskripsi}</p>
+        </div>`).join('');
+      // Prestasi
+      document.getElementById('prestasiList').innerHTML = item.prestasi.map(p => `
+        <li class="flex items-start gap-3 rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 p-4">
+          <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gold/15 text-gold"><i data-lucide="trophy" class="h-5 w-5"></i></span>
+          <p class="text-sm text-slate-600 dark:text-slate-300">${p}</p>
+        </li>`).join('');
+      // Nav cepat ke ekskul lainnya
+      const others = dataEkskul.filter(e => e.slug !== currentSlug);
+      document.getElementById('navGrid').innerHTML = others.map(e => `
+        <a href="./ekskul-detail.html?id=${e.slug}" class="group rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 overflow-hidden hover:shadow-lg transition">
+          <div class="aspect-video overflow-hidden">
+            <img src="${e.img}" alt="${e.nama}" loading="lazy" class="h-full w-full object-cover group-hover:scale-110 transition duration-500" />
+          </div>
+          <div class="p-3">
+            <p class="text-xs font-bold text-navy dark:text-white">${e.nama}</p>
+            <p class="mt-0.5 text-xs text-slate-400 dark:text-slate-500">${e.kategori}</p>
+          </div>
+        </a>`).join('');
+      // Update page title
+      document.title = item.nama + ' — Ekstrakurikuler SMA Negeri 1 Waled';
+      if (typeof lucide !== 'undefined') lucide.createIcons();
+    }
+
+    // ---------- Mobile menu ----------
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (menuBtn) menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    if (mobileMenu) mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+
+    // ---------- Dark mode ----------
+    const root = document.documentElement;
+    const iconLight = document.querySelectorAll('.theme-icon-light');
+    const iconDark = document.querySelectorAll('.theme-icon-dark');
+    function applyTheme(theme) {
+      root.classList.toggle('dark', theme === 'dark');
+      iconLight.forEach(i => i.classList.toggle('hidden', theme === 'dark'));
+      iconDark.forEach(i => i.classList.toggle('hidden', theme !== 'dark'));
+    }
+    applyTheme(localStorage.getItem('theme') || 'light');
+    function toggleTheme() {
+      const next = root.classList.contains('dark') ? 'light' : 'dark';
+      localStorage.setItem('theme', next);
+      applyTheme(next);
+    }
+    document.getElementById('themeToggle')?.addEventListener('click', toggleTheme);
+    document.getElementById('themeToggleMobile')?.addEventListener('click', toggleTheme);
+
+    // ---------- Init ----------
+    loadEkskul();
+  </script>
+</body>
+</html>
