@@ -35,29 +35,20 @@
         }
       }
     };
-    // Original tailwind config preserved above
-      darkMode: 'class',
-      theme: { extend: {
-        fontFamily: { sans: ['"Plus Jakarta Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'] },
-        colors: {
-          navy: { DEFAULT: '#0B2A5B', 800: '#123C7B', 700: '#1A4C8C' },
-          gold: { DEFAULT: '#E8B33A', light: '#F3C85B', dark: '#B8892B' },
-        },
-      }},
-    };
+    /
   </script>
   <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
   <style>
-    html, body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    html, body { font-family: 'Source Sans 3', sans-serif; }
     .lucide { display: inline-block; vertical-align: middle; }
   
-    /* Dark-mode: keep text-navy* utilities readable on dark backgrounds */
-    .dark .text-navy { color: #f8fafc; }
-    .dark .text-navy\/80 { color: #e2e8f0; }
-    .dark .text-navy\/70 { color: #cbd5e1; }
-    .dark .text-navy\/60 { color: #cbd5e1; }
-    .dark .text-navy\/55 { color: #94a3b8; }
-    .dark .text-navy\/50 { color: #94a3b8; }
+    /* Dark-mode: keep text-oxford-900* utilities readable on dark backgrounds */
+    .dark .text-oxford-900 { color: #f8fafc; }
+    .dark .text-oxford-900\/80 { color: #e2e8f0; }
+    .dark .text-oxford-900\/70 { color: #cbd5e1; }
+    .dark .text-oxford-900\/60 { color: #cbd5e1; }
+    .dark .text-oxford-900\/55 { color: #94a3b8; }
+    .dark .text-oxford-900\/50 { color: #94a3b8; }
 
     html { font-family: 'Source Sans 3', sans-serif; }
     body { font-family: 'Source Sans 3', sans-serif; background: #FFFFFF; color: #1A1A1A; }
@@ -91,7 +82,7 @@
     }
 </style>
 </head>
-<body class="bg-white dark:bg-slate-950 text-navy dark:text-slate-100 antialiased">
+<body class="bg-white  text-oxford-900 text-slate-800 antialiased">
 
   <!-- ===================== NAVBAR ===================== -->
     <!-- ===================== TOP BAR (#002147) ===================== -->
@@ -100,7 +91,7 @@
       <div class="flex items-center justify-between h-14">
         <!-- Left: Logo + School Name -->
         <div class="flex items-center gap-3">
-          <img src="./assets/logo_sman1waled.png" alt="Logo SMA Negeri 1 Waled" class="h-10 w-10 rounded-full bg-white p-0.5 object-contain ring-1 ring-white/30" />
+          <img src="./assets/logo_sman1waled.png" alt="Logo SMA Negeri 1 Waled" class="h-10 w-10  bg-white p-0.5 object-contain ring-1 ring-white/30" />
           <div>
             <span class="block text-sm font-bold tracking-wide">SMA NEGERI 1 WALED</span>
             <span class="block text-xs text-white/60">Kabupaten Cirebon • Jawa Barat</span>
@@ -171,14 +162,14 @@
   </div>
 
   <!-- ===================== BREADCRUMB ===================== -->
-  <div class="bg-slate-50 dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800">
+  <div class="bg-slate-50 bg-white border-b border-slate-200 border-slate-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
-      <nav class="text-xs text-slate-500 dark:text-slate-400">
+      <nav class="text-xs text-slate-500 text-slate-500">
         <a href="./index.html#beranda" class="hover:text-gold transition">Beranda</a>
         <span class="mx-1.5">/</span>
         <a href="./index.html#ekskul" class="hover:text-gold transition">Ekstrakurikuler</a>
         <span class="mx-1.5">/</span>
-        <span id="breadcrumbName" class="font-bold text-navy dark:text-gold"></span>
+        <span id="breadcrumbName" class="font-bold text-oxford-900 dark:text-gold"></span>
       </nav>
     </div>
   </div>
@@ -190,52 +181,52 @@
       <img id="heroImg" src="./assets/pexels_15186786.jpg" alt="" class="w-full h-64 md:h-96 object-cover" />
       <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/50 to-transparent"></div>
       <div class="absolute bottom-0 left-0 p-6 md:p-10">
-        <span id="heroKat" class="inline-flex rounded-full bg-gold/90 px-3 py-1 text-xs font-bold text-navy"></span>
+        <span id="heroKat" class="inline-flex  bg-gold/90 px-3 py-1 text-xs font-bold text-oxford-900"></span>
         <h1 id="heroName" class="mt-3 text-3xl md:text-5xl font-extrabold text-white"></h1>
       </div>
     </div>
 
     <!-- Info cards: Jadwal & Lokasi -->
     <div class="mt-8 grid md:grid-cols-2 gap-5">
-      <div class="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6">
-        <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-navy text-gold"><i data-lucide="calendar-clock" class="h-6 w-6"></i></span>
+      <div class="rounded-3xl border border-slate-200 border-slate-200 bg-white bg-white p-6">
+        <span class="flex h-12 w-12 items-center justify-center  bg-oxford-900 text-gold"><i data-lucide="calendar-clock" class="h-6 w-6"></i></span>
         <h3 class="mt-4 text-sm font-bold text-slate-400 uppercase tracking-wider">Jadwal Latihan</h3>
-        <p id="infoJadwal" class="mt-1 text-lg font-bold text-navy dark:text-white"></p>
+        <p id="infoJadwal" class="mt-1 text-lg font-bold text-oxford-900 dark:text-white"></p>
       </div>
-      <div class="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6">
-        <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-navy text-gold"><i data-lucide="map-pin" class="h-6 w-6"></i></span>
+      <div class="rounded-3xl border border-slate-200 border-slate-200 bg-white bg-white p-6">
+        <span class="flex h-12 w-12 items-center justify-center  bg-oxford-900 text-gold"><i data-lucide="map-pin" class="h-6 w-6"></i></span>
         <h3 class="mt-4 text-sm font-bold text-slate-400 uppercase tracking-wider">Lokasi Latihan</h3>
-        <p id="infoLokasi" class="mt-1 text-lg font-bold text-navy dark:text-white"></p>
+        <p id="infoLokasi" class="mt-1 text-lg font-bold text-oxford-900 dark:text-white"></p>
       </div>
     </div>
 
     <!-- Deskripsi Panjang -->
     <div class="mt-10">
-      <h2 class="text-2xl font-extrabold text-navy dark:text-white">Tentang Program</h2>
-      <div id="descPanjang" class="mt-4 space-y-4 text-sm text-slate-600 dark:text-slate-400 leading-relaxed"></div>
+      <h2 class="text-2xl font-extrabold text-oxford-900 dark:text-white">Tentang Program</h2>
+      <div id="descPanjang" class="mt-4 space-y-4 text-sm text-slate-600 text-slate-500 leading-relaxed"></div>
     </div>
 
     <!-- Struktur Pengurus -->
     <div class="mt-10">
-      <h2 class="text-2xl font-extrabold text-navy dark:text-white">Struktur Pengurus</h2>
+      <h2 class="text-2xl font-extrabold text-oxford-900 dark:text-white">Struktur Pengurus</h2>
       <div id="strukturGrid" class="mt-6 grid grid-cols-2 md:grid-cols-5 gap-4"></div>
     </div>
 
     <!-- Program Kerja -->
     <div class="mt-10">
-      <h2 class="text-2xl font-extrabold text-navy dark:text-white">Program Kerja</h2>
+      <h2 class="text-2xl font-extrabold text-oxford-900 dark:text-white">Program Kerja</h2>
       <div id="programGrid" class="mt-6 grid sm:grid-cols-2 gap-4"></div>
     </div>
 
     <!-- Prestasi -->
     <div class="mt-10">
-      <h2 class="text-2xl font-extrabold text-navy dark:text-white">Prestasi</h2>
+      <h2 class="text-2xl font-extrabold text-oxford-900 dark:text-white">Prestasi</h2>
       <ul id="prestasiList" class="mt-6 space-y-3"></ul>
     </div>
 
     <!-- Navigasi cepat ke ekskul lainnya -->
     <div class="mt-14">
-      <h2 class="text-xl font-extrabold text-navy dark:text-white mb-5">Jelajahi Ekstrakurikuler Lainnya</h2>
+      <h2 class="text-xl font-extrabold text-oxford-900 dark:text-white mb-5">Jelajahi Ekstrakurikuler Lainnya</h2>
       <div id="navGrid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3"></div>
     </div>
   </main>
@@ -313,13 +304,13 @@
       return words.slice(0, 2).map(w => w[0]).join('').toUpperCase();
     }
     function personCard(person, size) {
-      const bg = size === 'lg' ? 'bg-gold text-navy h-16 w-16 text-xl' : 'bg-navy text-gold h-12 w-12 text-sm';
+      const bg = size === 'lg' ? 'bg-gold text-oxford-900 h-16 w-16 text-xl' : 'bg-oxford-900 text-gold h-12 w-12 text-sm';
       return `
-        <div class="flex flex-col items-center gap-2 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4">
-          <span class="flex ${bg} items-center justify-center rounded-full font-extrabold">${avatarInitials(person.nama)}</span>
+        <div class="flex flex-col items-center gap-2  border border-slate-200 border-slate-200 bg-white bg-white p-4">
+          <span class="flex ${bg} items-center justify-center  font-extrabold">${avatarInitials(person.nama)}</span>
           <div class="text-center">
-            <p class="text-sm font-bold text-navy dark:text-white">${person.nama}</p>
-            <p class="text-xs text-slate-500 dark:text-slate-400">${person.role}</p>
+            <p class="text-sm font-bold text-oxford-900 dark:text-white">${person.nama}</p>
+            <p class="text-xs text-slate-500 text-slate-500">${person.role}</p>
           </div>
         </div>`;
     }
@@ -357,25 +348,25 @@
       `;
       // Program
       document.getElementById('programGrid').innerHTML = item.programKerja.map(pr => `
-        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5">
-          <h4 class="font-bold text-navy dark:text-white">${pr.nama}</h4>
-          <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">${pr.deskripsi}</p>
+        <div class=" border border-slate-200 border-slate-200 bg-white bg-white p-5">
+          <h4 class="font-bold text-oxford-900 dark:text-white">${pr.nama}</h4>
+          <p class="mt-1 text-sm text-slate-500 text-slate-500">${pr.deskripsi}</p>
         </div>`).join('');
       // Prestasi
       document.getElementById('prestasiList').innerHTML = item.prestasi.map(p => `
-        <li class="flex items-start gap-3 rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 p-4">
-          <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gold/15 text-gold"><i data-lucide="trophy" class="h-5 w-5"></i></span>
+        <li class="flex items-start gap-3  border border-slate-200 border-slate-200 bg-slate-50 bg-white p-4">
+          <span class="flex h-10 w-10 shrink-0 items-center justify-center  bg-gold/15 text-gold"><i data-lucide="trophy" class="h-5 w-5"></i></span>
           <p class="text-sm text-slate-600 dark:text-slate-300">${p}</p>
         </li>`).join('');
       // Nav cepat ke ekskul lainnya
       const others = dataEkskul.filter(e => e.slug !== currentSlug);
       document.getElementById('navGrid').innerHTML = others.map(e => `
-        <a href="./ekskul-detail.html?id=${e.slug}" class="group rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 overflow-hidden hover:shadow-lg transition">
+        <a href="./ekskul-detail.html?id=${e.slug}" class="group  border border-slate-200 border-slate-200 bg-white bg-white overflow-hidden hover:shadow-lg transition">
           <div class="aspect-video overflow-hidden">
             <img src="${e.img}" alt="${e.nama}" loading="lazy" class="h-full w-full object-cover group-hover:scale-110 transition duration-500" />
           </div>
           <div class="p-3">
-            <p class="text-xs font-bold text-navy dark:text-white">${e.nama}</p>
+            <p class="text-xs font-bold text-oxford-900 dark:text-white">${e.nama}</p>
             <p class="mt-0.5 text-xs text-slate-400 dark:text-slate-500">${e.kategori}</p>
           </div>
         </a>`).join('');

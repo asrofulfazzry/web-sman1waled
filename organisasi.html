@@ -35,20 +35,11 @@
         }
       }
     };
-    // Original tailwind config preserved above
-      darkMode: 'class',
-      theme: { extend: {
-        fontFamily: { sans: ['"Plus Jakarta Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'] },
-        colors: {
-          navy: { DEFAULT: '#0B2A5B', 800: '#123C7B', 700: '#1A4C8C' },
-          gold: { DEFAULT: '#E8B33A', light: '#F3C85B', dark: '#B8892B' },
-        },
-      }},
-    };
+    /
   </script>
   <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
   <style>
-    html, body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    html, body { font-family: 'Source Sans 3', sans-serif; }
     .lucide { display: inline-block; vertical-align: middle; }
     .tab-btn { background:#fff; color:#0F172A; border:2px solid #e2e8f0; }
     .tab-btn:hover { border-color:#F59E0B; color:#F59E0B; }
@@ -57,13 +48,13 @@
     .dark .tab-btn:hover { border-color:#E8B33A; color:#E8B33A; }
     .dark .tab-btn.active { background:#0B2A5B; color:#E8B33A; border-color:#0B2A5B; }
   
-    /* Dark-mode: keep text-navy* utilities readable on dark backgrounds */
-    .dark .text-navy { color: #f8fafc; }
-    .dark .text-navy\/80 { color: #e2e8f0; }
-    .dark .text-navy\/70 { color: #cbd5e1; }
-    .dark .text-navy\/60 { color: #cbd5e1; }
-    .dark .text-navy\/55 { color: #94a3b8; }
-    .dark .text-navy\/50 { color: #94a3b8; }
+    /* Dark-mode: keep text-oxford-900* utilities readable on dark backgrounds */
+    .dark .text-oxford-900 { color: #f8fafc; }
+    .dark .text-oxford-900\/80 { color: #e2e8f0; }
+    .dark .text-oxford-900\/70 { color: #cbd5e1; }
+    .dark .text-oxford-900\/60 { color: #cbd5e1; }
+    .dark .text-oxford-900\/55 { color: #94a3b8; }
+    .dark .text-oxford-900\/50 { color: #94a3b8; }
 
     html { font-family: 'Source Sans 3', sans-serif; }
     body { font-family: 'Source Sans 3', sans-serif; background: #FFFFFF; color: #1A1A1A; }
@@ -97,7 +88,7 @@
     }
 </style>
 </head>
-<body class="bg-white dark:bg-slate-950 text-navy dark:text-slate-100 antialiased">
+<body class="bg-white  text-oxford-900 text-slate-800 antialiased">
 
   <!-- ===================== NAVBAR ===================== -->
     <!-- ===================== TOP BAR (#002147) ===================== -->
@@ -106,7 +97,7 @@
       <div class="flex items-center justify-between h-14">
         <!-- Left: Logo + School Name -->
         <div class="flex items-center gap-3">
-          <img src="./assets/logo_sman1waled.png" alt="Logo SMA Negeri 1 Waled" class="h-10 w-10 rounded-full bg-white p-0.5 object-contain ring-1 ring-white/30" />
+          <img src="./assets/logo_sman1waled.png" alt="Logo SMA Negeri 1 Waled" class="h-10 w-10  bg-white p-0.5 object-contain ring-1 ring-white/30" />
           <div>
             <span class="block text-sm font-bold tracking-wide">SMA NEGERI 1 WALED</span>
             <span class="block text-xs text-white/60">Kabupaten Cirebon • Jawa Barat</span>
@@ -177,14 +168,14 @@
   </div>
 
   <!-- ===================== HERO ===================== -->
-  <section class="relative bg-navy text-white overflow-hidden">
+  <section class="relative bg-oxford-900 text-white overflow-hidden">
     <div class="absolute inset-0">
       <img src="./assets/pexels_15261241.jpg" alt="Gedung sekolah" class="h-full w-full object-cover opacity-20" />
       <div class="absolute inset-0 bg-gradient-to-br from-navy via-navy/90 to-navy/70"></div>
     </div>
     <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
       <div class="max-w-2xl">
-        <span class="inline-flex items-center gap-2 rounded-full bg-gold/15 border border-gold/30 px-4 py-1.5 text-xs font-semibold text-gold mb-5">
+        <span class="inline-flex items-center gap-2  bg-gold/15 border border-gold/30 px-4 py-1.5 text-xs font-semibold text-gold mb-5">
           <i data-lucide="users" class="h-4 w-4"></i>
           Organisasi Siswa
         </span>
@@ -204,10 +195,10 @@
 
       <!-- Tab buttons -->
       <div id="orgTabs" class="flex flex-wrap gap-3 mb-10">
-        <button class="tab-btn active rounded-full px-6 py-3 text-sm font-bold transition" data-tab="osis">
+        <button class="tab-btn active  px-6 py-3 text-sm font-bold transition" data-tab="osis">
           <span class="inline-flex items-center gap-2"><i data-lucide="users" class="h-4 w-4"></i> OSIS</span>
         </button>
-        <button class="tab-btn rounded-full px-6 py-3 text-sm font-bold transition" data-tab="mtk">
+        <button class="tab-btn  px-6 py-3 text-sm font-bold transition" data-tab="mtk">
           <span class="inline-flex items-center gap-2"><i data-lucide="vote" class="h-4 w-4"></i> MPK</span>
         </button>
       </div>
@@ -215,34 +206,34 @@
       <!-- Panel: OSIS -->
       <div id="panel-osis" class="org-panel">
         <!-- Deskripsi -->
-        <div class="rounded-3xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 p-7 md:p-10">
-          <h2 class="text-2xl font-extrabold text-navy dark:text-white">Profil OSIS</h2>
-          <div id="osisDesc" class="mt-4 space-y-3 text-sm text-slate-600 dark:text-slate-400 leading-relaxed"></div>
+        <div class="rounded-3xl border border-slate-200 border-slate-200 bg-slate-50 bg-white p-7 md:p-10">
+          <h2 class="text-2xl font-extrabold text-oxford-900 dark:text-white">Profil OSIS</h2>
+          <div id="osisDesc" class="mt-4 space-y-3 text-sm text-slate-600 text-slate-500 leading-relaxed"></div>
         </div>
 
         <!-- Visi Misi -->
         <div class="mt-8 grid md:grid-cols-2 gap-6">
           <div class="rounded-3xl border-2 border-gold bg-gold/10 p-7">
-            <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-gold text-navy"><i data-lucide="eye" class="h-6 w-6"></i></span>
-            <h3 class="mt-4 text-lg font-extrabold text-navy dark:text-white">Visi</h3>
-            <p id="osisVisi" class="mt-2 text-sm text-navy/80 dark:text-slate-300 leading-relaxed"></p>
+            <span class="flex h-12 w-12 items-center justify-center  bg-gold text-oxford-900"><i data-lucide="eye" class="h-6 w-6"></i></span>
+            <h3 class="mt-4 text-lg font-extrabold text-oxford-900 dark:text-white">Visi</h3>
+            <p id="osisVisi" class="mt-2 text-sm text-oxford-900/80 dark:text-slate-300 leading-relaxed"></p>
           </div>
-          <div class="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-7">
-            <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-navy text-gold"><i data-lucide="list-checks" class="h-6 w-6"></i></span>
-            <h3 class="mt-4 text-lg font-extrabold text-navy dark:text-white">Misi</h3>
-            <ul id="osisMisi" class="mt-2 space-y-1.5 text-sm text-slate-600 dark:text-slate-400 leading-relaxed list-disc list-inside"></ul>
+          <div class="rounded-3xl border border-slate-200 border-slate-200 bg-white bg-white p-7">
+            <span class="flex h-12 w-12 items-center justify-center  bg-oxford-900 text-gold"><i data-lucide="list-checks" class="h-6 w-6"></i></span>
+            <h3 class="mt-4 text-lg font-extrabold text-oxford-900 dark:text-white">Misi</h3>
+            <ul id="osisMisi" class="mt-2 space-y-1.5 text-sm text-slate-600 text-slate-500 leading-relaxed list-disc list-inside"></ul>
           </div>
         </div>
 
         <!-- Program Kerja -->
         <div class="mt-8">
-          <h3 class="text-xl font-extrabold text-navy dark:text-white mb-5">Program Kerja Unggulan</h3>
+          <h3 class="text-xl font-extrabold text-oxford-900 dark:text-white mb-5">Program Kerja Unggulan</h3>
           <div id="osisPrograms" class="grid sm:grid-cols-2 gap-4"></div>
         </div>
 
         <!-- Struktur -->
         <div class="mt-8">
-          <h3 class="text-xl font-extrabold text-navy dark:text-white mb-5">Struktur Kepengurusan</h3>
+          <h3 class="text-xl font-extrabold text-oxford-900 dark:text-white mb-5">Struktur Kepengurusan</h3>
           <div id="osisStruktur" class="space-y-6"></div>
         </div>
       </div>
@@ -250,34 +241,34 @@
       <!-- Panel: MPK -->
       <div id="panel-mtk" class="org-panel hidden">
         <!-- Deskripsi -->
-        <div class="rounded-3xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 p-7 md:p-10">
-          <h2 class="text-2xl font-extrabold text-navy dark:text-white">Profil MPK</h2>
-          <div id="mtkDesc" class="mt-4 space-y-3 text-sm text-slate-600 dark:text-slate-400 leading-relaxed"></div>
+        <div class="rounded-3xl border border-slate-200 border-slate-200 bg-slate-50 bg-white p-7 md:p-10">
+          <h2 class="text-2xl font-extrabold text-oxford-900 dark:text-white">Profil MPK</h2>
+          <div id="mtkDesc" class="mt-4 space-y-3 text-sm text-slate-600 text-slate-500 leading-relaxed"></div>
         </div>
 
         <!-- Visi Misi -->
         <div class="mt-8 grid md:grid-cols-2 gap-6">
           <div class="rounded-3xl border-2 border-gold bg-gold/10 p-7">
-            <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-gold text-navy"><i data-lucide="eye" class="h-6 w-6"></i></span>
-            <h3 class="mt-4 text-lg font-extrabold text-navy dark:text-white">Visi</h3>
-            <p id="mtkVisi" class="mt-2 text-sm text-navy/80 dark:text-slate-300 leading-relaxed"></p>
+            <span class="flex h-12 w-12 items-center justify-center  bg-gold text-oxford-900"><i data-lucide="eye" class="h-6 w-6"></i></span>
+            <h3 class="mt-4 text-lg font-extrabold text-oxford-900 dark:text-white">Visi</h3>
+            <p id="mtkVisi" class="mt-2 text-sm text-oxford-900/80 dark:text-slate-300 leading-relaxed"></p>
           </div>
-          <div class="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-7">
-            <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-navy text-gold"><i data-lucide="list-checks" class="h-6 w-6"></i></span>
-            <h3 class="mt-4 text-lg font-extrabold text-navy dark:text-white">Misi</h3>
-            <ul id="mtkMisi" class="mt-2 space-y-1.5 text-sm text-slate-600 dark:text-slate-400 leading-relaxed list-disc list-inside"></ul>
+          <div class="rounded-3xl border border-slate-200 border-slate-200 bg-white bg-white p-7">
+            <span class="flex h-12 w-12 items-center justify-center  bg-oxford-900 text-gold"><i data-lucide="list-checks" class="h-6 w-6"></i></span>
+            <h3 class="mt-4 text-lg font-extrabold text-oxford-900 dark:text-white">Misi</h3>
+            <ul id="mtkMisi" class="mt-2 space-y-1.5 text-sm text-slate-600 text-slate-500 leading-relaxed list-disc list-inside"></ul>
           </div>
         </div>
 
         <!-- Program Kerja -->
         <div class="mt-8">
-          <h3 class="text-xl font-extrabold text-navy dark:text-white mb-5">Program Kerja Unggulan</h3>
+          <h3 class="text-xl font-extrabold text-oxford-900 dark:text-white mb-5">Program Kerja Unggulan</h3>
           <div id="mtkPrograms" class="grid sm:grid-cols-2 gap-4"></div>
         </div>
 
         <!-- Struktur -->
         <div class="mt-8">
-          <h3 class="text-xl font-extrabold text-navy dark:text-white mb-5">Struktur Kepengurusan</h3>
+          <h3 class="text-xl font-extrabold text-oxford-900 dark:text-white mb-5">Struktur Kepengurusan</h3>
           <div id="mtkStruktur" class="space-y-6"></div>
         </div>
       </div>
@@ -358,13 +349,13 @@
       return words.slice(0, 2).map(w => w[0]).join('').toUpperCase();
     }
     function personCard(person, large) {
-      const bg = large ? 'bg-gold text-navy h-16 w-16' : 'bg-navy text-gold h-12 w-12';
+      const bg = large ? 'bg-gold text-oxford-900 h-16 w-16' : 'bg-oxford-900 text-gold h-12 w-12';
       return `
-        <div class="flex items-center gap-4 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4">
-          <span class="flex ${bg} shrink-0 items-center justify-center rounded-full text-lg font-extrabold">${avatarInitials(person.nama)}</span>
+        <div class="flex items-center gap-4  border border-slate-200 border-slate-200 bg-white bg-white p-4">
+          <span class="flex ${bg} shrink-0 items-center justify-center  text-lg font-extrabold">${avatarInitials(person.nama)}</span>
           <div>
-            <p class="text-sm font-bold text-navy dark:text-white">${person.nama}</p>
-            <p class="text-xs text-slate-500 dark:text-slate-400">${person.role}</p>
+            <p class="text-sm font-bold text-oxford-900 dark:text-white">${person.nama}</p>
+            <p class="text-xs text-slate-500 text-slate-500">${person.role}</p>
           </div>
         </div>`;
     }
@@ -379,9 +370,9 @@
       document.getElementById(p + 'Misi').innerHTML = org.misi.map(m => `<li>${m}</li>`).join('');
       // Programs
       document.getElementById(p + 'Programs').innerHTML = org.programKerja.map(pr => `
-        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5">
-          <h4 class="font-bold text-navy dark:text-white">${pr.nama}</h4>
-          <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">${pr.deskripsi}</p>
+        <div class=" border border-slate-200 border-slate-200 bg-white bg-white p-5">
+          <h4 class="font-bold text-oxford-900 dark:text-white">${pr.nama}</h4>
+          <p class="mt-1 text-sm text-slate-500 text-slate-500">${pr.deskripsi}</p>
         </div>`).join('');
       // Struktur
       const st = org.struktur;
@@ -406,9 +397,9 @@
             <p class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-3">Bidang / Komisi</p>
             <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
               ${st.bidang.map(b => `
-                <div class="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 p-3">
-                  <p class="text-xs font-bold text-navy dark:text-white">${b.nama}</p>
-                  <p class="mt-1 text-xs text-slate-500 dark:text-slate-400">${b.koordinator}</p>
+                <div class=" border border-slate-200 border-slate-200 bg-slate-50 bg-white p-3">
+                  <p class="text-xs font-bold text-oxford-900 dark:text-white">${b.nama}</p>
+                  <p class="mt-1 text-xs text-slate-500 text-slate-500">${b.koordinator}</p>
                 </div>`).join('')}
             </div>
           </div>

@@ -35,20 +35,11 @@
         }
       }
     };
-    // Original tailwind config preserved above
-      darkMode: 'class',
-      theme: { extend: {
-        fontFamily: { sans: ['"Plus Jakarta Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'] },
-        colors: {
-          navy: { DEFAULT: '#0B2A5B', 800: '#123C7B', 700: '#1A4C8C' },
-          gold: { DEFAULT: '#E8B33A', light: '#F3C85B', dark: '#B8892B' },
-        },
-      }},
-    };
+    /
   </script>
   <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
   <style>
-    html, body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    html, body { font-family: 'Source Sans 3', sans-serif; }
     .lucide { display: inline-block; vertical-align: middle; }
     /* Accordion */
     .acc-btn { background:#fff; color:#0F172A; border:2px solid #e2e8f0; }
@@ -65,13 +56,13 @@
     .dark .filter-btn:hover { border-color:#E8B33A; }
     .dark .filter-btn.active { background:#0B2A5B; color:#E8B33A; border-color:#0B2A5B; }
   
-    /* Dark-mode: keep text-navy* utilities readable on dark backgrounds */
-    .dark .text-navy { color: #f8fafc; }
-    .dark .text-navy\/80 { color: #e2e8f0; }
-    .dark .text-navy\/70 { color: #cbd5e1; }
-    .dark .text-navy\/60 { color: #cbd5e1; }
-    .dark .text-navy\/55 { color: #94a3b8; }
-    .dark .text-navy\/50 { color: #94a3b8; }
+    /* Dark-mode: keep text-oxford-900* utilities readable on dark backgrounds */
+    .dark .text-oxford-900 { color: #f8fafc; }
+    .dark .text-oxford-900\/80 { color: #e2e8f0; }
+    .dark .text-oxford-900\/70 { color: #cbd5e1; }
+    .dark .text-oxford-900\/60 { color: #cbd5e1; }
+    .dark .text-oxford-900\/55 { color: #94a3b8; }
+    .dark .text-oxford-900\/50 { color: #94a3b8; }
 
     html { font-family: 'Source Sans 3', sans-serif; }
     body { font-family: 'Source Sans 3', sans-serif; background: #FFFFFF; color: #1A1A1A; }
@@ -105,7 +96,7 @@
     }
 </style>
 </head>
-<body class="bg-white dark:bg-slate-950 text-navy dark:text-slate-100 antialiased">
+<body class="bg-white  text-oxford-900 text-slate-800 antialiased">
 
   <!-- ===================== NAVBAR ===================== -->
     <!-- ===================== TOP BAR (#002147) ===================== -->
@@ -114,7 +105,7 @@
       <div class="flex items-center justify-between h-14">
         <!-- Left: Logo + School Name -->
         <div class="flex items-center gap-3">
-          <img src="./assets/logo_sman1waled.png" alt="Logo SMA Negeri 1 Waled" class="h-10 w-10 rounded-full bg-white p-0.5 object-contain ring-1 ring-white/30" />
+          <img src="./assets/logo_sman1waled.png" alt="Logo SMA Negeri 1 Waled" class="h-10 w-10  bg-white p-0.5 object-contain ring-1 ring-white/30" />
           <div>
             <span class="block text-sm font-bold tracking-wide">SMA NEGERI 1 WALED</span>
             <span class="block text-xs text-white/60">Kabupaten Cirebon • Jawa Barat</span>
@@ -185,13 +176,13 @@
   </div>
 
   <!-- ===================== HERO ===================== -->
-  <section class="relative bg-navy text-white overflow-hidden">
+  <section class="relative bg-oxford-900 text-white overflow-hidden">
     <div class="absolute inset-0">
       <img src="./assets/pexels_15261241.jpg" alt="Gedung sekolah" class="h-full w-full object-cover opacity-30" />
     </div>
     <div class="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
       <div class="max-w-2xl">
-        <span class="inline-flex items-center gap-2 rounded-full bg-gold/15 border border-gold/30 px-4 py-1.5 text-xs font-semibold text-gold mb-5">
+        <span class="inline-flex items-center gap-2  bg-gold/15 border border-gold/30 px-4 py-1.5 text-xs font-semibold text-gold mb-5">
           <i data-lucide="briefcase" class="h-4 w-4"></i> Layanan Sekolah
         </span>
         <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight">
@@ -210,28 +201,28 @@
 
       <!-- Tab buttons -->
       <div id="layananTabs" class="flex flex-wrap gap-3 mb-10">
-        <button class="acc-btn active rounded-full px-6 py-3 text-sm font-bold transition" data-tab="kalender">
+        <button class="acc-btn active  px-6 py-3 text-sm font-bold transition" data-tab="kalender">
           <span class="inline-flex items-center gap-2"><i data-lucide="calendar-days" class="h-4 w-4"></i> Kalender Akademik</span>
         </button>
-        <button class="acc-btn rounded-full px-6 py-3 text-sm font-bold transition" data-tab="unduhan">
+        <button class="acc-btn  px-6 py-3 text-sm font-bold transition" data-tab="unduhan">
           <span class="inline-flex items-center gap-2"><i data-lucide="folder-down" class="h-4 w-4"></i> Pusat Unduhan</span>
         </button>
-        <button class="acc-btn rounded-full px-6 py-3 text-sm font-bold transition" data-tab="aspirasi">
+        <button class="acc-btn  px-6 py-3 text-sm font-bold transition" data-tab="aspirasi">
           <span class="inline-flex items-center gap-2"><i data-lucide="message-square" class="h-4 w-4"></i> Kotak Aspirasi</span>
         </button>
       </div>
 
       <!-- Panel: KALENDER -->
       <div id="panel-kalender" class="layanan-panel">
-        <h2 class="text-xl font-extrabold text-navy dark:text-white mb-2">Kalender Akademik &amp; Agenda 2026/2027</h2>
-        <p class="text-sm text-slate-500 dark:text-slate-400 mb-6">Semester 1: Juli 2026 – Desember 2026</p>
+        <h2 class="text-xl font-extrabold text-oxford-900 dark:text-white mb-2">Kalender Akademik &amp; Agenda 2026/2027</h2>
+        <p class="text-sm text-slate-500 text-slate-500 mb-6">Semester 1: Juli 2026 – Desember 2026</p>
 
         <!-- Filter -->
         <div id="kalenderFilters" class="flex flex-wrap gap-2 mb-8">
-          <button class="filter-btn active rounded-full px-5 py-2.5 text-xs font-bold transition" data-filter="all">Semua</button>
-          <button class="filter-btn rounded-full px-5 py-2.5 text-xs font-bold transition" data-filter="uji">Ujian / Asesmen</button>
-          <button class="filter-btn rounded-full px-5 py-2.5 text-xs font-bold transition" data-filter="libur">Libur</button>
-          <button class="filter-btn rounded-full px-5 py-2.5 text-xs font-bold transition" data-filter="kegiatan">Kegiatan Kesiswaan</button>
+          <button class="filter-btn active  px-5 py-2.5 text-xs font-bold transition" data-filter="all">Semua</button>
+          <button class="filter-btn  px-5 py-2.5 text-xs font-bold transition" data-filter="uji">Ujian / Asesmen</button>
+          <button class="filter-btn  px-5 py-2.5 text-xs font-bold transition" data-filter="libur">Libur</button>
+          <button class="filter-btn  px-5 py-2.5 text-xs font-bold transition" data-filter="kegiatan">Kegiatan Kesiswaan</button>
         </div>
 
         <!-- Agenda list -->
@@ -240,40 +231,40 @@
 
       <!-- Panel: UNDuhAN -->
       <div id="panel-unduhan" class="layanan-panel hidden">
-        <h2 class="text-xl font-extrabold text-navy dark:text-white mb-2">Pusat Unduhan Dokumen</h2>
-        <p class="text-sm text-slate-500 dark:text-slate-400 mb-8">Dokumen resmi SMA Negeri 1 Waled. Klik untuk mengunduh.</p>
+        <h2 class="text-xl font-extrabold text-oxford-900 dark:text-white mb-2">Pusat Unduhan Dokumen</h2>
+        <p class="text-sm text-slate-500 text-slate-500 mb-8">Dokumen resmi SMA Negeri 1 Waled. Klik untuk mengunduh.</p>
         <div id="downloadGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
       </div>
 
       <!-- Panel: ASPIRASI -->
       <div id="panel-aspirasi" class="layanan-panel hidden">
-        <h2 class="text-xl font-extrabold text-navy dark:text-white mb-2">Kotak Aspirasi Siswa &amp; Layanan BK</h2>
-        <p class="text-sm text-slate-500 dark:text-slate-400 mb-8">Sampaikan masukan, keluhan, atau permintaan bantuan. Pesan akan ditindaklanjuti oleh pihak terkait.</p>
+        <h2 class="text-xl font-extrabold text-oxford-900 dark:text-white mb-2">Kotak Aspirasi Siswa &amp; Layanan BK</h2>
+        <p class="text-sm text-slate-500 text-slate-500 mb-8">Sampaikan masukan, keluhan, atau permintaan bantuan. Pesan akan ditindaklanjuti oleh pihak terkait.</p>
 
-        <div class="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 md:p-8">
+        <div class="rounded-3xl border border-slate-200 border-slate-200 bg-white bg-white p-6 md:p-8">
           <!-- Tujuan -->
           <div class="mb-6">
-            <label class="text-sm font-bold text-navy dark:text-white mb-2 block">Pilih Tujuan</label>
+            <label class="text-sm font-bold text-oxford-900 dark:text-white mb-2 block">Pilih Tujuan</label>
             <div class="grid grid-cols-3 gap-3">
-              <label class="flex items-center gap-2.5 rounded-xl border-2 border-slate-200 dark:border-slate-700 p-3 cursor-pointer has-[:checked]:border-gold has-[:checked]:bg-gold/10 transition">
+              <label class="flex items-center gap-2.5  border-2 border-slate-200 border-slate-200 p-3 cursor-pointer has-[:checked]:border-gold has-[:checked]:bg-gold/10 transition">
                 <input type="radio" name="tujuan" value="MPK" checked class="accent-gold" />
                 <div>
-                  <p class="text-xs font-bold text-navy dark:text-white">MPK</p>
-                  <p class="text-[10px] text-slate-500 dark:text-slate-400">Musyawarah Perwakilan Kelas</p>
+                  <p class="text-xs font-bold text-oxford-900 dark:text-white">MPK</p>
+                  <p class="text-[10px] text-slate-500 text-slate-500">Musyawarah Perwakilan Kelas</p>
                 </div>
               </label>
-              <label class="flex items-center gap-2.5 rounded-xl border-2 border-slate-200 dark:border-slate-700 p-3 cursor-pointer has-[:checked]:border-gold has-[:checked]:bg-gold/10 transition">
+              <label class="flex items-center gap-2.5  border-2 border-slate-200 border-slate-200 p-3 cursor-pointer has-[:checked]:border-gold has-[:checked]:bg-gold/10 transition">
                 <input type="radio" name="tujuan" value="OSIS" class="accent-gold" />
                 <div>
-                  <p class="text-xs font-bold text-navy dark:text-white">OSIS</p>
-                  <p class="text-[10px] text-slate-500 dark:text-slate-400">Organisasi Siswa</p>
+                  <p class="text-xs font-bold text-oxford-900 dark:text-white">OSIS</p>
+                  <p class="text-[10px] text-slate-500 text-slate-500">Organisasi Siswa</p>
                 </div>
               </label>
-              <label class="flex items-center gap-2.5 rounded-xl border-2 border-slate-200 dark:border-slate-700 p-3 cursor-pointer has-[:checked]:border-gold has-[:checked]:bg-gold/10 transition">
+              <label class="flex items-center gap-2.5  border-2 border-slate-200 border-slate-200 p-3 cursor-pointer has-[:checked]:border-gold has-[:checked]:bg-gold/10 transition">
                 <input type="radio" name="tujuan" value="BK" class="accent-gold" />
                 <div>
-                  <p class="text-xs font-bold text-navy dark:text-white">BK</p>
-                  <p class="text-[10px] text-slate-500 dark:text-slate-400">Bimbingan Konseling</p>
+                  <p class="text-xs font-bold text-oxford-900 dark:text-white">BK</p>
+                  <p class="text-[10px] text-slate-500 text-slate-500">Bimbingan Konseling</p>
                 </div>
               </label>
             </div>
@@ -281,15 +272,15 @@
 
           <!-- Nama -->
           <div class="mb-4">
-            <label class="text-sm font-bold text-navy dark:text-white mb-1 block">Nama Lengkap</label>
+            <label class="text-sm font-bold text-oxford-900 dark:text-white mb-1 block">Nama Lengkap</label>
             <input type="text" id="aspirasiNama" placeholder="Nama lengkap Anda"
-              class="w-full rounded-xl border-2 border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-4 py-3 text-sm focus:border-gold focus:ring-0 transition outline-none" />
+              class="w-full  border-2 border-slate-200 border-slate-200 bg-white dark:bg-slate-800 px-4 py-3 text-sm focus:border-gold focus:ring-0 transition outline-none" />
           </div>
 
           <!-- Kelas -->
           <div class="mb-4">
-            <label class="text-sm font-bold text-navy dark:text-white mb-1 block">Kelas / Semester</label>
-            <select id="aspirasiKelas" class="w-full rounded-xl border-2 border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-4 py-3 text-sm focus:border-gold transition outline-none">
+            <label class="text-sm font-bold text-oxford-900 dark:text-white mb-1 block">Kelas / Semester</label>
+            <select id="aspirasiKelas" class="w-full  border-2 border-slate-200 border-slate-200 bg-white dark:bg-slate-800 px-4 py-3 text-sm focus:border-gold transition outline-none">
               <option value="">— Pilih Kelas —</option>
               <option>X-1</option><option>X-2</option><option>X-3</option><option>X-4</option>
               <option>XI-IPA 1</option><option>XI-IPA 2</option><option>XI-IPS 1</option>
@@ -299,25 +290,25 @@
 
           <!-- Pesan -->
           <div class="mb-4">
-            <label class="text-sm font-bold text-navy dark:text-white mb-1 block">Pesan / Aspirasi</label>
+            <label class="text-sm font-bold text-oxford-900 dark:text-white mb-1 block">Pesan / Aspirasi</label>
             <textarea id="aspirasiPesan" rows="4" placeholder="Tulis aspirasi, keluhan, atau permintaan bantuan Anda di sini..."
-              class="w-full rounded-xl border-2 border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-4 py-3 text-sm focus:border-gold transition outline-none resize-none"></textarea>
+              class="w-full  border-2 border-slate-200 border-slate-200 bg-white dark:bg-slate-800 px-4 py-3 text-sm focus:border-gold transition outline-none resize-none"></textarea>
           </div>
 
           <!-- Submit -->
           <div class="flex flex-wrap gap-3">
-            <button id="btnKirimAspirasi" class="inline-flex items-center gap-2 rounded-full bg-gold px-6 py-3 text-sm font-bold text-navy shadow-lg shadow-gold/30 hover:bg-gold-light transition">
+            <button id="btnKirimAspirasi" class="inline-flex items-center gap-2  bg-gold px-6 py-3 text-sm font-bold text-oxford-900 shadow-lg shadow-gold/30 hover:bg-gold-light transition">
               <i data-lucide="send" class="h-4 w-4"></i> Kirim Aspirasi
             </button>
-            <button id="btnWaAspirasi" class="inline-flex items-center gap-2 rounded-full border-2 border-slate-200 dark:border-slate-700 px-6 py-3 text-sm font-bold text-navy dark:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+            <button id="btnWaAspirasi" class="inline-flex items-center gap-2  border-2 border-slate-200 border-slate-200 px-6 py-3 text-sm font-bold text-oxford-900 dark:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition">
               <i data-lucide="message-circle" class="h-4 w-4 text-green-500"></i> Kirim via WhatsApp
             </button>
           </div>
 
           <!-- Success notification -->
-          <div id="aspirasiSuccess" class="hidden mt-5 rounded-2xl bg-green-50 dark:bg-green-900/30 border border-green-200 dark:border-green-800 p-4">
+          <div id="aspirasiSuccess" class="hidden mt-5  bg-green-50 dark:bg-green-900/30 border border-green-200 dark:border-green-800 p-4">
             <div class="flex items-center gap-3">
-              <span class="flex h-10 w-10 items-center justify-center rounded-full bg-green-100 dark:bg-green-900/50 text-green-600"><i data-lucide="check-circle" class="h-5 w-5"></i></span>
+              <span class="flex h-10 w-10 items-center justify-center  bg-green-100 dark:bg-green-900/50 text-green-600"><i data-lucide="check-circle" class="h-5 w-5"></i></span>
               <div>
                 <p class="text-sm font-bold text-green-700 dark:text-green-400">Aspirasi terkirim!</p>
                 <p class="text-xs text-green-600 dark:text-green-500">Terima kasih. Masukan Anda akan ditindaklanjuti oleh pihak terkait.</p>
@@ -432,13 +423,13 @@
       const catLabels = { uji: 'Ujian', libur: 'Libur', kegiatan: 'Kegiatan' };
 
       kalList.innerHTML = items.map(a => `
-        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5">
+        <div class=" border border-slate-200 border-slate-200 bg-white bg-white p-5">
           <div class="flex items-center justify-between mb-2">
-            <span class="rounded-full ${catColors[a.kategori]} px-3 py-1 text-xs font-bold">${catLabels[a.kategori]}</span>
+            <span class=" ${catColors[a.kategori]} px-3 py-1 text-xs font-bold">${catLabels[a.kategori]}</span>
             <span class="text-xs text-slate-400">${a.tanggal}</span>
           </div>
-          <h4 class="font-bold text-navy dark:text-white text-sm">${a.label}</h4>
-          <p class="mt-1 text-xs text-slate-500 dark:text-slate-400">${a.detail}</p>
+          <h4 class="font-bold text-oxford-900 dark:text-white text-sm">${a.label}</h4>
+          <p class="mt-1 text-xs text-slate-500 text-slate-500">${a.detail}</p>
         </div>`).join('');
     }
     renderKalender('all');
@@ -454,11 +445,11 @@
     // ===================== UNDuhAN =====================
     function renderUnduhan() {
       document.getElementById('downloadGrid').innerHTML = dokumenUnduhan.map(d => `
-        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 group hover:shadow-lg transition">
+        <div class=" border border-slate-200 border-slate-200 bg-white bg-white p-5 group hover:shadow-lg transition">
           <div class="flex items-center gap-3 mb-4">
-            <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-gold/15 text-gold"><i data-lucide="${d.icon}" class="h-6 w-6"></i></span>
+            <span class="flex h-12 w-12 items-center justify-center  bg-gold/15 text-gold"><i data-lucide="${d.icon}" class="h-6 w-6"></i></span>
             <div>
-              <p class="text-sm font-bold text-navy dark:text-white">${d.nama}</p>
+              <p class="text-sm font-bold text-oxford-900 dark:text-white">${d.nama}</p>
               <p class="text-xs text-slate-400">${d.jenis} • ${d.ukuran}</p>
             </div>
           </div>

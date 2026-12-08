@@ -6,7 +6,7 @@
   <title>Direktori Guru &amp; Staf — SMA Negeri 1 Waled</title>
   <meta name="description" content="Daftar lengkap guru dan staf SMA Negeri 1 Waled, Kabupaten Cirebon. Cari berdasarkan nama atau kategori." />
 
-  <!-- Google Fonts: Plus Jakarta Sans -->
+  <!-- Google Fonts: Source Sans 3 -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700;900&family=Source+Sans+3:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
@@ -39,45 +39,24 @@
         }
       }
     };
-    // Original tailwind config preserved above
-      darkMode: 'class',
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['"Plus Jakarta Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-          },
-          colors: {
-            navy: {
-              DEFAULT: '#0B2A5B',
-              800: '#123C7B',
-              700: '#1A4C8C',
-            },
-            gold: {
-              DEFAULT: '#E8B33A',
-              light: '#F3C85B',
-              dark: '#B8892B',
-            },
-          },
-        },
-      },
-    };
+    /
   </script>
 
   <!-- Lucide Icons -->
   <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
 
   <style>
-    html { font-family: 'Plus Jakarta Sans', sans-serif; }
-    body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    html { font-family: 'Source Sans 3', sans-serif; }
+    body { font-family: 'Source Sans 3', sans-serif; }
     .lucide { display: inline-block; vertical-align: middle; }
   
-    /* Dark-mode: keep text-navy* utilities readable on dark backgrounds */
-    .dark .text-navy { color: #f8fafc; }
-    .dark .text-navy\/80 { color: #e2e8f0; }
-    .dark .text-navy\/70 { color: #cbd5e1; }
-    .dark .text-navy\/60 { color: #cbd5e1; }
-    .dark .text-navy\/55 { color: #94a3b8; }
-    .dark .text-navy\/50 { color: #94a3b8; }
+    /* Dark-mode: keep text-oxford-900* utilities readable on dark backgrounds */
+    .dark .text-oxford-900 { color: #f8fafc; }
+    .dark .text-oxford-900\/80 { color: #e2e8f0; }
+    .dark .text-oxford-900\/70 { color: #cbd5e1; }
+    .dark .text-oxford-900\/60 { color: #cbd5e1; }
+    .dark .text-oxford-900\/55 { color: #94a3b8; }
+    .dark .text-oxford-900\/50 { color: #94a3b8; }
 
     html { font-family: 'Source Sans 3', sans-serif; }
     body { font-family: 'Source Sans 3', sans-serif; background: #FFFFFF; color: #1A1A1A; }
@@ -112,7 +91,7 @@
 </style>
 </head>
 
-<body class="bg-white dark:bg-slate-950 text-navy dark:text-slate-100 antialiased">
+<body class="bg-white  text-oxford-900 text-slate-800 antialiased">
 
   <!-- ===================== NAVBAR ===================== -->
     <!-- ===================== TOP BAR (#002147) ===================== -->
@@ -121,7 +100,7 @@
       <div class="flex items-center justify-between h-14">
         <!-- Left: Logo + School Name -->
         <div class="flex items-center gap-3">
-          <img src="./assets/logo_sman1waled.png" alt="Logo SMA Negeri 1 Waled" class="h-10 w-10 rounded-full bg-white p-0.5 object-contain ring-1 ring-white/30" />
+          <img src="./assets/logo_sman1waled.png" alt="Logo SMA Negeri 1 Waled" class="h-10 w-10  bg-white p-0.5 object-contain ring-1 ring-white/30" />
           <div>
             <span class="block text-sm font-bold tracking-wide">SMA NEGERI 1 WALED</span>
             <span class="block text-xs text-white/60">Kabupaten Cirebon • Jawa Barat</span>
@@ -192,7 +171,7 @@
   </div>
 
   <!-- ===================== PAGE HERO ===================== -->
-  <section class="relative bg-navy text-white overflow-hidden">
+  <section class="relative bg-oxford-900 text-white overflow-hidden">
     <div class="absolute inset-0">
       <img src="./assets/pexels_15261241.jpg" alt="Gedung sekolah"
            class="h-full w-full object-cover opacity-20" />
@@ -200,7 +179,7 @@
     </div>
     <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-20">
       <div class="max-w-2xl">
-        <span class="inline-flex items-center gap-2 rounded-full bg-gold/15 border border-gold/30 px-4 py-1.5 text-xs font-semibold text-gold mb-5">
+        <span class="inline-flex items-center gap-2  bg-gold/15 border border-gold/30 px-4 py-1.5 text-xs font-semibold text-gold mb-5">
           <i data-lucide="graduation-cap" class="h-4 w-4"></i>
           Direktori Tenaga Kependidikan
         </span>
@@ -222,24 +201,24 @@
       <i data-lucide="search" class="absolute left-4 top-1/2 -translate-y-1/2 h-5 w-5 text-slate-400"></i>
       <input id="searchInput" type="text"
              placeholder="Cari nama atau kategori…"
-             class="w-full rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 pl-12 pr-4 py-4 text-base text-navy dark:text-white placeholder:text-slate-400 focus:border-gold focus:ring-2 focus:ring-gold/30 outline-none transition" />
+             class="w-full  border border-slate-200 border-slate-200 bg-slate-50 bg-white pl-12 pr-4 py-4 text-base text-oxford-900 dark:text-white placeholder:text-slate-400 focus:border-gold focus:ring-2 focus:ring-gold/30 outline-none transition" />
     </div>
 
     <!-- Filter buttons -->
     <div id="filterBar" class="flex flex-wrap gap-3 mb-8">
-      <button class="filter-btn rounded-full px-5 py-2.5 text-sm font-bold border-2 transition" data-filter="semua">
+      <button class="filter-btn  px-5 py-2.5 text-sm font-bold border-2 transition" data-filter="semua">
         Semua
       </button>
-      <button class="filter-btn rounded-full px-5 py-2.5 text-sm font-bold border-2 transition" data-filter="guru">
+      <button class="filter-btn  px-5 py-2.5 text-sm font-bold border-2 transition" data-filter="guru">
         Guru
       </button>
-      <button class="filter-btn rounded-full px-5 py-2.5 text-sm font-bold border-2 transition" data-filter="staf">
+      <button class="filter-btn  px-5 py-2.5 text-sm font-bold border-2 transition" data-filter="staf">
         Staf TU
       </button>
     </div>
 
     <!-- Count display -->
-    <p id="resultCount" class="text-sm text-slate-500 dark:text-slate-400 mb-6"></p>
+    <p id="resultCount" class="text-sm text-slate-500 text-slate-500 mb-6"></p>
 
     <!-- Grid -->
     <div id="guruGrid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-5 md:gap-6">
@@ -409,20 +388,20 @@
         );
       }
       grid.innerHTML = items.map((g, i) => `
-        <article class="group rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300">
+        <article class="group  overflow-hidden border border-slate-200 border-slate-200 bg-white bg-white shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300">
           <div class="relative overflow-hidden aspect-[4/5]">
             <img src="${g.img}" alt="${g.nama}"
                  onerror="this.onerror=null;this.src='${makeAvatar(g.nama, i).replace("'", "\\'")}'"
                  loading="lazy"
                  class="h-full w-full object-cover object-top group-hover:scale-105 transition duration-500" />
-            <span class="absolute top-3 left-3 inline-flex items-center rounded-full px-3 py-1 text-[11px] font-bold text-white
-              ${g.cat === 'guru' ? 'bg-navy/80' : 'bg-gold/90 text-navy'}">
+            <span class="absolute top-3 left-3 inline-flex items-center  px-3 py-1 text-[11px] font-bold text-white
+              ${g.cat === 'guru' ? 'bg-oxford-900/80' : 'bg-gold/90 text-oxford-900'}">
               ${catLabel[g.cat] || g.cat}
             </span>
           </div>
           <div class="p-4">
-            <h3 class="text-base font-bold text-navy dark:text-white truncate">${g.nama}</h3>
-            <p class="mt-0.5 text-xs text-slate-500 dark:text-slate-400">Tenaga Kependidikan</p>
+            <h3 class="text-base font-bold text-oxford-900 dark:text-white truncate">${g.nama}</h3>
+            <p class="mt-0.5 text-xs text-slate-500 text-slate-500">Tenaga Kependidikan</p>
           </div>
         </article>
       `).join('');

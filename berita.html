@@ -4,7 +4,7 @@
   <title>Berita &amp; Prestasi — SMA Negeri 1 Waled</title>
   <meta name="description" content="Berita terkini dan prestasi siswa SMA Negeri 1 Waled, Kabupaten Cirebon. Informasi akademik, kegiatan, dan capaian sekolah." />
 
-  <!-- Google Fonts: Plus Jakarta Sans -->
+  <!-- Google Fonts: Source Sans 3 -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700;900&family=Source+Sans+3:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
@@ -37,45 +37,24 @@
         }
       }
     };
-    // Original tailwind config preserved above
-      darkMode: 'class',
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['"Plus Jakarta Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-          },
-          colors: {
-            navy: {
-              DEFAULT: '#0B2A5B',
-              800: '#123C7B',
-              700: '#1A4C8C',
-            },
-            gold: {
-              DEFAULT: '#E8B33A',
-              light: '#F3C85B',
-              dark: '#B8892B',
-            },
-          },
-        },
-      },
-    };
+    /
   </script>
 
   <!-- Lucide Icons -->
   <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
 
   <style>
-    html { font-family: 'Plus Jakarta Sans', sans-serif; }
-    body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    html { font-family: 'Source Sans 3', sans-serif; }
+    body { font-family: 'Source Sans 3', sans-serif; }
     .lucide { display: inline-block; vertical-align: middle; }
   
-    /* Dark-mode: keep text-navy* utilities readable on dark backgrounds */
-    .dark .text-navy { color: #f8fafc; }
-    .dark .text-navy\/80 { color: #e2e8f0; }
-    .dark .text-navy\/70 { color: #cbd5e1; }
-    .dark .text-navy\/60 { color: #cbd5e1; }
-    .dark .text-navy\/55 { color: #94a3b8; }
-    .dark .text-navy\/50 { color: #94a3b8; }
+    /* Dark-mode: keep text-oxford-900* utilities readable on dark backgrounds */
+    .dark .text-oxford-900 { color: #f8fafc; }
+    .dark .text-oxford-900\/80 { color: #e2e8f0; }
+    .dark .text-oxford-900\/70 { color: #cbd5e1; }
+    .dark .text-oxford-900\/60 { color: #cbd5e1; }
+    .dark .text-oxford-900\/55 { color: #94a3b8; }
+    .dark .text-oxford-900\/50 { color: #94a3b8; }
 
     html { font-family: 'Source Sans 3', sans-serif; }
     body { font-family: 'Source Sans 3', sans-serif; background: #FFFFFF; color: #1A1A1A; }
@@ -110,7 +89,7 @@
 </style>
 </head>
 
-<body class="bg-white dark:bg-slate-950 text-navy dark:text-slate-100 antialiased">
+<body class="bg-white  text-oxford-900 text-slate-800 antialiased">
 
 <!-- ===================== NAVBAR ===================== -->
     <!-- ===================== TOP BAR (#002147) ===================== -->
@@ -119,7 +98,7 @@
       <div class="flex items-center justify-between h-14">
         <!-- Left: Logo + School Name -->
         <div class="flex items-center gap-3">
-          <img src="./assets/logo_sman1waled.png" alt="Logo SMA Negeri 1 Waled" class="h-10 w-10 rounded-full bg-white p-0.5 object-contain ring-1 ring-white/30" />
+          <img src="./assets/logo_sman1waled.png" alt="Logo SMA Negeri 1 Waled" class="h-10 w-10  bg-white p-0.5 object-contain ring-1 ring-white/30" />
           <div>
             <span class="block text-sm font-bold tracking-wide">SMA NEGERI 1 WALED</span>
             <span class="block text-xs text-white/60">Kabupaten Cirebon • Jawa Barat</span>
@@ -190,7 +169,7 @@
   </div>
 
   <!-- ===================== PAGE HERO ===================== -->
-  <section class="relative bg-navy text-white overflow-hidden">
+  <section class="relative bg-oxford-900 text-white overflow-hidden">
     <div class="absolute inset-0">
       <img src="./assets/pexels_15261241.jpg" alt="Gedung sekolah"
            class="h-full w-full object-cover opacity-20" />
@@ -198,7 +177,7 @@
     </div>
     <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-20">
       <div class="max-w-2xl">
-        <span class="inline-flex items-center gap-2 rounded-full bg-gold/15 border border-gold/30 px-4 py-1.5 text-xs font-semibold text-gold mb-5">
+        <span class="inline-flex items-center gap-2  bg-gold/15 border border-gold/30 px-4 py-1.5 text-xs font-semibold text-gold mb-5">
           <i data-lucide="newspaper" class="h-4 w-4"></i>
           Kabar Terkini
         </span>
@@ -218,14 +197,14 @@
 
     <!-- Filter buttons -->
     <div id="beritaFilter" class="flex flex-wrap gap-3 mb-8">
-      <button class="filter-btn rounded-full px-5 py-2.5 text-sm font-bold border-2 transition" data-filter="semua">Semua</button>
-      <button class="filter-btn rounded-full px-5 py-2.5 text-sm font-bold border-2 transition" data-filter="kegiatan">Kegiatan Sekolah</button>
-      <button class="filter-btn rounded-full px-5 py-2.5 text-sm font-bold border-2 transition" data-filter="prestasi">Prestasi</button>
-      <button class="filter-btn rounded-full px-5 py-2.5 text-sm font-bold border-2 transition" data-filter="pengumuman">Pengumuman</button>
+      <button class="filter-btn  px-5 py-2.5 text-sm font-bold border-2 transition" data-filter="semua">Semua</button>
+      <button class="filter-btn  px-5 py-2.5 text-sm font-bold border-2 transition" data-filter="kegiatan">Kegiatan Sekolah</button>
+      <button class="filter-btn  px-5 py-2.5 text-sm font-bold border-2 transition" data-filter="prestasi">Prestasi</button>
+      <button class="filter-btn  px-5 py-2.5 text-sm font-bold border-2 transition" data-filter="pengumuman">Pengumuman</button>
     </div>
 
     <!-- Result count -->
-    <p id="beritaCount" class="text-sm text-slate-500 dark:text-slate-400 mb-6"></p>
+    <p id="beritaCount" class="text-sm text-slate-500 text-slate-500 mb-6"></p>
 
     <!-- Grid -->
     <div id="beritaGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-4">
@@ -242,18 +221,18 @@
 
   <!-- ===================== ARTICLE MODAL ===================== -->
   <div id="beritaModal" class="hidden fixed inset-0 z-[100] items-center justify-center p-4">
-    <div id="beritaOverlay" class="absolute inset-0 bg-navy/70 backdrop-blur-sm"></div>
-    <div class="relative z-10 w-full max-w-2xl rounded-3xl bg-white dark:bg-slate-900 overflow-hidden shadow-2xl">
-      <button id="beritaClose" data-close-modal="berita" class="absolute right-4 top-4 z-50 p-2 rounded-full bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-500 hover:text-navy dark:text-slate-400 dark:hover:text-white transition" aria-label="Tutup">
+    <div id="beritaOverlay" class="absolute inset-0 bg-oxford-900/70 backdrop-blur-sm"></div>
+    <div class="relative z-10 w-full max-w-2xl rounded-3xl bg-white bg-white overflow-hidden shadow-2xl">
+      <button id="beritaClose" data-close-modal="berita" class="absolute right-4 top-4 z-50 p-2  bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-500 hover:text-oxford-900 text-slate-500 dark:hover:text-white transition" aria-label="Tutup">
         <i data-lucide="x" class="h-5 w-5"></i>
       </button>
       <img id="beritaModalImg" class="w-full h-56 object-cover" alt="" />
       <div class="p-6 sm:p-8">
-        <span id="beritaModalCat" class="inline-flex rounded-full px-3 py-1 text-xs font-bold text-white mb-3"></span>
-        <h2 id="beritaModalTitle" class="text-2xl font-extrabold text-navy dark:text-white"></h2>
-        <p id="beritaModalDate" class="mt-1 text-sm text-slate-500 dark:text-slate-400"></p>
-        <div id="beritaModalContent" class="mt-5 space-y-3 text-sm leading-relaxed text-navy/80 dark:text-slate-300"></div>
-        <button id="beritaTutupBtn" data-close-modal="berita" class="mt-6 w-full rounded-full border border-slate-200 dark:border-slate-700 px-6 py-3 text-sm font-semibold text-navy dark:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+        <span id="beritaModalCat" class="inline-flex  px-3 py-1 text-xs font-bold text-white mb-3"></span>
+        <h2 id="beritaModalTitle" class="text-2xl font-extrabold text-oxford-900 dark:text-white"></h2>
+        <p id="beritaModalDate" class="mt-1 text-sm text-slate-500 text-slate-500"></p>
+        <div id="beritaModalContent" class="mt-5 space-y-3 text-sm leading-relaxed text-oxford-900/80 dark:text-slate-300"></div>
+        <button id="beritaTutupBtn" data-close-modal="berita" class="mt-6 w-full  border border-slate-200 border-slate-200 px-6 py-3 text-sm font-semibold text-oxford-900 dark:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition">
           Tutup
         </button>
       </div>
@@ -400,18 +379,18 @@
     function renderGrid(filter) {
       let items = filter === 'semua' ? beritaData : beritaData.filter(b => b.cat === filter);
       grid.innerHTML = items.map(b => `
-        <article class="group rounded-3xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300">
+        <article class="group rounded-3xl overflow-hidden border border-slate-200 border-slate-200 bg-white bg-white shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300">
           <div class="relative overflow-hidden aspect-video">
             <img src="${b.img}" alt="${b.title}" loading="lazy"
                  class="h-full w-full object-cover group-hover:scale-105 transition duration-500" />
-            <span class="absolute top-4 left-4 inline-flex rounded-full px-3 py-1 text-xs font-bold text-white ${catColors[b.cat] || 'bg-slate-600'}">
+            <span class="absolute top-4 left-4 inline-flex  px-3 py-1 text-xs font-bold text-white ${catColors[b.cat] || 'bg-slate-600'}">
               ${b.catLabel}
             </span>
           </div>
           <div class="p-5">
             <p class="text-xs text-slate-400 dark:text-slate-500">${b.date}</p>
-            <h3 class="mt-2 text-lg font-bold text-navy dark:text-white leading-tight line-clamp-2">${b.title}</h3>
-            <p class="mt-2 text-sm text-slate-500 dark:text-slate-400 line-clamp-3">${b.content}</p>
+            <h3 class="mt-2 text-lg font-bold text-oxford-900 dark:text-white leading-tight line-clamp-2">${b.title}</h3>
+            <p class="mt-2 text-sm text-slate-500 text-slate-500 line-clamp-3">${b.content}</p>
             <button data-berita-btn="${b.id}" class="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-gold-dark hover:gap-2.5 transition-all">
               Baca Selengkapnya <i data-lucide="arrow-right" class="h-4 w-4"></i>
             </button>
@@ -470,7 +449,7 @@
       document.getElementById('beritaModalDate').textContent = item.date;
       const catEl = document.getElementById('beritaModalCat');
       catEl.textContent = item.catLabel;
-      catEl.className = 'inline-flex rounded-full px-3 py-1 text-xs font-bold text-white ' + (catColors[item.cat] || 'bg-slate-600');
+      catEl.className = 'inline-flex  px-3 py-1 text-xs font-bold text-white ' + (catColors[item.cat] || 'bg-slate-600');
       document.getElementById('beritaModalContent').textContent = item.content;
       if (typeof lucide !== 'undefined') lucide.createIcons();
     });
