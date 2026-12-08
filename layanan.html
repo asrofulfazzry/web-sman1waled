@@ -5,6 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Layanan Sekolah — SMA Negeri 1 Waled</title>
   <meta name="description" content="Kalender Akademik, Pusat Unduhan, dan Kotak Aspirasi Siswa & Layanan BK." />
+  <link rel="icon" type="image/png" href="./assets/logo_sman1waled.png" />
+  <meta property="og:title" content="Layanan — SMA Negeri 1 Waled" />
+  <meta property="og:description" content="Kalender Akademik, Pusat Unduhan, dan Kotak Aspirasi Siswa & Layanan BK." />
+  <meta property="og:image" content="https://asrofulfazzry.github.io/web-sman1waled/assets/logo_sman1waled.png" />
+  <meta property="og:url" content="https://asrofulfazzry.github.io/web-sman1waled/layanan.html/" />
+  <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700;900&family=Source+Sans+3:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
@@ -115,7 +121,7 @@
         <!-- Right: Quick Links + Search -->
         <div class="hidden md:flex items-center gap-6">
           <div class="flex items-center gap-4 text-sm">
-            <a href="./index.html#daftar" class="text-white/80 hover:text-gold transition">PPDB</a>
+            <a href="./index.html#spmb" class="text-white/80 hover:text-gold transition">SPMB</a>
             <a href="./berita.html" class="text-white/80 hover:text-gold transition">Berita</a>
             <div class="relative group">
               <button class="text-white/80 hover:text-gold transition flex items-center gap-1">
@@ -123,9 +129,9 @@
               </button>
               <div class="absolute right-0 top-full pt-2 hidden group-hover:block group-focus-within:block">
                 <div class="min-w-[160px] rounded-none bg-oxford-800 border border-white/10 py-1">
-                  <a href="#" class="block px-4 py-2 text-sm text-white/80 hover:bg-white/10 hover:text-gold transition">E-Library</a>
-                  <a href="#" class="block px-4 py-2 text-sm text-white/80 hover:bg-white/10 hover:text-gold transition">E-Absen</a>
-                  <a href="#" class="block px-4 py-2 text-sm text-white/80 hover:bg-white/10 hover:text-gold transition">E-Rapor</a>
+                  <a href="./layanan.html#portal" class="block px-4 py-2 text-sm text-white/80 hover:bg-white/10 hover:text-gold transition">E-Library</a>
+                  <a href="./layanan.html#portal" class="block px-4 py-2 text-sm text-white/80 hover:bg-white/10 hover:text-gold transition">E-Absen</a>
+                  <a href="./layanan.html#portal" class="block px-4 py-2 text-sm text-white/80 hover:bg-white/10 hover:text-gold transition">E-Rapor</a>
                 </div>
               </div>
             </div>
@@ -156,14 +162,14 @@
           <a href="./berita.html" class="px-4 py-2 text-sm font-medium text-white/90 hover:text-gold transition whitespace-nowrap">Berita & Prestasi</a>
           <a href="./index.html#ekskul" class="px-4 py-2 text-sm font-medium text-white/90 hover:text-gold transition whitespace-nowrap">Ekstrakurikuler</a>
           <a href="./layanan.html" class="px-4 py-2 text-sm font-medium text-white/90 hover:text-gold transition whitespace-nowrap">Layanan</a>
-          <a href="./index.html#daftar" class="px-4 py-2 text-sm font-bold text-oxford-900 bg-gold rounded-none whitespace-nowrap">Daftar PPDB</a>
+          <a href="./index.html#spmb" class="px-4 py-2 text-sm font-bold text-oxford-900 bg-gold rounded-none whitespace-nowrap">Daftar SPMB</a>
         </div>
       </div>
     </nav>
   </header>
 
   <!-- Mobile menu (hidden on desktop) -->
-  <div id="mobileMenu" class="hidden md:hidden bg-oxford-800 border-b border-white/10">
+  <div id="mobileMenu" hidden aria-hidden="true" class="hidden md:hidden bg-oxford-800 border-b border-white/10">
     <div class="px-4 py-3 space-y-2">
       <a href="./index.html#beranda" class="block px-3 py-2 text-sm text-white/90 rounded-none">Beranda</a>
       <a href="./guru.html" class="block px-3 py-2 text-sm text-white/90 rounded-none">Guru & Staf</a>
@@ -171,14 +177,14 @@
       <a href="./berita.html" class="block px-3 py-2 text-sm text-white/90 rounded-none">Berita & Prestasi</a>
       <a href="./index.html#ekskul" class="block px-3 py-2 text-sm text-white/90 rounded-none">Ekstrakurikuler</a>
       <a href="./layanan.html" class="block px-3 py-2 text-sm text-white/90 rounded-none">Layanan</a>
-      <a href="./index.html#daftar" class="block px-3 py-2 text-sm font-bold text-oxford-900 bg-gold rounded-none">Daftar PPDB</a>
+      <a href="./index.html#spmb" class="block px-3 py-2 text-sm font-bold text-oxford-900 bg-gold rounded-none">Daftar SPMB</a>
     </div>
   </div>
 
   <!-- ===================== HERO ===================== -->
   <section class="relative bg-oxford-900 text-white overflow-hidden">
     <div class="absolute inset-0">
-      <img src="./assets/pexels_15261241.jpg" alt="Gedung sekolah" class="h-full w-full object-cover opacity-30" />
+      <img src="./assets/pexels_15261241.jpg" loading="lazy" alt="Gedung sekolah" class="h-full w-full object-cover opacity-30" />
     </div>
     <div class="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
       <div class="max-w-2xl">
@@ -207,14 +213,21 @@
         <button class="acc-btn  px-6 py-3 text-sm font-bold transition" data-tab="unduhan">
           <span class="inline-flex items-center gap-2"><i data-lucide="folder-down" class="h-4 w-4"></i> Pusat Unduhan</span>
         </button>
+        <button class="acc-btn  px-6 py-3 text-sm font-bold transition" data-tab="portal">
+          <span class="inline-flex items-center gap-2"><i data-lucide="monitor" class="h-4 w-4"></i> Portal Digital</span>
+        </button>
         <button class="acc-btn  px-6 py-3 text-sm font-bold transition" data-tab="aspirasi">
           <span class="inline-flex items-center gap-2"><i data-lucide="message-square" class="h-4 w-4"></i> Kotak Aspirasi</span>
         </button>
       </div>
 
+      <a id="portal" class="sr-only">Portal</a>
+      <a id="aspirasi" class="sr-only">Aspirasi</a>
+
       <!-- Panel: KALENDER -->
       <div id="panel-kalender" class="layanan-panel">
         <h2 class="text-xl font-extrabold text-oxford-900 dark:text-white mb-2">Kalender Akademik &amp; Agenda 2026/2027</h2>
+        <p class="text-xs text-slate-400 dark:text-slate-500 mb-4">SMA Negeri 1 Waled — kalender semester sesuai kalender SMA Jawa Barat</p>
         <p class="text-sm text-slate-500 text-slate-500 mb-6">Semester 1: Juli 2026 – Desember 2026</p>
 
         <!-- Filter -->
@@ -234,6 +247,44 @@
         <h2 class="text-xl font-extrabold text-oxford-900 dark:text-white mb-2">Pusat Unduhan Dokumen</h2>
         <p class="text-sm text-slate-500 text-slate-500 mb-8">Dokumen resmi SMA Negeri 1 Waled. Klik untuk mengunduh.</p>
         <div id="downloadGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+      </div>
+
+      <!-- Panel: PORTAL -->
+      <div id="panel-portal" class="layanan-panel hidden" >
+        <h2 class="text-xl font-extrabold text-oxford-900 dark:text-white mb-2">Portal Layanan Digital</h2>
+        <p class="text-sm text-slate-500 text-slate-500 mb-6">Status layanan digital internal SMA Negeri 1 Waled. Hubungi IT Sekolah untuk akses akun.</p>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          <div class="rounded-2xl border border-slate-200 border-slate-200 bg-white bg-white p-5">
+            <div class="flex items-center gap-3">
+              <span class="flex h-10 w-10 shrink-0 items-center justify-center bg-gold/15 text-gold"><i data-lucide="book-open" class="h-5 w-5"></i></span>
+              <div>
+                <h3 class="text-sm font-bold text-oxford-900 dark:text-white">E-Library</h3>
+                <p class="text-xs text-slate-500 dark:text-slate-400">Koleksi digital &amp; jurnal</p>
+              </div>
+            </div>
+            <p class="mt-3 text-xs text-slate-600 dark:text-slate-300">Pustaka digital sekolah: koleksi e-book, jurnal ilmiah, dan database akademik untuk siswa dan guru.</p>
+          </div>
+          <div class="rounded-2xl border border-slate-200 border-slate-200 bg-white bg-white p-5">
+            <div class="flex items-center gap-3">
+              <span class="flex h-10 w-10 shrink-0 items-center justify-center bg-gold/15 text-gold"><i data-lucide="clipboard-check" class="h-5 w-5"></i></span>
+              <div>
+                <h3 class="text-sm font-bold text-oxford-900 dark:text-white">E-Absen</h3>
+                <p class="text-xs text-slate-500 dark:text-slate-400">Kehadiran siswa &amp; guru</p>
+              </div>
+            </div>
+            <p class="mt-3 text-xs text-slate-600 dark:text-slate-300">Rekap kehadiran harian, integrasi dengan absensi sekolah, dan notifikasi ke wali kelas.</p>
+          </div>
+          <div class="rounded-2xl border border-slate-200 border-slate-200 bg-white bg-white p-5">
+            <div class="flex items-center gap-3">
+              <span class="flex h-10 w-10 shrink-0 items-center justify-center bg-gold/15 text-gold"><i data-lucide="file-check" class="h-5 w-5"></i></span>
+              <div>
+                <h3 class="text-sm font-bold text-oxford-900 dark:text-white">E-Rapor</h3>
+                <p class="text-xs text-slate-500 dark:text-slate-400">Rekap nilai &amp; rapor digital</p>
+              </div>
+            </div>
+            <p class="mt-3 text-xs text-slate-600 dark:text-slate-300">Rapor digital siswa, akses nilai sumatif, dan rekap penilaian Kurikulum Merdeka.</p>
+          </div>
+        </div>
       </div>
 
       <!-- Panel: ASPIRASI -->
@@ -330,8 +381,8 @@
         <div>
           <h4 class="text-sm font-bold text-gold uppercase tracking-wider">Tentang Sekolah</h4>
           <ul class="mt-4 space-y-2 text-sm text-white/70">
-            <li><a href="#" class="hover:text-gold transition">Sambutan Kepala Sekolah</a></li>
-            <li><a href="#" class="hover:text-gold transition">Visi Misi SIAP</a></li>
+            <li><a href="./index.html#profil" class="hover:text-gold transition">Sambutan Kepala Sekolah</a></li>
+            <li><a href="./index.html#profil" class="hover:text-gold transition">Visi Misi SIAP</a></li>
             <li><a href="./index.html#kurikulum" class="hover:text-gold transition">Kurikulum</a></li>
             <li><a href="./index.html#fasilitas" class="hover:text-gold transition">Fasilitas</a></li>
           </ul>
@@ -341,9 +392,9 @@
         <div>
           <h4 class="text-sm font-bold text-gold uppercase tracking-wider">Informasi Untuk</h4>
           <ul class="mt-4 space-y-2 text-sm text-white/70">
-            <li><a href="./index.html#daftar" class="hover:text-gold transition">Calon Siswa PPDB</a></li>
+            <li><a href="./index.html#spmb" class="hover:text-gold transition">Calon Murid SPMB</a></li>
             <li><a href="./layanan.html" class="hover:text-gold transition">Siswa Aktif</a></li>
-            <li><a href="#" class="hover:text-gold transition">Orang Tua/Wali</a></li>
+            <li><a href="./index.html#spmb" class="hover:text-gold transition">Orang Tua/Wali</a></li>
             <li><a href="./guru.html" class="hover:text-gold transition">Guru & Staf</a></li>
             <li><a href="./index.html#alumni" class="hover:text-gold transition">Alumni</a></li>
           </ul>
@@ -353,11 +404,11 @@
         <div>
           <h4 class="text-sm font-bold text-gold uppercase tracking-wider">Tautan Cepat</h4>
           <ul class="mt-4 space-y-2 text-sm text-white/70">
-            <li><a href="#" class="hover:text-gold transition">E-Library</a></li>
-            <li><a href="#" class="hover:text-gold transition">E-Absen</a></li>
-            <li><a href="#" class="hover:text-gold transition">E-Rapor</a></li>
+            <li><a href="./layanan.html#portal" class="hover:text-gold transition">E-Library</a></li>
+            <li><a href="./layanan.html#portal" class="hover:text-gold transition">E-Absen</a></li>
+            <li><a href="./layanan.html#portal" class="hover:text-gold transition">E-Rapor</a></li>
             <li><a href="./layanan.html" class="hover:text-gold transition">Kalender Akademik</a></li>
-            <li><a href="#" class="hover:text-gold transition">Kotak Aspirasi</a></li>
+            <li><a href="./layanan.html#aspirasi" class="hover:text-gold transition">Kotak Aspirasi</a></li>
           </ul>
         </div>
 
@@ -370,6 +421,12 @@
             Jawa Barat 45187<br/>
             <span class="mt-2 block"><i data-lucide="phone" class="inline h-3 w-3"></i> (0231) 8303284</span>
             <span class="mt-1 block"><i data-lucide="mail" class="inline h-3 w-3"></i> sman1waled@yahoo.co.id</span>
+                      <!-- TODO: ganti email placeholder ke email resmi sekolah / @belajar.id -->
+            <span class="mt-3 flex flex-wrap gap-3 text-xs font-semibold text-white/80">
+              <a href="https://instagram.com/sman1waled" target="_blank" rel="noopener" class="hover:text-gold transition">Instagram</a>
+              <a href="https://youtube.com/@sman1waled" target="_blank" rel="noopener" class="hover:text-gold transition">YouTube</a>
+              <a href="https://wa.me/6281234567890" target="_blank" rel="noopener" class="hover:text-gold transition">WhatsApp Humas</a>
+            </span>
           </address>
         </div>
       </div>
@@ -378,8 +435,8 @@
       <div class="pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-white/50">
         <p>© 2026 SMA Negeri 1 Waled. Semua hak dilindungi.</p>
         <div class="flex items-center gap-4">
-          <a href="#" class="hover:text-gold transition">Kebijakan Privasi</a>
-          <a href="#" class="hover:text-gold transition">Syarat & Ketentuan</a>
+          <a href="./kebijakan.html#privasi" class="hover:text-gold transition">Kebijakan Privasi</a>
+          <a href="./kebijakan.html#ketentuan" class="hover:text-gold transition">Syarat & Ketentuan</a>
         </div>
       </div>
     </div>
@@ -391,26 +448,23 @@
     // Edit agenda kalender di sini sesuai jadwal sekolah
     const agendaKalender = [
       // Ujian / Asesmen
-      { tanggal: '27 Jul 2026', bulan: 'Juli', kategori: 'uji', label: 'Ulangan Harian', detail: 'Mata pelajaran: Matematika, IPA, Bahasa Indonesia' },
-      { tanggal: '15 Sep 2026', bulan: 'September', kategori: 'uji', label: 'Asesmen Tengah Semester', detail: 'Jadwal: 15–19 September 2026' },
-      { tanggal: '7 Nov 2026', bulan: 'November', kategori: 'uji', label: 'Ulangan Akhir Semester 1', detail: 'Jadwal: 7–11 November 2026' },
+      { tanggal: 'Des 2026', bulan: 'Desember', kategori: 'uji', label: 'PSAS Ganjil', detail: 'Penilaian Sumatif Akhir Semester Ganjil, Desember 2026' },
+      { tanggal: '18 Des 2026', bulan: 'Desember', kategori: 'uji', label: 'Pembagian Rapor', detail: '18–19 Desember 2026' },
+      { tanggal: 'Mar 2027', bulan: 'Maret', kategori: 'uji', label: 'ASTS Genap', detail: 'Asesmen Sumatif Tengah Semester Genap, Maret 2027' },
       // Libur
-      { tanggal: '17 Agu 2026', bulan: 'Agustus', kategori: 'libur', label: 'Libur HUT RI', detail: 'Kegiatan: Upacara bendera 17 Agustus' },
-      { tanggal: '26 Des 2026', bulan: 'Desember', kategori: 'libur', label: 'Libur Akhir Semester 1', detail: 'Tanggal: 26 Desember 2026 – 4 Januari 2027' },
+      { tanggal: '26 Des 2026', bulan: 'Desember', kategori: 'libur', label: 'Libur Akhir Semester Ganjil', detail: '26 Desember 2026 – 10 Januari 2027' },
       // Kegiatan Kesiswaan
-      { tanggal: '12 Jul 2026', bulan: 'Juli', kategori: 'kegiatan', label: 'Masa Orientasi Peserta Didik Baru', detail: 'MOPD untuk siswa kelas X' },
-      { tanggal: '5 Sep 2026', bulan: 'September', kategori: 'kegiatan', label: 'Gebyar Kemerdekaan 17-an', detail: 'Lomba & peragaan baris-berbaris' },
-      { tanggal: '20 Okt 2026', bulan: 'Oktober', kategori: 'kegiatan', label: 'Seminar Pendidikan Karakter', detail: 'Bertema "Menanamkan Nilai Pancasila di Era Digital"' },
-      { tanggal: '10 Nov 2026', bulan: 'November', kategori: 'kegiatan', label: 'Festival Sains & Matematika', detail: 'Olimpiade internal + workshop' },
+      { tanggal: '11 Jan 2027', bulan: 'Januari', kategori: 'kegiatan', label: 'Awal Semester Genap', detail: 'TA 2026/2027 dimulai 11 Januari 2027' },
+      { tanggal: 'Jul 2027', bulan: 'Juli', kategori: 'kegiatan', label: 'MPLS Murid Baru', detail: 'Masa Pengenalan Lingkungan Sekolah, TA 2027/2028' },
     ];
 
     // ===================== DATA UNDuhAN =====================
     // Edit nama dokumen dan link unduhan di sini
     const dokumenUnduhan = [
-      { nama: 'Brosur PPDB 2026', jenis: 'PDF', ukuran: '1.2 MB', icon: 'file-text', link: '#' },
-      { nama: 'Kalender Akademik 2026/2027', jenis: 'PDF', ukuran: '850 KB', icon: 'calendar', link: '#' },
-      { nama: 'Tata Tertib Siswa', jenis: 'PDF', ukuran: '2.1 MB', icon: 'book-open', link: '#' },
-      { nama: 'Form Surat Izin / Cuti', jenis: 'DOCX', ukuran: '45 KB', icon: 'file-edit', link: '#' },
+      { nama: 'Brosur SPMB 2027/2028', jenis: 'PDF', ukuran: '1.2 MB', icon: 'file-text', link: './index.html#spmb' },
+      { nama: 'Kalender Akademik 2026/2027', jenis: 'PDF', ukuran: '850 KB', icon: 'calendar', link: '#kalender' },
+      { nama: 'Tata Tertib Siswa', jenis: 'PDF', ukuran: '2.1 MB', icon: 'book-open', link: '#ketentuan' },
+      { nama: 'Form Surat Izin / Cuti', jenis: 'DOCX', ukuran: '45 KB', icon: 'file-edit', link: '#aspirasi' },
     ];
 
     // ===================== KALENDER =====================
@@ -518,10 +572,30 @@
       document.getElementById('panel-' + tab).classList.remove('hidden');
     });
 
+    // Open a specific tab on page load (supports #portal / #aspirasi anchors)
+    function openTab(tab) {
+      const btn = tabs.querySelector('[data-tab="' + tab + '"]');
+      if (!btn) return;
+      tabs.querySelectorAll('.acc-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('.layanan-panel').forEach(p => p.classList.add('hidden'));
+      const panel = document.getElementById('panel-' + tab);
+      if (panel) panel.classList.remove('hidden');
+    }
+    window.addEventListener('load', () => {
+      const h = location.hash.replace('#','');
+      if (['portal','aspirasi','unduhan','kalender'].includes(h)) openTab(h);
+    });
+
     // ===================== MOBILE MENU =====================
     const menuBtn = document.getElementById('menuBtn');
     const mobileMenu = document.getElementById('mobileMenu');
-    if (menuBtn) menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    if (menuBtn) menuBtn.addEventListener('click', () => {
+      const show = !mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden');
+      mobileMenu.toggleAttribute('hidden', show);
+      mobileMenu.setAttribute('aria-hidden', show ? 'true' : 'false');
+    });
     if (mobileMenu) mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.add('hidden')));
 
     // Mobile portal toggle
@@ -553,13 +627,5 @@
     // ===================== INIT =====================
     if (typeof lucide !== 'undefined') lucide.createIcons();
   </script>
-
-    // Mobile menu toggle
-    const menuBtn = document.getElementById('menuBtn');
-    const mobileMenu = document.getElementById('mobileMenu');
-    if (menuBtn) menuBtn.addEventListener('click', () => {
-      mobileMenu.classList.toggle('hidden');
-    });
-    if (mobileMenu) mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.add('hidden')));
 </body>
 </html>
