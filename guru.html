@@ -9,12 +9,37 @@
   <!-- Google Fonts: Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700;900&family=Source+Sans+3:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
 
   <!-- Tailwind CSS (CDN) -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            oxford: {
+              900: '#002147',
+              800: '#0B2D5B',
+              700: '#1A4C8C',
+              gold: '#C5A059',
+              goldlight: '#D4B776',
+              stone: '#F3F1EC',
+              bord: '#E2E0D8',
+              ink: '#1A1A1A',
+            }
+          },
+          fontFamily: {
+            serif: ['Merriweather', 'Georgia', 'serif'],
+            sans: ['Source Sans 3', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+          },
+          borderRadius: {
+            oxford: '0px',
+          }
+        }
+      }
+    };
+    // Original tailwind config preserved above
       darkMode: 'class',
       theme: {
         extend: {
@@ -53,75 +78,118 @@
     .dark .text-navy\/60 { color: #cbd5e1; }
     .dark .text-navy\/55 { color: #94a3b8; }
     .dark .text-navy\/50 { color: #94a3b8; }
+
+    html { font-family: 'Source Sans 3', sans-serif; }
+    body { font-family: 'Source Sans 3', sans-serif; background: #FFFFFF; color: #1A1A1A; }
+    h1, h2, h3, h4, h5, h6 { font-family: 'Merriweather', serif; }
+    .ox-card {
+      background: #FFFFFF;
+      border: 1px solid #E2E0D8;
+      border-radius: 0px;
+      transition: all 0.2s ease;
+    }
+    .ox-card:hover {
+      border-color: #C5A059;
+      box-shadow: 0 4px 12px rgba(0, 33, 71, 0.08);
+    }
+    .ox-card img {
+      transition: transform 0.3s ease;
+    }
+    .ox-card:hover img {
+      transform: scale(1.03);
+    }
+    .ox-tag {
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #C5A059;
+    }
+    .ox-divider {
+      height: 1px;
+      background: #E2E0D8;
+    }
 </style>
 </head>
 
 <body class="bg-white dark:bg-slate-950 text-navy dark:text-slate-100 antialiased">
 
   <!-- ===================== NAVBAR ===================== -->
-  <header class="sticky top-0 z-50 bg-navy/95  border-b border-white/10">
-    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex items-center justify-between h-16 md:h-20">
-        <!-- Logo -->
-        <a href="./index.html" class="flex items-center gap-2.5">
-          <img src="./assets/logo_sman1waled.png"
-               alt="Logo SMA Negeri 1 Waled"
-               class="h-11 w-11 rounded-full bg-white p-0.5 object-contain ring-2 ring-gold/60" />
-          <span class="leading-tight">
-            <span class="block text-base md:text-lg font-extrabold text-white tracking-tight">SMA Negeri 1 <span class="text-gold">Waled</span></span>
-            <span class="block text-[10px] md:text-[11px] font-medium tracking-widest text-slate-400 uppercase">Kabupaten Cirebon</span>
-          </span>
-        </a>
-
-        <!-- Desktop menu -->
-        <div class="hidden lg:flex items-center gap-4">
-          <a href="./index.html" class="text-sm font-medium text-slate-300 hover:text-gold transition whitespace-nowrap">Beranda</a>
-          <a href="./guru.html" class="text-sm font-bold text-gold transition whitespace-nowrap">Guru &amp; Staf</a>
-          <a href="./berita.html" class="text-sm font-medium text-slate-300 hover:text-gold transition whitespace-nowrap">Berita &amp; Prestasi</a>
-          <a href="./organisasi.html" class="text-sm font-medium text-slate-300 hover:text-gold transition whitespace-nowrap">OSIS &amp; MPK</a>
-          <a href="./layanan.html" class="text-sm font-medium text-slate-300 hover:text-gold transition whitespace-nowrap">Layanan</a>
-          <a href="./index.html#kurikulum" class="text-sm font-medium text-slate-300 hover:text-gold transition whitespace-nowrap">Kurikulum</a>
-          <a href="./index.html#ekskul" class="text-sm font-medium text-slate-300 hover:text-gold transition whitespace-nowrap">Ekstrakurikuler</a>
-          <a href="./index.html#kontak" class="text-sm font-medium text-slate-300 hover:text-gold transition whitespace-nowrap">Kontak</a>
-          <button id="themeToggle" class="text-slate-300 hover:text-gold transition p-1.5 rounded-lg hover:bg-white/10" aria-label="Ganti tema">
-            <i data-lucide="moon" class="h-5 w-5 theme-icon-light"></i>
-            <i data-lucide="sun" class="h-5 w-5 theme-icon-dark hidden"></i>
-          </button>
-          <a href="./index.html#daftar" id="daftarBtnDesktop" class="inline-flex items-center gap-2 rounded-full bg-gold px-5 py-2.5 text-sm font-bold text-navy shadow-lg shadow-gold/30 hover:bg-gold-light transition">
-            <i data-lucide="user-plus" class="h-4 w-4"></i>
-            Daftar PPDB
-          </a>
+    <!-- ===================== TOP BAR (#002147) ===================== -->
+  <div class="bg-oxford-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-14">
+        <!-- Left: Logo + School Name -->
+        <div class="flex items-center gap-3">
+          <img src="./assets/logo_sman1waled.png" alt="Logo SMA Negeri 1 Waled" class="h-10 w-10 rounded-full bg-white p-0.5 object-contain ring-1 ring-white/30" />
+          <div>
+            <span class="block text-sm font-bold tracking-wide">SMA NEGERI 1 WALED</span>
+            <span class="block text-xs text-white/60">Kabupaten Cirebon • Jawa Barat</span>
+          </div>
         </div>
 
-        <!-- Mobile toggle -->
-        <button id="menuBtn" class="lg:hidden text-white p-2 rounded-lg hover:bg-white/10 transition" aria-label="Buka menu">
+        <!-- Right: Quick Links + Search -->
+        <div class="hidden md:flex items-center gap-6">
+          <div class="flex items-center gap-4 text-sm">
+            <a href="./index.html#daftar" class="text-white/80 hover:text-gold transition">PPDB</a>
+            <a href="./berita.html" class="text-white/80 hover:text-gold transition">Berita</a>
+            <div class="relative group">
+              <button class="text-white/80 hover:text-gold transition flex items-center gap-1">
+                Portal Digital <i data-lucide="chevron-down" class="h-3 w-3"></i>
+              </button>
+              <div class="absolute right-0 top-full pt-2 hidden group-hover:block group-focus-within:block">
+                <div class="min-w-[160px] rounded-none bg-oxford-800 border border-white/10 py-1">
+                  <a href="#" class="block px-4 py-2 text-sm text-white/80 hover:bg-white/10 hover:text-gold transition">E-Library</a>
+                  <a href="#" class="block px-4 py-2 text-sm text-white/80 hover:bg-white/10 hover:text-gold transition">E-Absen</a>
+                  <a href="#" class="block px-4 py-2 text-sm text-white/80 hover:bg-white/10 hover:text-gold transition">E-Rapor</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Quick Search -->
+          <div class="relative">
+            <input type="text" placeholder="Cari halaman/program..." class="bg-white/10 border border-white/20 rounded-none px-3 py-1.5 text-sm text-white placeholder-white/50 focus:outline-none focus:border-gold w-48" />
+            <i data-lucide="search" class="h-4 w-4 text-white/40 absolute right-2 top-1/2 -translate-y-1/2"></i>
+          </div>
+        </div>
+
+        <!-- Mobile menu button -->
+        <button id="menuBtn" class="md:hidden text-white p-2" aria-label="Buka menu">
           <i data-lucide="menu" class="h-6 w-6"></i>
         </button>
       </div>
+    </div>
+  </div>
 
-      <!-- Mobile menu -->
-      <div id="mobileMenu" class="hidden lg:hidden pb-4">
-        <div class="flex flex-col gap-2">
-          <a href="./index.html" class="px-3 py-2 text-sm font-medium text-slate-300 hover:text-gold rounded-lg hover:bg-white/10">Beranda</a>
-          <a href="./guru.html" class="px-3 py-2 text-sm font-bold text-gold rounded-lg bg-gold/10">Guru &amp; Staf</a>
-          <a href="./berita.html" class="px-3 py-2 text-sm font-medium text-slate-300 hover:text-gold rounded-lg hover:bg-white/10">Berita &amp; Prestasi</a>
-          <a href="./organisasi.html" class="px-3 py-2 text-sm font-medium text-slate-300 hover:text-gold rounded-lg hover:bg-white/10">OSIS &amp; MPK</a>
-          <a href="./layanan.html" class="px-3 py-2 text-sm font-medium text-slate-300 hover:text-gold rounded-lg hover:bg-white/10">Layanan</a>
-          <a href="./index.html#kurikulum" class="px-3 py-2 text-sm font-medium text-slate-300 hover:text-gold rounded-lg hover:bg-white/10">Kurikulum</a>
-          <a href="./index.html#ekskul" class="px-3 py-2 text-sm font-medium text-slate-300 hover:text-gold rounded-lg hover:bg-white/10">Ekstrakurikuler</a>
-          <a href="./index.html#kontak" class="px-3 py-2 text-sm font-medium text-slate-300 hover:text-gold rounded-lg hover:bg-white/10">Kontak</a>
-          <button id="themeToggleMobile" class="flex items-center gap-2 px-3 py-2 text-sm font-medium text-slate-300 hover:text-gold rounded-lg hover:bg-white/10">
-            <i data-lucide="moon" class="h-4 w-4 theme-icon-light"></i>
-            <i data-lucide="sun" class="h-4 w-4 theme-icon-dark hidden"></i>
-            Ganti Tema
-          </button>
-          <a href="./index.html#daftar" id="daftarBtnMobile" class="mt-2 inline-flex items-center justify-center gap-2 rounded-full bg-gold px-5 py-3 text-sm font-bold text-navy shadow-lg shadow-gold/30">
-            <i data-lucide="user-plus" class="h-4 w-4"></i> Daftar PPDB
-          </a>
+  <!-- ===================== MAIN NAV (#0B2D5B) ===================== -->
+  <header class="sticky top-0 z-50 bg-oxford-800 border-b border-white/10">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-12">
+        <div class="flex items-center gap-1 overflow-x-auto whitespace-nowrap">
+          <a href="./index.html#beranda" class="px-4 py-2 text-sm font-medium text-white/90 hover:text-gold transition whitespace-nowrap">Beranda</a>
+          <a href="./guru.html" class="px-4 py-2 text-sm font-medium text-white/90 hover:text-gold transition whitespace-nowrap">Guru & Staf</a>
+          <a href="./organisasi.html" class="px-4 py-2 text-sm font-medium text-white/90 hover:text-gold transition whitespace-nowrap">OSIS & MPK</a>
+          <a href="./berita.html" class="px-4 py-2 text-sm font-medium text-white/90 hover:text-gold transition whitespace-nowrap">Berita & Prestasi</a>
+          <a href="./index.html#ekskul" class="px-4 py-2 text-sm font-medium text-white/90 hover:text-gold transition whitespace-nowrap">Ekstrakurikuler</a>
+          <a href="./layanan.html" class="px-4 py-2 text-sm font-medium text-white/90 hover:text-gold transition whitespace-nowrap">Layanan</a>
+          <a href="./index.html#daftar" class="px-4 py-2 text-sm font-bold text-oxford-900 bg-gold rounded-none whitespace-nowrap">Daftar PPDB</a>
         </div>
       </div>
     </nav>
   </header>
+
+  <!-- Mobile menu (hidden on desktop) -->
+  <div id="mobileMenu" class="hidden md:hidden bg-oxford-800 border-b border-white/10">
+    <div class="px-4 py-3 space-y-2">
+      <a href="./index.html#beranda" class="block px-3 py-2 text-sm text-white/90 rounded-none">Beranda</a>
+      <a href="./guru.html" class="block px-3 py-2 text-sm text-white/90 rounded-none">Guru & Staf</a>
+      <a href="./organisasi.html" class="block px-3 py-2 text-sm text-white/90 rounded-none">OSIS & MPK</a>
+      <a href="./berita.html" class="block px-3 py-2 text-sm text-white/90 rounded-none">Berita & Prestasi</a>
+      <a href="./index.html#ekskul" class="block px-3 py-2 text-sm text-white/90 rounded-none">Ekstrakurikuler</a>
+      <a href="./layanan.html" class="block px-3 py-2 text-sm text-white/90 rounded-none">Layanan</a>
+      <a href="./index.html#daftar" class="block px-3 py-2 text-sm font-bold text-oxford-900 bg-gold rounded-none">Daftar PPDB</a>
+    </div>
+  </div>
 
   <!-- ===================== PAGE HERO ===================== -->
   <section class="relative bg-navy text-white overflow-hidden">
@@ -187,54 +255,65 @@
   </section>
 
   <!-- ===================== FOOTER ===================== -->
-  <footer class="bg-navy text-white mt-8">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+    <!-- ===================== FOOTER OXFORD (#002147) ===================== -->
+  <footer id="kontak" class="bg-oxford-900 text-white pt-16 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-4 gap-10 pb-10 border-b border-white/10">
+        <!-- Col 1: Tentang Sekolah -->
         <div>
-          <div class="flex items-center gap-3">
-            <img src="./assets/logo_sman1waled.png" alt="Logo"
-                 class="h-14 w-14 rounded-full bg-white/10 p-1 object-contain" />
-            <div>
-              <span class="text-lg font-extrabold">SMA Negeri 1 Waled</span>
-            </div>
-          </div>
-          <p class="mt-4 text-sm text-slate-400 leading-relaxed">
-            "Zamrud di Ujung Perbatasan Jawa Barat &amp; Jawa Tengah". Berdiri sejak 2003, terakreditasi A, motto SIAP: Santun, Inovatif, Agamis, Prestasi.
-          </p>
-        </div>
-        <div>
-          <h4 class="font-bold text-white">Navigasi</h4>
-          <ul class="mt-4 space-y-2 text-sm text-slate-400">
-            <li><a href="./index.html#beranda" class="hover:text-gold transition">Beranda</a></li>
-            <li><a href="./guru.html" class="hover:text-gold transition">Guru &amp; Staf</a></li>
-            <li><a href="./berita.html" class="hover:text-gold transition">Berita &amp; Prestasi</a></li>
-            <li><a href="./organisasi.html" class="hover:text-gold transition">OSIS &amp; MPK</a></li>
-            <li><a href="./layanan.html" class="hover:text-gold transition">Layanan</a></li>
+          <h4 class="text-sm font-bold text-gold uppercase tracking-wider">Tentang Sekolah</h4>
+          <ul class="mt-4 space-y-2 text-sm text-white/70">
+            <li><a href="#" class="hover:text-gold transition">Sambutan Kepala Sekolah</a></li>
+            <li><a href="#" class="hover:text-gold transition">Visi Misi SIAP</a></li>
             <li><a href="./index.html#kurikulum" class="hover:text-gold transition">Kurikulum</a></li>
-            <li><a href="./index.html#ekskul" class="hover:text-gold transition">Ekstrakurikuler</a></li>
-            <li><a href="./index.html#daftar" class="hover:text-gold transition">Daftar PPDB</a></li>
+            <li><a href="./index.html#fasilitas" class="hover:text-gold transition">Fasilitas</a></li>
           </ul>
         </div>
+
+        <!-- Col 2: Informasi Untuk -->
         <div>
-          <h4 class="font-bold text-white">Hubungi Kami</h4>
-          <ul class="mt-4 space-y-3 text-sm text-slate-400">
-            <li class="flex items-start gap-2"><i data-lucide="map-pin" class="h-4 w-4 mt-0.5 text-gold"></i> Jl. Raya Dewi Sartika No. 03, Waled Kota, Kec. Waled, Kab. Cirebon, Jawa Barat 45187</li>
-            <li class="flex items-center gap-2"><i data-lucide="phone" class="h-4 w-4 text-gold"></i> (0231) 8303284</li>
-            <li class="flex items-center gap-2"><i data-lucide="mail" class="h-4 w-4 text-gold"></i> sman1waled@yahoo.co.id</li>
+          <h4 class="text-sm font-bold text-gold uppercase tracking-wider">Informasi Untuk</h4>
+          <ul class="mt-4 space-y-2 text-sm text-white/70">
+            <li><a href="./index.html#daftar" class="hover:text-gold transition">Calon Siswa PPDB</a></li>
+            <li><a href="./layanan.html" class="hover:text-gold transition">Siswa Aktif</a></li>
+            <li><a href="#" class="hover:text-gold transition">Orang Tua/Wali</a></li>
+            <li><a href="./guru.html" class="hover:text-gold transition">Guru & Staf</a></li>
+            <li><a href="./index.html#alumni" class="hover:text-gold transition">Alumni</a></li>
           </ul>
         </div>
+
+        <!-- Col 3: Tautan Cepat -->
         <div>
-          <h4 class="font-bold text-white">Ikuti Kami</h4>
-          <div class="mt-4 flex gap-3">
-            <a href="https://www.instagram.com/officialsman1waled/" target="_blank" class="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 hover:bg-gold hover:text-navy transition"><i data-lucide="instagram" class="h-5 w-5"></i></a>
-            <a href="https://www.youtube.com/channel/UC-6r5CqHth3pQt5_NLL5dRg" target="_blank" class="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 hover:bg-gold hover:text-navy transition"><i data-lucide="youtube" class="h-5 w-5"></i></a>
-            <a href="https://smanegeri1waled.sch.id/" target="_blank" class="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 hover:bg-gold hover:text-navy transition"><i data-lucide="globe" class="h-5 w-5"></i></a>
-          </div>
+          <h4 class="text-sm font-bold text-gold uppercase tracking-wider">Tautan Cepat</h4>
+          <ul class="mt-4 space-y-2 text-sm text-white/70">
+            <li><a href="#" class="hover:text-gold transition">E-Library</a></li>
+            <li><a href="#" class="hover:text-gold transition">E-Absen</a></li>
+            <li><a href="#" class="hover:text-gold transition">E-Rapor</a></li>
+            <li><a href="./layanan.html" class="hover:text-gold transition">Kalender Akademik</a></li>
+            <li><a href="#" class="hover:text-gold transition">Kotak Aspirasi</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Kontak -->
+        <div>
+          <h4 class="text-sm font-bold text-gold uppercase tracking-wider">Kontak & Alamat</h4>
+          <address class="mt-4 not-italic text-sm text-white/70 leading-relaxed">
+            Jl. Raya Dewi Sartika No. 03, Waled Kota,<br/>
+            Kec. Waled, Kab. Cirebon,<br/>
+            Jawa Barat 45187<br/>
+            <span class="mt-2 block"><i data-lucide="phone" class="inline h-3 w-3"></i> (0231) 8303284</span>
+            <span class="mt-1 block"><i data-lucide="mail" class="inline h-3 w-3"></i> sman1waled@yahoo.co.id</span>
+          </address>
         </div>
       </div>
-      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-slate-500">
-        <p>&copy; 2026 SMA Negeri 1 Waled. Hak cipta dilindungi.</p>
-        <a href="https://smanegeri1waled.sch.id/" class="hover:text-gold transition">Website Resmi</a>
+
+      <!-- Bottom bar -->
+      <div class="pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-white/50">
+        <p>© 2026 SMA Negeri 1 Waled. Semua hak dilindungi.</p>
+        <div class="flex items-center gap-4">
+          <a href="#" class="hover:text-gold transition">Kebijakan Privasi</a>
+          <a href="#" class="hover:text-gold transition">Syarat & Ketentuan</a>
+        </div>
       </div>
     </div>
   </footer>
@@ -411,5 +490,13 @@
     renderGrid('semua', '');
     if (typeof lucide !== 'undefined') lucide.createIcons();
   </script>
+
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (menuBtn) menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    if (mobileMenu) mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.add('hidden')));
 </body>
 </html>
