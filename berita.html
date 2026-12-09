@@ -9,7 +9,7 @@
   <meta property="og:title" content="Berita — SMA Negeri 1 Waled" />
   <meta property="og:description" content="Berita terkini dan prestasi siswa SMA Negeri 1 Waled, Kabupaten Cirebon. Informasi akademik, kegiatan, dan capaian sekolah." />
   <meta property="og:image" content="https://asrofulfazzry.github.io/web-sman1waled/assets/logo_sman1waled.png" />
-  <meta property="og:url" content="https://asrofulfazzry.github.io/web-sman1waled/berita.html/" />
+  <meta property="og:url" content="https://asrofulfazzry.github.io/web-sman1waled/berita.html"
   <meta property="og:type" content="website" />
 
   <!-- Google Fonts: Source Sans 3 -->
@@ -45,7 +45,6 @@
         }
       }
     };
-    /
   </script>
 
   <!-- Lucide Icons -->
@@ -216,7 +215,82 @@
 
     <!-- Grid -->
     <div id="beritaGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-4">
-      <!-- Cards rendered by JS -->
+      <!-- 5 artikel statis — JS hanya filter show/hide -->
+      <article data-cat="pengumuman" class="ox-card overflow-hidden group" style="display:block">
+          <div class="relative overflow-hidden aspect-video">
+            <img src="./assets/berita/berita_1.jpg" alt="Jadwal SPMB 2026 Jawa Barat" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition duration-500" />
+            <span class="absolute top-4 left-4 inline-block px-3 py-1 text-xs font-bold text-white bg-red-600">Pengumuman</span>
+          </div>
+          <div class="p-5">
+            <p class="text-xs text-slate-400">04 Des 2026</p>
+            <h3 class="mt-2 text-lg font-bold text-oxford-900 dark:text-white leading-tight line-clamp-2">Jadwal SPMB 2026 Jawa Barat</h3>
+            <p class="mt-2 text-sm text-slate-500 line-clamp-3">Pengumuman resmi jadwal Sistem Penerimaan Murid Baru (SPMB) 2026 untuk Provinsi Jawa Barat. Calon peserta didik baru SMA Negeri 1 Waled dapat memperhatikan timeline pendaftaran, verifikasi data, dan pengumuman hasil seleksi.</p>
+            <p class="mt-3 text-xs text-slate-400 italic">Tim Jurnalistik BinaCerdika (Ekskul Jurnalistik SMAN 1 Waled)</p>
+            <button data-berita-btn="1" class="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-gold-dark hover:gap-2.5 transition-all">
+              Baca Selengkapnya <i data-lucide="arrow-right" class="h-4 w-4"></i>
+            </button>
+          </div>
+        </article>
+      <article data-cat="kegiatan" class="ox-card overflow-hidden group" style="display:block">
+          <div class="relative overflow-hidden aspect-video">
+            <img src="./assets/berita/berita_2.jpeg" alt="Profil SMA Negeri 1 Waled" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition duration-500" />
+            <span class="absolute top-4 left-4 inline-block px-3 py-1 text-xs font-bold text-white bg-blue-600">Kegiatan Sekolah</span>
+          </div>
+          <div class="p-5">
+            <p class="text-xs text-slate-400">25 Nov 2026</p>
+            <h3 class="mt-2 text-lg font-bold text-oxford-900 dark:text-white leading-tight line-clamp-2">Profil SMA Negeri 1 Waled</h3>
+            <p class="mt-2 text-sm text-slate-500 line-clamp-3">Profil lengkap SMA Negeri 1 Waled: sejarah berdiri sejak 2003, visi misi, struktur organisasi, dan pencapaian akreditasi A. Sekolah dengan motto SIAP — Santun, Inovatif, Agamis, Prestasi.</p>
+            <p class="mt-3 text-xs text-slate-400 italic">Tim Jurnalistik BinaCerdika (Ekskul Jurnalistik SMAN 1 Waled)</p>
+            <button data-berita-btn="2" class="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-gold-dark hover:gap-2.5 transition-all">
+              Baca Selengkapnya <i data-lucide="arrow-right" class="h-4 w-4"></i>
+            </button>
+          </div>
+        </article>
+      <article data-cat="pengumuman" class="ox-card overflow-hidden group" style="display:block">
+          <div class="relative overflow-hidden aspect-video">
+            <img src="./assets/berita/berita_3.jpeg" alt="SPMB 2025 Tanpa Suap" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition duration-500" />
+            <span class="absolute top-4 left-4 inline-block px-3 py-1 text-xs font-bold text-white bg-red-600">Pengumuman</span>
+          </div>
+          <div class="p-5">
+            <p class="text-xs text-slate-400">10 Nov 2026</p>
+            <h3 class="mt-2 text-lg font-bold text-oxford-900 dark:text-white leading-tight line-clamp-2">SPMB 2025 Tanpa Suap</h3>
+            <p class="mt-2 text-sm text-slate-500 line-clamp-3">SMA Negeri 1 Waled berkomitmen penuh terhadap transparansi dalam proses seleksi peserta didik baru. Seluruh mekanisme SPMB dilakukan tanpa perantara dan tanpa biaya di luar ketentuan resmi.</p>
+            <p class="mt-3 text-xs text-slate-400 italic">Tim Jurnalistik BinaCerdika (Ekskul Jurnalistik SMAN 1 Waled)</p>
+            <button data-berita-btn="3" class="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-gold-dark hover:gap-2.5 transition-all">
+              Baca Selengkapnya <i data-lucide="arrow-right" class="h-4 w-4"></i>
+            </button>
+          </div>
+        </article>
+      <article data-cat="kegiatan" class="ox-card overflow-hidden group" style="display:block">
+          <div class="relative overflow-hidden aspect-video">
+            <img src="./assets/berita/berita_4.jpeg" alt="Wilujeng Tepang Taun Kang Dedi Mulyadi" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition duration-500" />
+            <span class="absolute top-4 left-4 inline-block px-3 py-1 text-xs font-bold text-white bg-blue-600">Kegiatan Sekolah</span>
+          </div>
+          <div class="p-5">
+            <p class="text-xs text-slate-400">28 Okt 2026</p>
+            <h3 class="mt-2 text-lg font-bold text-oxford-900 dark:text-white leading-tight line-clamp-2">Wilujeng Tepang Taun Kang Dedi Mulyadi</h3>
+            <p class="mt-2 text-sm text-slate-500 line-clamp-3">SMA Negeri 1 Waled mengucapkan selamat ulang tahun kepada Kang Dedi Mulyadi, Gubernur Jawa Barat. Wujud penghormatan terhadap figur pemimpin yang telah banyak berkontribusi untuk pendidikan Jawa Barat.</p>
+            <p class="mt-3 text-xs text-slate-400 italic">Tim Jurnalistik BinaCerdika (Ekskul Jurnalistik SMAN 1 Waled)</p>
+            <button data-berita-btn="4" class="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-gold-dark hover:gap-2.5 transition-all">
+              Baca Selengkapnya <i data-lucide="arrow-right" class="h-4 w-4"></i>
+            </button>
+          </div>
+        </article>
+      <article data-cat="kegiatan" class="ox-card overflow-hidden group" style="display:block">
+          <div class="relative overflow-hidden aspect-video">
+            <img src="./assets/berita/berita_5.png" alt="Selamat Hari Kartini" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition duration-500" />
+            <span class="absolute top-4 left-4 inline-block px-3 py-1 text-xs font-bold text-white bg-blue-600">Kegiatan Sekolah</span>
+          </div>
+          <div class="p-5">
+            <p class="text-xs text-slate-400">17 Agu 2026</p>
+            <h3 class="mt-2 text-lg font-bold text-oxford-900 dark:text-white leading-tight line-clamp-2">Selamat Hari Kartini</h3>
+            <p class="mt-2 text-sm text-slate-500 line-clamp-3">Momen peringatan Hari Kartini di SMA Negeri 1 Waled. Para siswi mengenakan busana tradisional Nusantara sebagai bentuk penghormatan terhadap perjuangan RA Kartini.</p>
+            <p class="mt-3 text-xs text-slate-400 italic">Tim Jurnalistik BinaCerdika (Ekskul Jurnalistik SMAN 1 Waled)</p>
+            <button data-berita-btn="5" class="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-gold-dark hover:gap-2.5 transition-all">
+              Baca Selengkapnya <i data-lucide="arrow-right" class="h-4 w-4"></i>
+            </button>
+          </div>
+        </article>
     </div>
 
     <!-- Empty state -->
@@ -240,6 +314,7 @@
         <h2 id="beritaModalTitle" class="text-2xl font-extrabold text-oxford-900 dark:text-white"></h2>
         <p id="beritaModalDate" class="mt-1 text-sm text-slate-500 text-slate-500"></p>
         <div id="beritaModalContent" class="mt-5 space-y-3 text-sm leading-relaxed text-oxford-900/80 dark:text-slate-300"></div>
+        <p id="beritaModalByline" class="mt-4 text-xs italic text-slate-400 dark:text-slate-500"></p>
         <button id="beritaTutupBtn" data-close-modal="berita" class="mt-6 w-full  border border-slate-200 border-slate-200 px-6 py-3 text-sm font-semibold text-oxford-900 dark:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition">
           Tutup
         </button>
@@ -258,7 +333,7 @@
           <ul class="mt-4 space-y-2 text-sm text-white/70">
             <li><a href="./index.html#profil" class="hover:text-gold transition">Sambutan Kepala Sekolah</a></li>
             <li><a href="./index.html#profil" class="hover:text-gold transition">Visi Misi SIAP</a></li>
-            <li><a href="./index.html#kurikulum" class="hover:text-gold transition">Kurikulum</a></li>
+            <li><a href="./index.html#fasilitas" class="hover:text-gold transition">Kurikulum</a></li>
             <li><a href="./index.html#fasilitas" class="hover:text-gold transition">Fasilitas</a></li>
           </ul>
         </div>
@@ -398,29 +473,16 @@ id: 4, cat: 'kegiatan', catLabel: 'Kegiatan Sekolah',
     const empty = document.getElementById('beritaEmpty');
     const count = document.getElementById('beritaCount');
 
-    function renderGrid(filter) {
-      let items = filter === 'semua' ? beritaData : beritaData.filter(b => b.cat === filter);
-      grid.innerHTML = items.map(b => `
-        <article class="group rounded-3xl overflow-hidden border border-slate-200 border-slate-200 bg-white bg-white shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300">
-          <div class="relative overflow-hidden aspect-video">
-            <img src="${b.img}" alt="${b.title}" loading="lazy"
-                 class="h-full w-full object-cover group-hover:scale-105 transition duration-500" />
-            <span class="absolute top-4 left-4 inline-flex  px-3 py-1 text-xs font-bold text-white ${catColors[b.cat] || 'bg-slate-600'}">
-              ${b.catLabel}
-            </span>
-          </div>
-          <div class="p-5">
-            <p class="text-xs text-slate-400 dark:text-slate-500">${b.date}</p>
-            <h3 class="mt-2 text-lg font-bold text-oxford-900 dark:text-white leading-tight line-clamp-2">${b.title}</h3>
-            <p class="mt-2 text-sm text-slate-500 text-slate-500 line-clamp-3">${b.content}</p>
-            <button data-berita-btn="${b.id}" class="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-gold-dark hover:gap-2.5 transition-all">
-              Baca Selengkapnya <i data-lucide="arrow-right" class="h-4 w-4"></i>
-            </button>
-          </div>
-        </article>
-      `).join('');
-      empty.classList.toggle('hidden', items.length > 0);
-      count.textContent = `Menampilkan ${items.length} dari ${beritaData.length} berita`;
+    function filterBerita(filter = 'semua') {
+      const cards = document.querySelectorAll('#beritaGrid article[data-cat]');
+      let visible = 0;
+      cards.forEach(card => {
+        const show = filter === 'semua' || card.dataset.cat === filter;
+        card.style.display = show ? '' : 'none';
+        if (show) visible++;
+      });
+      empty.classList.toggle('hidden', visible > 0);
+      count.textContent = `Menampilkan ${visible} dari ${cards.length} berita`;
       if (typeof lucide !== 'undefined') lucide.createIcons();
     }
 
@@ -433,7 +495,7 @@ id: 4, cat: 'kegiatan', catLabel: 'Kegiatan Sekolah',
       activeFilter = btn.dataset.filter;
       filterBar.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
-      renderGrid(activeFilter);
+      filterBerita(activeFilter);
     });
 
     // filter-btn styles
@@ -507,7 +569,7 @@ id: 4, cat: 'kegiatan', catLabel: 'Kegiatan Sekolah',
     document.getElementById('themeToggleMobile')?.addEventListener('click', toggleTheme);
 
     // ---------- Init ----------
-    renderGrid('semua');
+    filterBerita('semua');
     if (typeof lucide !== 'undefined') lucide.createIcons();
   </script>
 </body>

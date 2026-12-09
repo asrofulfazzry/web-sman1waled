@@ -9,7 +9,7 @@
   <meta property="og:title" content="Layanan — SMA Negeri 1 Waled" />
   <meta property="og:description" content="Kalender Akademik, Pusat Unduhan, dan Kotak Aspirasi Siswa & Layanan BK." />
   <meta property="og:image" content="https://asrofulfazzry.github.io/web-sman1waled/assets/logo_sman1waled.png" />
-  <meta property="og:url" content="https://asrofulfazzry.github.io/web-sman1waled/layanan.html/" />
+  <meta property="og:url" content="https://asrofulfazzry.github.io/web-sman1waled/layanan.html"
   <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -41,7 +41,6 @@
         }
       }
     };
-    /
   </script>
   <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
   <style>
@@ -239,14 +238,14 @@
         </div>
 
         <!-- Agenda list -->
-        <div id="kalenderList" class="grid sm:grid-cols-2 gap-4"></div>
+        <div id="kalenderList" class="grid sm:grid-cols-2 gap-4"><div data-cat="uji" class=" border border-slate-200 border-slate-200 bg-white bg-white p-5 flex items-start gap-4"><span class="flex h-10 w-10 shrink-0 items-center justify-center bg-gold/20 text-gold-dark"><i data-lucide="lock" class="h-5 w-5"></i></span><div><p class="font-bold text-sm text-oxford-900 dark:text-white">ASPM — Semester Ganjil</p><p class="text-xs text-slate-400 dark:text-slate-500">Desember 2026</p><p class="mt-1 text-xs text-slate-500 dark:text-slate-400">Asesmen Sumatif Paruh Tahun, seluruh kelas</p></div></div><div data-cat="uji" class=" border border-slate-200 border-slate-200 bg-white bg-white p-5 flex items-start gap-4"><span class="flex h-10 w-10 shrink-0 items-center justify-center bg-gold/20 text-gold-dark"><i data-lucide="lock" class="h-5 w-5"></i></span><div><p class="font-bold text-sm text-oxford-900 dark:text-white">ASBM / Ujian Sekolah</p><p class="text-xs text-slate-400 dark:text-slate-500">Februari 2027</p><p class="mt-1 text-xs text-slate-500 dark:text-slate-400">Kelas XII — ujian sekolah dan asesmen akhir</p></div></div><div data-cat="libur" class=" border border-slate-200 border-slate-200 bg-white bg-white p-5 flex items-start gap-4"><span class="flex h-10 w-10 shrink-0 items-center justify-center bg-slate-100 text-oxford-900"><i data-lucide="moon" class="h-5 w-5"></i></span><div><p class="font-bold text-sm text-oxford-900 dark:text-white">Libur Semester</p><p class="text-xs text-slate-400 dark:text-slate-500">26 Des 2026 – 10 Jan 2027</p><p class="mt-1 text-xs text-slate-500 dark:text-slate-400">Jeda antar-semester genap 2026/2027</p></div></div><div data-cat="kegiatan" class=" border border-slate-200 border-slate-200 bg-white bg-white p-5 flex items-start gap-4"><span class="flex h-10 w-10 shrink-0 items-center justify-center bg-gold/15 text-gold-dark"><i data-lucide="calendar" class="h-5 w-5"></i></span><div><p class="font-bold text-sm text-oxford-900 dark:text-white">Awal Semester Genap</p><p class="text-xs text-slate-400 dark:text-slate-500">11 Jan 2027</p><p class="mt-1 text-xs text-slate-500 dark:text-slate-400">TA 2026/2027 dimulai 11 Januari 2027</p></div></div><div data-cat="kegiatan" class=" border border-slate-200 border-slate-200 bg-white bg-white p-5 flex items-start gap-4"><span class="flex h-10 w-10 shrink-0 items-center justify-center bg-gold/15 text-gold-dark"><i data-lucide="calendar" class="h-5 w-5"></i></span><div><p class="font-bold text-sm text-oxford-900 dark:text-white">MPLS Murid Baru</p><p class="text-xs text-slate-400 dark:text-slate-500">Juli 2027</p><p class="mt-1 text-xs text-slate-500 dark:text-slate-400">Masa Pengenalan Lingkungan Sekolah, TA 2027/2028</p></div></div><div data-cat="uji" class=" border border-slate-200 border-slate-200 bg-white bg-white p-5 flex items-start gap-4"><span class="flex h-10 w-10 shrink-0 items-center justify-center bg-gold/20 text-gold-dark"><i data-lucide="lock" class="h-5 w-5"></i></span><div><p class="font-bold text-sm text-oxford-900 dark:text-white">ASPM — Semester Genap</p><p class="text-xs text-slate-400 dark:text-slate-500">Maret 2027</p><p class="mt-1 text-xs text-slate-500 dark:text-slate-400">Asesmen paruh tahun, seluruh kelas</p></div></div><div data-cat="kegiatan" class=" border border-slate-200 border-slate-200 bg-white bg-white p-5 flex items-start gap-4"><span class="flex h-10 w-10 shrink-0 items-center justify-center bg-gold/15 text-gold-dark"><i data-lucide="calendar" class="h-5 w-5"></i></span><div><p class="font-bold text-sm text-oxford-900 dark:text-white">Mulai Semester Ganjil</p><p class="text-xs text-slate-400 dark:text-slate-500">Juli 2027</p><p class="mt-1 text-xs text-slate-500 dark:text-slate-400">TA 2027/2028 dimulai</p></div></div><div data-cat="libur" class=" border border-slate-200 border-slate-200 bg-white bg-white p-5 flex items-start gap-4"><span class="flex h-10 w-10 shrink-0 items-center justify-center bg-slate-100 text-oxford-900"><i data-lucide="moon" class="h-5 w-5"></i></span><div><p class="font-bold text-sm text-oxford-900 dark:text-white">Libur Akhir Tahun</p><p class="text-xs text-slate-400 dark:text-slate-500">Juni 2027</p><p class="mt-1 text-xs text-slate-500 dark:text-slate-400">Jeda semester genap</p></div></div></div>
       </div>
 
       <!-- Panel: UNDuhAN -->
       <div id="panel-unduhan" class="layanan-panel hidden">
         <h2 class="text-xl font-extrabold text-oxford-900 dark:text-white mb-2">Pusat Unduhan Dokumen</h2>
         <p class="text-sm text-slate-500 text-slate-500 mb-8">Dokumen resmi SMA Negeri 1 Waled. Klik untuk mengunduh.</p>
-        <div id="downloadGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+        <div id="downloadGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"><div class="border border-slate-200 border-slate-200 bg-white bg-white p-5 flex items-start gap-4"><span class="flex h-12 w-12 shrink-0 items-center justify-center  bg-oxford-900 text-gold"><i data-lucide="file-text" class="h-6 w-6"></i></span><div class="flex-1"><div class="flex items-start justify-between gap-3"><div><p class="text-sm font-bold text-oxford-900 dark:text-white">Brosur SPMB 2027/2028</p><p class="mt-0.5 text-xs text-slate-400 dark:text-slate-500">PDF · 1.2 MB</p></div></div><p class="mt-2 text-xs text-slate-500 dark:text-slate-400 leading-relaxed">Brosur lengkap jalur SPMB Jawa Barat — unduh untuk persiapan pendaftaran.</p><a href="./index.html#spmb" class="mt-4 inline-flex items-center gap-2  border border-slate-200 border-slate-200 px-4 py-2 text-xs font-bold text-oxford-900 dark:text-white dark:hover:bg-slate-700 hover:border-gold hover:text-gold-dark transition"><i data-lucide="download" class="h-3.5 w-3.5"></i> Unduh / Lihat</a></div></div><div class="border border-slate-200 border-slate-200 bg-white bg-white p-5 flex items-start gap-4"><span class="flex h-12 w-12 shrink-0 items-center justify-center  bg-oxford-900 text-gold"><i data-lucide="calendar" class="h-6 w-6"></i></span><div class="flex-1"><div class="flex items-start justify-between gap-3"><div><p class="text-sm font-bold text-oxford-900 dark:text-white">Kalender Akademik 2026/2027</p><p class="mt-0.5 text-xs text-slate-400 dark:text-slate-500">PDF · 850 KB</p></div></div><p class="mt-2 text-xs text-slate-500 dark:text-slate-400 leading-relaxed">Jadwal semester, ujian, dan kegiatan siswa TA 2026/2027 sesuai kalender SMA Jawa Barat.</p><a href="#kalender" class="mt-4 inline-flex items-center gap-2  border border-slate-200 border-slate-200 px-4 py-2 text-xs font-bold text-oxford-900 dark:text-white dark:hover:bg-slate-700 hover:border-gold hover:text-gold-dark transition"><i data-lucide="download" class="h-3.5 w-3.5"></i> Unduh / Lihat</a></div></div><div class="border border-slate-200 border-slate-200 bg-white bg-white p-5 flex items-start gap-4"><span class="flex h-12 w-12 shrink-0 items-center justify-center  bg-oxford-900 text-gold"><i data-lucide="shield-check" class="h-6 w-6"></i></span><div class="flex-1"><div class="flex items-start justify-between gap-3"><div><p class="text-sm font-bold text-oxford-900 dark:text-white">Tata Tertib Siswa</p><p class="mt-0.5 text-xs text-slate-400 dark:text-slate-500">PDF · 2.1 MB</p></div></div><p class="mt-2 text-xs text-slate-500 dark:text-slate-400 leading-relaxed">Pedoman disiplin, pakaian seragam, jam operasional, dan aturan sekolah.</p><a href="#ketentuan" class="mt-4 inline-flex items-center gap-2  border border-slate-200 border-slate-200 px-4 py-2 text-xs font-bold text-oxford-900 dark:text-white dark:hover:bg-slate-700 hover:border-gold hover:text-gold-dark transition"><i data-lucide="download" class="h-3.5 w-3.5"></i> Unduh / Lihat</a></div></div><div class="border border-slate-200 border-slate-200 bg-white bg-white p-5 flex items-start gap-4"><span class="flex h-12 w-12 shrink-0 items-center justify-center  bg-oxford-900 text-gold"><i data-lucide="message-square" class="h-6 w-6"></i></span><div class="flex-1"><div class="flex items-start justify-between gap-3"><div><p class="text-sm font-bold text-oxford-900 dark:text-white">Formulir Aspirasi Siswa</p><p class="mt-0.5 text-xs text-slate-400 dark:text-slate-500">Formulir · Online</p></div></div><p class="mt-2 text-xs text-slate-500 dark:text-slate-400 leading-relaxed">Kirim usulan dan aspirasi ke MPK / OSIS / BK — anonimitas tersedia untuk BK.</p><a href="#aspirasi" class="mt-4 inline-flex items-center gap-2  border border-slate-200 border-slate-200 px-4 py-2 text-xs font-bold text-oxford-900 dark:text-white dark:hover:bg-slate-700 hover:border-gold hover:text-gold-dark transition"><i data-lucide="download" class="h-3.5 w-3.5"></i> Unduh / Lihat</a></div></div></div>
       </div>
 
       <!-- Panel: PORTAL -->
@@ -263,6 +262,10 @@
               </div>
             </div>
             <p class="mt-3 text-xs text-slate-600 dark:text-slate-300">Pustaka digital sekolah: koleksi e-book, jurnal ilmiah, dan database akademik untuk siswa dan guru.</p>
+            <div class="mt-4 flex items-center gap-2">
+              <span class="inline-flex items-center gap-1 text-[10px] font-bold px-2 py-0.5 border border-gold/40 text-gold-dark bg-gold/10">Sistem Internal Sekolah</span>
+              <a href="#kontak" class="text-xs font-bold text-gold-dark hover:underline">Hubungi Admin IT</a>
+            </div>
           </div>
           <div class="rounded-2xl border border-slate-200 border-slate-200 bg-white bg-white p-5">
             <div class="flex items-center gap-3">
@@ -273,6 +276,10 @@
               </div>
             </div>
             <p class="mt-3 text-xs text-slate-600 dark:text-slate-300">Rekap kehadiran harian, integrasi dengan absensi sekolah, dan notifikasi ke wali kelas.</p>
+            <div class="mt-4 flex items-center gap-2">
+              <span class="inline-flex items-center gap-1 text-[10px] font-bold px-2 py-0.5 border border-gold/40 text-gold-dark bg-gold/10">Sistem Internal Sekolah</span>
+              <a href="#kontak" class="text-xs font-bold text-gold-dark hover:underline">Hubungi Admin IT</a>
+            </div>
           </div>
           <div class="rounded-2xl border border-slate-200 border-slate-200 bg-white bg-white p-5">
             <div class="flex items-center gap-3">
@@ -283,6 +290,10 @@
               </div>
             </div>
             <p class="mt-3 text-xs text-slate-600 dark:text-slate-300">Rapor digital siswa, akses nilai sumatif, dan rekap penilaian Kurikulum Merdeka.</p>
+            <div class="mt-4 flex items-center gap-2">
+              <span class="inline-flex items-center gap-1 text-[10px] font-bold px-2 py-0.5 border border-gold/40 text-gold-dark bg-gold/10">Sistem Internal Sekolah</span>
+              <a href="#kontak" class="text-xs font-bold text-gold-dark hover:underline">Hubungi Admin IT</a>
+            </div>
           </div>
         </div>
       </div>
@@ -361,8 +372,8 @@
             <div class="flex items-center gap-3">
               <span class="flex h-10 w-10 items-center justify-center  bg-green-100 dark:bg-green-900/50 text-green-600"><i data-lucide="check-circle" class="h-5 w-5"></i></span>
               <div>
-                <p class="text-sm font-bold text-green-700 dark:text-green-400">Aspirasi terkirim!</p>
-                <p class="text-xs text-green-600 dark:text-green-500">Terima kasih. Masukan Anda akan ditindaklanjuti oleh pihak terkait.</p>
+                <p class="text-sm font-bold text-green-700 dark:text-green-400">Aspirasi dicatat.</p>
+                <p class="text-xs text-green-600 dark:text-green-500">Pesan tersimpan sebagai pratinjau sistem lokal. Untuk pengiriman langsung ke server sekolah, gunakan tombol "Kirim via WhatsApp" di samping.</p>
               </div>
             </div>
           </div>
@@ -383,7 +394,7 @@
           <ul class="mt-4 space-y-2 text-sm text-white/70">
             <li><a href="./index.html#profil" class="hover:text-gold transition">Sambutan Kepala Sekolah</a></li>
             <li><a href="./index.html#profil" class="hover:text-gold transition">Visi Misi SIAP</a></li>
-            <li><a href="./index.html#kurikulum" class="hover:text-gold transition">Kurikulum</a></li>
+            <li><a href="./index.html#fasilitas" class="hover:text-gold transition">Kurikulum</a></li>
             <li><a href="./index.html#fasilitas" class="hover:text-gold transition">Fasilitas</a></li>
           </ul>
         </div>
@@ -471,49 +482,24 @@
     const kalList = document.getElementById('kalenderList');
     const kalFilters = document.getElementById('kalenderFilters');
 
-    function renderKalender(filter) {
-      const items = filter === 'all' ? agendaKalender : agendaKalender.filter(a => a.kategori === filter);
-      const catColors = { uji: 'bg-red-100 text-red-700 dark:bg-red-900/40 dark:text-red-400', libur: 'bg-purple-100 text-purple-700 dark:bg-purple-900/40 dark:text-purple-400', kegiatan: 'bg-green-100 text-green-700 dark:bg-green-900/40 dark:text-green-400' };
-      const catLabels = { uji: 'Ujian', libur: 'Libur', kegiatan: 'Kegiatan' };
-
-      kalList.innerHTML = items.map(a => `
-        <div class=" border border-slate-200 border-slate-200 bg-white bg-white p-5">
-          <div class="flex items-center justify-between mb-2">
-            <span class=" ${catColors[a.kategori]} px-3 py-1 text-xs font-bold">${catLabels[a.kategori]}</span>
-            <span class="text-xs text-slate-400">${a.tanggal}</span>
-          </div>
-          <h4 class="font-bold text-oxford-900 dark:text-white text-sm">${a.label}</h4>
-          <p class="mt-1 text-xs text-slate-500 text-slate-500">${a.detail}</p>
-        </div>`).join('');
+    function filterKalender(filter) {
+      document.querySelectorAll('#kalenderList [data-cat]').forEach(el => {
+        el.style.display = (filter === 'all' || el.dataset.cat === filter) ? '' : 'none';
+      });
     }
-    renderKalender('all');
+    filterKalender('all');
 
     kalFilters.addEventListener('click', (ev) => {
       const btn = ev.target.closest('.filter-btn');
       if (!btn) return;
       kalFilters.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
-      renderKalender(btn.dataset.filter);
+      filterKalender(btn.dataset.filter);
     });
 
     // ===================== UNDuhAN =====================
-    function renderUnduhan() {
-      document.getElementById('downloadGrid').innerHTML = dokumenUnduhan.map(d => `
-        <div class=" border border-slate-200 border-slate-200 bg-white bg-white p-5 group hover:shadow-lg transition">
-          <div class="flex items-center gap-3 mb-4">
-            <span class="flex h-12 w-12 items-center justify-center  bg-gold/15 text-gold"><i data-lucide="${d.icon}" class="h-6 w-6"></i></span>
-            <div>
-              <p class="text-sm font-bold text-oxford-900 dark:text-white">${d.nama}</p>
-              <p class="text-xs text-slate-400">${d.jenis} • ${d.ukuran}</p>
-            </div>
-          </div>
-          <a href="${d.link}" class="inline-flex items-center gap-1.5 text-sm font-bold text-gold-dark hover:gap-2.5 transition-all">
-            <i data-lucide="download" class="h-4 w-4"></i> Unduh
-          </a>
-        </div>`).join('');
-      if (typeof lucide !== 'undefined') lucide.createIcons();
-    }
-    renderUnduhan();
+    // Download cards are static HTML — no JS rendering needed
+    if (typeof lucide !== 'undefined') lucide.createIcons();
 
     // ===================== ASPIRASI =====================
     const btnKirim = document.getElementById('btnKirimAspirasi');

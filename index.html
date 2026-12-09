@@ -220,7 +220,7 @@
           <a href="#spmb" class="px-8 py-4 text-base font-bold bg-gold text-oxford-900">
             Daftar Sekarang
           </a>
-          <a href="#kurikulum" class="px-8 py-4 text-base font-semibold border border-white/30 bg-white/5 text-white hover:bg-white/10">
+          <a href="#fasilitas" class="px-8 py-4 text-base font-semibold border border-white/30 bg-white/5 text-white hover:bg-white/10">
             Pelajari Lebih Lanjut
           </a>
         </div>
@@ -278,7 +278,7 @@
   </div>
 
   <!-- ===================== KURIKULUM & FASILITAS (Editorial, No Icons) ===================== -->
-  <section id="kurikulum" class="py-16 md:py-24 bg-white">
+  <section id="fasilitas" class="py-16 md:py-24 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-2xl mx-auto">
         <span class="ox-tag">Kurikulum & Fasilitas</span>
@@ -439,7 +439,119 @@
       </div>
 
       <!-- Grid -->
-      <div id="ekskulGrid" class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      <div id="ekskulGrid" class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- 10 kartu ekskul statis — JS hanya filter show/hide -->
+      <a href="./ekskul-detail.html?id=osis" class="ekskul-card group overflow-hidden border border-slate-200 bg-white shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300" data-category="organisasi">
+              <div class="relative overflow-hidden aspect-video">
+                <img src="./assets/pexels_15186786.jpg" alt="OSIS SMA Negeri 1 Waled" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition duration-500" />
+                <span class="absolute top-4 left-4 inline-flex px-3 py-1 text-xs font-bold text-white bg-oxford-900/80">Organisasi & Kepemimpinan</span>
+              </div>
+              <div class="p-5">
+                <h3 class="text-lg font-bold text-oxford-900 dark:text-white leading-tight">OSIS</h3>
+                <p class="mt-2 text-sm text-slate-500 line-clamp-2">Organisasi Siswa Intra Sekolah — wadah aspirasi dan pengembangan karakter siswa.</p>
+                <span class="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-gold-dark hover:gap-2.5 transition-all">Detail Program <i data-lucide="arrow-right" class="h-4 w-4"></i></span>
+              </div>
+            </a>
+<a href="./ekskul-detail.html?id=mtk" class="ekskul-card group overflow-hidden border border-slate-200 bg-white shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300" data-category="organisasi">
+              <div class="relative overflow-hidden aspect-video">
+                <img src="./assets/pexels_8934463.jpg" alt="MPK SMA Negeri 1 Waled" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition duration-500" />
+                <span class="absolute top-4 left-4 inline-flex px-3 py-1 text-xs font-bold text-white bg-oxford-900/80">Organisasi & Kepemimpinan</span>
+              </div>
+              <div class="p-5">
+                <h3 class="text-lg font-bold text-oxford-900 dark:text-white leading-tight">MPK</h3>
+                <p class="mt-2 text-sm text-slate-500 line-clamp-2">Majelis Permusyawaratan Kelas — lembaga aspirasi dan pengawas internal antar rombel.</p>
+                <span class="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-gold-dark hover:gap-2.5 transition-all">Detail Program <i data-lucide="arrow-right" class="h-4 w-4"></i></span>
+              </div>
+            </a>
+<a href="./ekskul-detail.html?id=pramuka" class="ekskul-card group overflow-hidden border border-slate-200 bg-white shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300" data-category="organisasi">
+              <div class="relative overflow-hidden aspect-video">
+                <img src="./assets/pexels_15186786.jpg" alt="Pramuka SMA Negeri 1 Waled" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition duration-500" />
+                <span class="absolute top-4 left-4 inline-flex px-3 py-1 text-xs font-bold text-white bg-oxford-900/80">Organisasi & Kepemimpinan</span>
+              </div>
+              <div class="p-5">
+                <h3 class="text-lg font-bold text-oxford-900 dark:text-white leading-tight">Pramuka</h3>
+                <p class="mt-2 text-sm text-slate-500 line-clamp-2">Pendidikan kepramukaan: kemah, baris-berbaris, dan pembinaan kepemimpinan siswa.</p>
+                <span class="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-gold-dark hover:gap-2.5 transition-all">Detail Program <i data-lucide="arrow-right" class="h-4 w-4"></i></span>
+              </div>
+            </a>
+<a href="./ekskul-detail.html?id=paskibra" class="ekskul-card group overflow-hidden border border-slate-200 bg-white shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300" data-category="organisasi">
+              <div class="relative overflow-hidden aspect-video">
+                <img src="./assets/pexels_8934463.jpg" alt="Paskibra SMA Negeri 1 Waled" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition duration-500" />
+                <span class="absolute top-4 left-4 inline-flex px-3 py-1 text-xs font-bold text-white bg-oxford-900/80">Organisasi & Kepemimpinan</span>
+              </div>
+              <div class="p-5">
+                <h3 class="text-lg font-bold text-oxford-900 dark:text-white leading-tight">Paskibra</h3>
+                <p class="mt-2 text-sm text-slate-500 line-clamp-2">Pasukan Pengibar Bendera: latihan formasi upacara dan pengibaran bendera resmi.</p>
+                <span class="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-gold-dark hover:gap-2.5 transition-all">Detail Program <i data-lucide="arrow-right" class="h-4 w-4"></i></span>
+              </div>
+            </a>
+<a href="./ekskul-detail.html?id=pmr" class="ekskul-card group overflow-hidden border border-slate-200 bg-white shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300" data-category="organisasi">
+              <div class="relative overflow-hidden aspect-video">
+                <img src="./assets/pexels_209878.jpg" alt="PMR SMA Negeri 1 Waled" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition duration-500" />
+                <span class="absolute top-4 left-4 inline-flex px-3 py-1 text-xs font-bold text-white bg-oxford-900/80">Organisasi & Kemanusiaan</span>
+              </div>
+              <div class="p-5">
+                <h3 class="text-lg font-bold text-oxford-900 dark:text-white leading-tight">PMR</h3>
+                <p class="mt-2 text-sm text-slate-500 line-clamp-2">Palang Merah Remaja: pelatihan kesiapsiagaan, pertolongan pertama, dan kemanusiaan.</p>
+                <span class="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-gold-dark hover:gap-2.5 transition-all">Detail Program <i data-lucide="arrow-right" class="h-4 w-4"></i></span>
+              </div>
+            </a>
+<a href="./ekskul-detail.html?id=irma" class="ekskul-card group overflow-hidden border border-slate-200 bg-white shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300" data-category="organisasi">
+              <div class="relative overflow-hidden aspect-video">
+                <img src="./assets/pexels_1019820.jpg" alt="IRMA SMA Negeri 1 Waled" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition duration-500" />
+                <span class="absolute top-4 left-4 inline-flex px-3 py-1 text-xs font-bold text-white bg-oxford-900/80">Kerohanian</span>
+              </div>
+              <div class="p-5">
+                <h3 class="text-lg font-bold text-oxford-900 dark:text-white leading-tight">IRMA</h3>
+                <p class="mt-2 text-sm text-slate-500 line-clamp-2">Ikatan Remaja Masjid: pembinaan kerohanian Islam, pengajian rutin, dan kegiatan sosial.</p>
+                <span class="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-gold-dark hover:gap-2.5 transition-all">Detail Program <i data-lucide="arrow-right" class="h-4 w-4"></i></span>
+              </div>
+            </a>
+<a href="./ekskul-detail.html?id=siwapala" class="ekskul-card group overflow-hidden border border-slate-200 bg-white shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300" data-category="akademik">
+              <div class="relative overflow-hidden aspect-video">
+                <img src="./assets/pexels_3659089.jpg" alt="Siwapala SMA Negeri 1 Waled" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition duration-500" />
+                <span class="absolute top-4 left-4 inline-flex px-3 py-1 text-xs font-bold text-white bg-oxford-900/80">Alam & Bela Diri</span>
+              </div>
+              <div class="p-5">
+                <h3 class="text-lg font-bold text-oxford-900 dark:text-white leading-tight">Siwapala</h3>
+                <p class="mt-2 text-sm text-slate-500 line-clamp-2">Kegiatan pecinta alam: pendakian, outbond, dan eksplorasi alam sekitar.</p>
+                <span class="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-gold-dark hover:gap-2.5 transition-all">Detail Program <i data-lucide="arrow-right" class="h-4 w-4"></i></span>
+              </div>
+            </a>
+<a href="./ekskul-detail.html?id=binacerdika" class="ekskul-card group overflow-hidden border border-slate-200 bg-white shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300" data-category="akademik">
+              <div class="relative overflow-hidden aspect-video">
+                <img src="./assets/pexels_251189.jpg" alt="BinaCerdika SMA Negeri 1 Waled" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition duration-500" />
+                <span class="absolute top-4 left-4 inline-flex px-3 py-1 text-xs font-bold text-white bg-oxford-900/80">Akademik & Literasi</span>
+              </div>
+              <div class="p-5">
+                <h3 class="text-lg font-bold text-oxford-900 dark:text-white leading-tight">BinaCerdika</h3>
+                <p class="mt-2 text-sm text-slate-500 line-clamp-2">Program penguatan akademik: olimpiade, karya ilmiah, dan literasi sains.</p>
+                <span class="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-gold-dark hover:gap-2.5 transition-all">Detail Program <i data-lucide="arrow-right" class="h-4 w-4"></i></span>
+              </div>
+            </a>
+<a href="./ekskul-detail.html?id=jurnalistik" class="ekskul-card group overflow-hidden border border-slate-200 bg-white shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300" data-category="akademik">
+              <div class="relative overflow-hidden aspect-video">
+                <img src="./assets/pexels_5033998.jpg" alt="Jurnalistik SMA Negeri 1 Waled" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition duration-500" />
+                <span class="absolute top-4 left-4 inline-flex px-3 py-1 text-xs font-bold text-white bg-oxford-900/80">Akademik & Literasi</span>
+              </div>
+              <div class="p-5">
+                <h3 class="text-lg font-bold text-oxford-900 dark:text-white leading-tight">Jurnalistik</h3>
+                <p class="mt-2 text-sm text-slate-500 line-clamp-2">Majalah, podcast, dan liputan kegiatan sekolah oleh Tim BinaCerdika.</p>
+                <span class="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-gold-dark hover:gap-2.5 transition-all">Detail Program <i data-lucide="arrow-right" class="h-4 w-4"></i></span>
+              </div>
+            </a>
+<a href="./ekskul-detail.html?id=olahraga" class="ekskul-card group overflow-hidden border border-slate-200 bg-white shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300" data-category="olahraga">
+              <div class="relative overflow-hidden aspect-video">
+                <img src="./assets/pexels_408841.jpg" alt="Olahraga SMA Negeri 1 Waled" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition duration-500" />
+                <span class="absolute top-4 left-4 inline-flex px-3 py-1 text-xs font-bold text-white bg-oxford-900/80">Olahraga & Bela Diri</span>
+              </div>
+              <div class="p-5">
+                <h3 class="text-lg font-bold text-oxford-900 dark:text-white leading-tight">Olahraga</h3>
+                <p class="mt-2 text-sm text-slate-500 line-clamp-2">Futsal, basket, voli, dan bela diri — pembinaan atlet sekolah secara rutin.</p>
+                <span class="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-gold-dark hover:gap-2.5 transition-all">Detail Program <i data-lucide="arrow-right" class="h-4 w-4"></i></span>
+              </div>
+            </a>
+      </div>
 
       <!-- Empty state -->
       <div id="ekskulEmpty" class="hidden text-center py-16">
@@ -739,8 +851,8 @@
           <ul class="mt-4 space-y-2 text-sm text-white/70">
             <li><a href="#profil" class="hover:text-gold transition">Sambutan Kepala Sekolah</a></li>
             <li><a href="#profil" class="hover:text-gold transition">Visi Misi SIAP</a></li>
-            <li><a href="#kurikulum" class="hover:text-gold transition">Kurikulum</a></li>
-            <li><a href="#kurikulum" class="hover:text-gold transition">Fasilitas</a></li>
+            <li><a href="#fasilitas" class="hover:text-gold transition">Kurikulum</a></li>
+            <li><a href="#fasilitas" class="hover:text-gold transition">Fasilitas</a></li>
           </ul>
         </div>
 
@@ -817,29 +929,14 @@
     // ---------- Render grid (no icons in cards) ----------
     const katLabel = { organisasi: 'Organisasi & Kerohanian', akademik: 'Akademik & Seni', olahraga: 'Olahraga & Alam' };
 
-    function renderGrid(filter = 'semua') {
-      const items = filter === 'semua' ? ekskulData : ekskulData.filter(e => e.kat === filter);
-      const grid = document.getElementById('ekskulGrid');
+    function filterExkul(filter = 'semua') {
+      const cards = document.querySelectorAll('#ekskulGrid .ekskul-card');
+      cards.forEach(card => {
+        card.style.display = (filter === 'semua' || card.dataset.category === filter) ? '' : 'none';
+      });
       const empty = document.getElementById('ekskulEmpty');
-      grid.innerHTML = items.map(e => `
-        <article class="ox-card overflow-hidden group">
-          <div class="relative overflow-hidden aspect-[4/3]">
-            <img src="${e.img}" alt="${e.nama}" loading="lazy" class="h-full w-full object-cover transition duration-300" />
-            <span class="absolute top-4 left-4 inline-block bg-oxford-900/90 px-3 py-1.5 text-xs font-bold text-gold">
-              ${katLabel[e.kat]}
-            </span>
-          </div>
-          <div class="p-5">
-            <h3 class="text-lg font-bold text-oxford-900 font-serif">${e.nama}</h3>
-            <p class="mt-1.5 text-sm text-slate-600 leading-relaxed">${e.desc}</p>
-            <a href="./ekskul-detail.html?id=${e.slug || e.nama.toLowerCase().replace(/[^a-z0-9]+/g,'-')}" class="mt-4 inline-block text-sm font-bold text-gold hover:underline">
-              Pelajari →
-            </a>
-          </div>
-        </article>
-      `).join('');
-      if (empty) empty.classList.add('hidden');
-      if (typeof lucide !== 'undefined') lucide.createIcons();
+      const visible = [...cards].filter(c => c.style.display !== 'none');
+      if (empty) empty.classList.toggle('hidden', visible.length > 0);
     }
 
     // ---------- Filter buttons ----------
@@ -856,7 +953,7 @@
       btn.classList.add('active');
       btn.style.backgroundColor = '#002147';
       btn.style.color = '#fff';
-      renderGrid(filter);
+      filterExkul(filter);
     });
 
     // ---------- Mobile menu ----------
@@ -874,7 +971,7 @@
     document.addEventListener('DOMContentLoaded', () => {
       const defaultBtn = document.querySelector('.filter-btn[data-filter="semua"]');
       if (defaultBtn) { defaultBtn.classList.add('active'); defaultBtn.style.backgroundColor = '#002147'; defaultBtn.style.color = '#fff'; }
-      renderGrid('semua');
+      filterExkul('semua');
       if (typeof lucide !== 'undefined') lucide.createIcons();
     });
 
